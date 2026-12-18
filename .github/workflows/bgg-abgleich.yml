@@ -1,0 +1,54 @@
+name: BGG-Abgleich
+
+on:
+  schedule:
+    - cron: "17 2 * * *"      # jede Nacht ca. 3–4 Uhr deutscher Zeit
+  workflow_dispatch:           # „Run workflow“-Knopf für sofortigen Abgleich
+  push:
+    branches: [main]           # nach jeder Änderung: Cover nachladen + Seite veröffentlichen
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: bgg-abgleich
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Sammlung abgleichen und Cover laden
+        env:
+          BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+          BGG_USER: HendrikWilhelm
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            python scripts/update_bgg.py --covers
+          else
+            python scripts/update_bgg.py
+          fi
+      - name: Änderungen speichern
+        run: |
+          git config user.name "spieleregal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data covers
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Sammlung aktualisiert ($(date +%F))"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}

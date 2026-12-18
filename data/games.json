@@ -1,0 +1,5388 @@
+{
+ "updated": "2026-12-18",
+ "games": [
+  {
+   "id": 202077,
+   "title": "Deep Madness",
+   "bgg": "Deep Madness",
+   "year": 2018,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 16,
+   "rating": 7.76,
+   "weight": 3.45,
+   "best": "3",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kampf",
+    "Horror"
+   ],
+   "desc": "Auf einer Tiefsee-Bohrstation hat eine fremde Sphäre die Besatzung in den Wahnsinn getrieben. Gemeinsam erkundet ihr die Station, bekämpft albtraumhafte Monster und haltet dabei eure Charaktere vor dem geistigen Zusammenbruch.",
+   "descLang": "de",
+   "edition": "Englisch (Diemension Games)",
+   "expansions": [
+    {
+     "id": 222586,
+     "title": "Deep Madness: Uncounted Horrors"
+    },
+    {
+     "id": 221421,
+     "title": "Deep Madness: Endless Nightmares"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/RAaKHdR-UqEN2Xd-j4NhNw__itemrep@2x/img/m9BrLLLc36j322vTbsmRcbkUXsw=/fit-in/492x600/filters:strip_icc()/pic4332309.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 96848,
+   "title": "Mage Knight: Das Brettspiel",
+   "bgg": "Mage Knight Board Game",
+   "year": 2011,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    240
+   ],
+   "age": 14,
+   "rating": 8.08,
+   "weight": 4.38,
+   "best": "1-2",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Fantasy"
+   ],
+   "desc": "Als Magierritter erkundet ihr ein wachsendes Fantasy-Land, rekrutiert Einheiten, erobert Burgen und werdet mit jedem Kampf mächtiger. Ein forderndes Deckbau-Abenteuer, besonders stark im Solo- oder Zweierspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus) - Originalausgabe (nicht Ultimate Edition)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__itemrep@2x/img/7g83Rv4Vy0NBrsgJ_0tuBDd0i50=/fit-in/492x600/filters:strip_icc()/pic1083380.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 10547,
+   "title": "Betrayal at House on the Hill",
+   "bgg": "Betrayal at House on the Hill",
+   "year": 2004,
+   "players": [
+    3,
+    6
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 12,
+   "rating": 7.01,
+   "weight": 2.4,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Horror"
+   ],
+   "desc": "Ihr erkundet gemeinsam ein Spukhaus, das sich Raum für Raum aufbaut. Irgendwann löst ein Ereignis den 'Spuk' aus: Einer wird zum Verräter, und beide Seiten folgen ab dann eigenen, geheimen Regeln.",
+   "descLang": "de",
+   "edition": "Englisch (Avalon Hill) - 2. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__itemrep@2x/img/oDA3jWhBMIHKr1tEVkmmzTMXwi8=/fit-in/492x600/filters:strip_icc()/pic5146864.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 161936,
+   "title": "Pandemic Legacy: Season 1",
+   "bgg": "Pandemic Legacy: Season 1",
+   "year": 2015,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 13,
+   "rating": 8.5,
+   "weight": 2.83,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Natur & Umwelt",
+    "Medizin"
+   ],
+   "desc": "Ein kooperatives Legacy-Spiel über ein Jahr hinweg: Ihr bekämpft weltweit Seuchen, und jede Partie verändert dauerhaft Spielplan, Karten und Regeln. Entscheidungen haben bleibende Folgen – Aufkleber, zerrissene Karten und geöffnete Boxen inklusive.",
+   "descLang": "de",
+   "edition": "Deutsch (Z-Man) - blaue Schachtel",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/-Qer2BBPG7qGGDu6KcVDIw__itemrep@2x/img/MjhzWks7Vu-ZhEOtwQYrzSfmoYk=/fit-in/492x600/filters:strip_icc()/pic2452831.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 221107,
+   "title": "Pandemic Legacy: Season 2",
+   "bgg": "Pandemic Legacy: Season 2",
+   "year": 2017,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 14,
+   "rating": 8.01,
+   "weight": 3.25,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Natur & Umwelt",
+    "Erkundung",
+    "Medizin"
+   ],
+   "desc": "71 Jahre nach der Katastrophe versorgt ihr von schwimmenden Häfen aus die letzten Städte der Welt und erkundet die verlorene Landkarte neu. Wie Season 1 ein kooperatives Legacy-Erlebnis mit dauerhaften Veränderungen.",
+   "descLang": "de",
+   "edition": "Deutsch (Z-Man) - gelbe Schachtel",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Qtkb-UTvHa0-kxt_MK1nKw__itemrep@2x/img/_jhQRs10WE5Tj6BpDtjljv_X9cg=/fit-in/492x600/filters:strip_icc()/pic3763549.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 146021,
+   "title": "Eldritch Horror",
+   "bgg": "Eldritch Horror",
+   "year": 2013,
+   "players": [
+    1,
+    8
+   ],
+   "time": [
+    120,
+    240
+   ],
+   "age": 14,
+   "rating": 7.74,
+   "weight": 3.32,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kampf",
+    "Horror"
+   ],
+   "desc": "Ein uralter Großer Alter erwacht, und ihr reist als Ermittler um den Globus, um Mysterien zu lösen und das Ende der Welt abzuwenden. Kooperatives Abenteuer im Lovecraft-Universum mit vielen Begegnungstexten.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger)",
+   "expansions": [
+    {
+     "id": 236930,
+     "title": "Eldritch Horror: Masken des Nyarlathotep"
+    },
+    {
+     "id": 164167,
+     "title": "Eldritch Horror: Berge des Wahnsinns"
+    },
+    {
+     "id": 209686,
+     "title": "Eldritch Horror: Traumlande"
+    },
+    {
+     "id": 181817,
+     "title": "Eldritch Horror: Unter den Pyramiden"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/oxdsZKIX5_3ovDo38EIaeg__itemrep@2x/img/mv3vvwTJJUIsOED7m2vofHyzT1g=/fit-in/492x600/filters:strip_icc()/pic1872452.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 39953,
+   "title": "Game of Thrones: Der Eiserne Thron – Das Kartenspiel",
+   "bgg": "A Game of Thrones: The Card Game",
+   "year": 2008,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 12,
+   "rating": 6.8,
+   "weight": 3.26,
+   "best": "2,4",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "LCG",
+    "Fantasy"
+   ],
+   "desc": "Das Living-Card-Game zu 'Das Lied von Eis und Feuer': Jeder führt mit einem eigenen Deck ein großes Haus von Westeros. Ihr ringt um Macht, Intrigen und militärische Siege – mit festen Erweiterungspacks statt Zufallsboostern.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - 1. Edition (LCG)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__itemrep@2x/img/A_faZFm9M2WCl1lRDt1C9F6Mg80=/fit-in/492x600/filters:strip_icc()/pic1195948.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 6472,
+   "title": "Der Eiserne Thron: Das Brettspiel",
+   "bgg": "A Game of Thrones",
+   "year": 2003,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    180,
+    180
+   ],
+   "age": 12,
+   "rating": 7.16,
+   "weight": 3.45,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Fantasy",
+    "Verhandeln"
+   ],
+   "desc": "Ihr übernehmt die Häuser von Westeros und kämpft um den Eisernen Thron. Gleichzeitig verdeckt erteilte Befehle, wechselnde Bündnisse und gebrochene Versprechen machen den Reiz aus – ein langes Verhandlungs- und Strategiespiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - 1. Edition",
+   "expansions": [
+    {
+     "id": 19400,
+     "title": "Der Eiserne Thron: Sturm der Schwerter"
+    },
+    {
+     "id": 10873,
+     "title": "Der Eiserne Thron: Die Thronkriege"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/Gr3qfzoK-428kv1M9WUG1Q__itemrep@2x/img/YJaO_v5BCOr69sNpAqoYme2XZNI=/fit-in/492x600/filters:strip_icc()/pic1222116.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 274566,
+   "title": "Deranged",
+   "bgg": "Deranged",
+   "year": 2019,
+   "players": [
+    3,
+    6
+   ],
+   "time": [
+    90,
+    180
+   ],
+   "age": 12,
+   "rating": 6.71,
+   "weight": 3.07,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Horror",
+    "Miniaturen"
+   ],
+   "desc": "In einer verfluchten Stadt müsst ihr drei Tage und Nächte überleben und die Stadt als Mensch verlassen. Halb-kooperativ und szenariobasiert: Jederzeit kann ein Mitspieler selbst zum Monster werden.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/yvTRNKalYQjPpqcS49grSg__itemrep@2x/img/kzAhIbNC_EYaQDoZDoSO23u_qTE=/fit-in/492x600/filters:strip_icc()/pic4737531.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 124708,
+   "title": "Maus und Mystik",
+   "bgg": "Mice and Mystics",
+   "year": 2012,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 7,
+   "rating": 7.2,
+   "weight": 2.73,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Tiere",
+    "Erkundung"
+   ],
+   "desc": "Als verzauberte Mäuse kämpft ihr euch kooperativ durch ein Erzählbuch voller Kapitel, wehrt Ratten und Kakerlaken ab und erlebt eine zusammenhängende Geschichte. Sehr familientauglich, mit starkem Erzählcharakter.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger)",
+   "expansions": [
+    {
+     "id": 159458,
+     "title": "Maus und Mystik: Geschichten aus dem Dunkelwald"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/pZFrbWXBzrkxqOotg05D9Q__itemrep@2x/img/4XycBhjUgIEpGMv0eTzN_LRFBzI=/fit-in/492x600/filters:strip_icc()/pic1312072.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 170216,
+   "title": "Blood Rage",
+   "bgg": "Blood Rage",
+   "year": 2015,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 14,
+   "rating": 7.89,
+   "weight": 2.88,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Fantasy",
+    "Kampf",
+    "Miniaturen"
+   ],
+   "desc": "Als Wikinger-Clans plündert ihr kurz vor Ragnarök die Provinzen Midgards. Ein Karten-Draft bestimmt eure Fähigkeiten, Monster und Kampfstrategien – Ruhm bekommt man sogar, wenn man ehrenvoll im Kampf fällt.",
+   "descLang": "de",
+   "edition": "Deutsch (CMON)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/HkZSJfQnZ3EpS214xtuplg__itemrep@2x/img/0UtNZAn18np4NC4jpHgt54OIiNs=/fit-in/492x600/filters:strip_icc()/pic2439223.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 269207,
+   "title": "Die Tavernen im Tiefen Thal",
+   "bgg": "The Taverns of Tiefenthal",
+   "year": 2019,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 12,
+   "rating": 7.57,
+   "weight": 2.68,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Würfel",
+    "Mittelalter"
+   ],
+   "desc": "Ihr betreibt eine Taverne, bedient Gäste, stellt Personal ein und baut euer Kartendeck aus. Würfel bestimmen, was ihr pro Runde tun könnt – ein Deckbau- und Würfelspiel mit modularen Erweiterungsmodulen im Karton.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/H-AU-nhjCbaxWlWj_O-eFw__itemrep@2x/img/8LH8v96SQye_kDFtH5j68a0ikhQ=/fit-in/492x600/filters:strip_icc()/pic4873141.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 317511,
+   "title": "Tindaya",
+   "bgg": "Tindaya",
+   "year": 2022,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    45,
+    120
+   ],
+   "age": 13,
+   "rating": 6.96,
+   "weight": 4.05,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Zivilisation",
+    "Natur & Umwelt",
+    "Mythologie"
+   ],
+   "desc": "Auf den Kanaren des 15. Jahrhunderts führt ihr kooperativ Ureinwohnerstämme durchs Überleben, besänftigt Götter und trotzt Naturkatastrophen. Ein komplexes, thematisches Überlebensspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Taverna Ludica Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/-CQ71h-bnEjfueVpyi2Qng__itemrep@2x/img/d5VISLUwYfVrVPwQ3neIcXymXg4=/fit-in/492x600/filters:strip_icc()/pic6886798.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 150376,
+   "title": "Winter der Toten",
+   "bgg": "Dead of Winter: A Crossroads Game",
+   "year": 2014,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 13,
+   "rating": 7.43,
+   "weight": 3.01,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "semi-kooperativ",
+    "Bluff",
+    "Deduktion",
+    "Horror"
+   ],
+   "desc": "Eine Kolonie Überlebender in einer Zombie-Apokalypse: Gemeinsam müsst ihr Hauptziel und Krisen meistern, doch jeder verfolgt auch ein geheimes Ziel – und vielleicht ist ein Verräter unter euch.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__itemrep@2x/img/vXktIApLx5WuwrkU-kwHGFZ5WP0=/fit-in/492x600/filters:strip_icc()/pic3016500.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 104162,
+   "title": "Descent: Die Reise ins Dunkel (Zweite Edition)",
+   "bgg": "Descent: Journeys in the Dark (Second Edition)",
+   "year": 2012,
+   "players": [
+    1,
+    5
+   ],
+   "time": [
+    120,
+    120
+   ],
+   "age": 14,
+   "rating": 7.6,
+   "weight": 3.22,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Fantasy"
+   ],
+   "desc": "Ein Spieler führt als Overlord die Monster, die anderen sind Helden in einer Dungeon-Kampagne. Szenarien verbinden sich zu einer Geschichte, Helden werden mit Ausrüstung und Fähigkeiten stärker.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - 2. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/ZN2rpiJ19lg5DZk_iYMMkQ__itemrep@2x/img/HCP2njEOU6zJWisBg8DnzwyZw44=/fit-in/492x600/filters:strip_icc()/pic1180640.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 27162,
+   "title": "Kingsburg",
+   "bgg": "Kingsburg",
+   "year": 2007,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    90,
+    90
+   ],
+   "age": 13,
+   "rating": 7.16,
+   "weight": 2.42,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Städtebau",
+    "Würfel",
+    "Fantasy"
+   ],
+   "desc": "Ihr baut euer Fürstentum aus, indem ihr mit Würfelergebnissen die Gunst von Beratern des Königs gewinnt. Mit den Ressourcen errichtet ihr Gebäude und rüstet euch für die Monsterangriffe am Ende jedes Jahres.",
+   "descLang": "de",
+   "edition": "Deutsch - 1. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/pHFQxD8va6vOrrNfazVzsg__itemrep/img/WzjkX3JojYT4dCGx3fwrHkgwIJc=/fit-in/246x300/filters:strip_icc()/pic253057.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 85394,
+   "title": "Das letzte Bankett",
+   "bgg": "The Last Banquet",
+   "year": 2012,
+   "players": [
+    6,
+    25
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 10,
+   "rating": 5.5,
+   "weight": 1.88,
+   "best": "11-16",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Bluff",
+    "Fantasy",
+    "Humor"
+   ],
+   "desc": "Ein großes Bankett des Königs – doch zwischen Gauklern und Gästen lauern Verschwörer. Ein Rollenspiel für große Gruppen mit versteckten Identitäten und Teams.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/H73n_kDpFI_Os3V4AeqUFA__itemrep@2x/img/El_iNLqWhzdU4daHne_5NeOCf8A=/fit-in/492x600/filters:strip_icc()/pic2020055.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 30957,
+   "title": "Tribun: Primus inter Pares",
+   "bgg": "Tribune: Primus Inter Pares",
+   "year": 2007,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 12,
+   "rating": 7.2,
+   "weight": 2.87,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Antike",
+    "Politik"
+   ],
+   "desc": "Als römische Patrizierfamilie setzt ihr Gefolgsleute in Stadtvierteln ein, um Einfluss, Geld und Ämter zu erringen. Vor dem Spiel werden variable Siegbedingungen festgelegt.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/4M-gGQVY5MOtrOkkV8P6fQ__itemrep@2x/img/UGPK5nJWghuAiaQ8nsfcM8R2s9w=/fit-in/492x600/filters:strip_icc()/pic413081.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 314491,
+   "title": "Meadow: Im Reich der Natur",
+   "bgg": "Meadow",
+   "year": 2021,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 10,
+   "rating": 7.7,
+   "weight": 2.25,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Natur & Umwelt"
+   ],
+   "desc": "Ihr wandert durch die Natur und sammelt Karten mit Tieren, Pflanzen und Landschaften, die aufeinander aufbauen. Ein ruhiges Kartenlegespiel mit wunderschönen Illustrationen.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [
+    {
+     "id": 355957,
+     "title": "Meadow: Wasserwelten"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/9r3qdPijtgoIN24PxFU2gw__itemrep@2x/img/tlD6vB-taPIgGPvL3bhVt5WNjkg=/fit-in/492x600/filters:strip_icc()/pic5894745.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 300531,
+   "title": "Paleo",
+   "bgg": "Paleo",
+   "year": 2020,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    60
+   ],
+   "age": 10,
+   "rating": 7.64,
+   "weight": 2.66,
+   "best": "2-3",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Erkundung",
+    "Urzeit"
+   ],
+   "desc": "Kooperatives Steinzeitabenteuer: Ihr haltet eure Sippe am Leben, sammelt Nahrung, baut Werkzeuge und erfüllt Missionen. Ziel ist es, ein Mammut-Höhlengemälde zu vollenden, bevor euch die Wildnis zu sehr zusetzt.",
+   "descLang": "de",
+   "edition": "Deutsch (Hans im Glück)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__itemrep@2x/img/qQ968jxrSME_x7OhQT-dCqsqars=/fit-in/492x600/filters:strip_icc()/pic6039256.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 104006,
+   "title": "Village",
+   "bgg": "Village",
+   "year": 2011,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 12,
+   "rating": 7.48,
+   "weight": 3.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Landwirtschaft",
+    "Mittelalter"
+   ],
+   "desc": "Ihr lenkt eine Familie durch mehrere Generationen in einem mittelalterlichen Dorf. Jede Aktion kostet Zeit, Familienmitglieder altern und sterben – wer im Dorfchronik einen ehrenvollen Platz bekommt, punktet.",
+   "descLang": "de",
+   "edition": "Deutsch (eggertspiele/Pegasus) - neuere Auflage",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/5FBIAvZi3Sw8dvmfwwJTjg__itemrep@2x/img/7Ad4bC1rribAxF1n5otDRDhTH98=/fit-in/492x600/filters:strip_icc()/pic2760568.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 188920,
+   "title": "This War of Mine: Das Brettspiel",
+   "bgg": "This War of Mine: The Board Game",
+   "year": 2017,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    45,
+    120
+   ],
+   "age": 18,
+   "rating": 7.75,
+   "weight": 3.33,
+   "best": "1",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Ab 18"
+   ],
+   "desc": "Als Zivilisten im belagerten Kriegsgebiet versucht ihr gemeinsam zu überleben: Tagsüber baut ihr euer Versteck aus, nachts plündert ihr. Ein ernstes, erzählintensives Spiel über moralische Entscheidungen im Krieg.",
+   "descLang": "de",
+   "edition": "Deutsch (Galakta)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/gQOQW7p1RWHzY54Lrs-_pA__itemrep@2x/img/70MOsaz7sJFP5xysRmx26E1xOYU=/fit-in/492x600/filters:strip_icc()/pic3315915.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 424435,
+   "title": "Context",
+   "bgg": "Context",
+   "year": 2024,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 8,
+   "rating": 6.5,
+   "weight": 1.75,
+   "best": "5-6",
+   "coop": true,
+   "tags": [
+    "Deduktion",
+    "Partyspiel",
+    "Wortspiel"
+   ],
+   "desc": "Kooperatives Wortspiel: Ihr legt vier Ankerbegriffe fest und versucht, neue Begriffe auf einem gedanklichen Raster zwischen ihnen richtig einzuordnen. Viel Diskussion, wenig Regeln.",
+   "descLang": "de",
+   "edition": "Deutsch (Edition Spielwiese)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/9MtE63CvZwc0LpjDZXTA_A__itemrep@2x/img/FGgdct91ooG5ziLUn9C9gftg98U=/fit-in/492x600/filters:strip_icc()/pic8349101.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 261114,
+   "title": "Men at Work",
+   "bgg": "Men at Work",
+   "year": 2018,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 8,
+   "rating": 7.18,
+   "weight": 1.08,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit"
+   ],
+   "desc": "Ihr stapelt Bauarbeiter, Träger und Ziegel immer höher auf eine wackelige Baustelle. Jede Karte gibt vor, was verbaut werden muss – wer etwas fallen lässt, verliert Sicherheitspunkte.",
+   "descLang": "de",
+   "edition": "Deutsch (Pretzel Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/nVogtdDzfxKdH82J-bh5_w__itemrep@2x/img/Cmxp510P57T-FzkNWrVhpcmfDh4=/fit-in/492x600/filters:strip_icc()/pic4318462.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 223953,
+   "title": "Kitchen Rush",
+   "bgg": "Kitchen Rush",
+   "year": 2017,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 12,
+   "rating": 7.2,
+   "weight": 2.2,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Echtzeit"
+   ],
+   "desc": "Kooperatives Echtzeitspiel mit Sanduhren: Ihr führt ein Restaurant, kauft Zutaten, kocht Gerichte und bedient Gäste, bevor die Zeit abläuft. Hektisch, kommunikativ und sehr spaßig.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/tNhxjR4AzMPY9WxOPS-gZQ__itemrep@2x/img/Q_nGJZ7PISwvQ9GAnANrtgYivLU=/fit-in/492x600/filters:strip_icc()/pic3559531.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 193214,
+   "title": "Meeple Circus",
+   "bgg": "Meeple Circus",
+   "year": 2017,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 8,
+   "rating": 7.01,
+   "weight": 1.4,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Tiere",
+    "Echtzeit"
+   ],
+   "desc": "Als Zirkusartisten stapelt ihr Meeple, Tiere und Akrobaten zu Figuren nach Vorlagekarten – zu Musik und auf Zeit. Ein Geschicklichkeitsspiel mit steigendem Schwierigkeitsgrad.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/jmdwGVSEsYR9WQ8_Cjjlhg__itemrep/img/px99pqobCVFrw53wNF3hErKRDkc=/fit-in/246x300/filters:strip_icc()/pic3895016.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 148443,
+   "title": "Talo",
+   "bgg": "Talo",
+   "year": 2014,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 6,
+   "rating": 6.71,
+   "weight": 1.63,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Würfel",
+    "Lernspiel",
+    "Rechnen"
+   ],
+   "desc": "Ein Familien-Rechenspiel mit Holzsteinen: Wer Zahlenwerte geschickt zusammensetzt, baut als Erster bis an die Spitze. Mathematik spielerisch verpackt.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Fq7tVlpTU0n-pzt5_cyyWw__itemrep/img/mX3C6fqldqqUxRGD0eI7osvObq8=/fit-in/246x300/filters:strip_icc()/pic1794022.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 121921,
+   "title": "Robinson Crusoe: Abenteuer auf der verfluchten Insel",
+   "bgg": "Robinson Crusoe: Adventures on the Cursed Island",
+   "year": 2012,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 7.71,
+   "weight": 3.83,
+   "best": "1-2",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Kampf"
+   ],
+   "desc": "Gestrandet auf einer verfluchten Insel müsst ihr kooperativ ein Szenario erfüllen: Unterschlupf bauen, Nahrung sammeln, Inselteile erkunden. Hart, unberechenbar und sehr thematisch.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/zvHPgrNb9mgkHQk-BwVemA__itemrep@2x/img/x3GbiIJRt5FxDw9GWrqFD9i3cIY=/fit-in/492x600/filters:strip_icc()/pic6026697.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 36218,
+   "title": "Dominion: Basisspiel",
+   "bgg": "Dominion",
+   "year": 2008,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 13,
+   "rating": 7.6,
+   "weight": 2.34,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Mittelalter"
+   ],
+   "desc": "Der Klassiker des Deckbaus: Jeder startet mit dem gleichen kleinen Kartendeck und kauft Aktions-, Geld- und Siegpunktkarten aus einem gemeinsamen Angebot. Jede Partie spielt sich durch die zufällige Kartenauswahl anders.",
+   "descLang": "de",
+   "edition": "Deutsch (Rio Grande Games) - 1. Edition",
+   "expansions": [
+    {
+     "id": 171915,
+     "title": "Dominion: Abenteuer"
+    },
+    {
+     "id": 51811,
+     "title": "Dominion: Seaside"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__itemrep@2x/img/6pTUe8e0xuNPTFgNMYabr7zg4ks=/fit-in/492x600/filters:strip_icc()/pic394356.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 300905,
+   "title": "Top Ten",
+   "bgg": "Top Ten",
+   "year": 2020,
+   "players": [
+    4,
+    9
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 14,
+   "rating": 7.35,
+   "weight": 1.08,
+   "best": "6-7",
+   "coop": true,
+   "tags": [
+    "Partyspiel"
+   ],
+   "desc": "Kooperatives Partyspiel: Ein Kapitän bekommt eine geheime Zahl von 1 bis 10, und alle beschreiben zu einem verrückten Thema etwas, das diesem Wert entspricht. Der Kapitän muss die Antworten in die richtige Reihenfolge bringen.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__itemrep@2x/img/Sv9TAV7XQ_t-LHPT87ixUdLBuFA=/fit-in/492x600/filters:strip_icc()/pic5212719.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 334137,
+   "title": "Top Ten 18+",
+   "bgg": "Top Ten 18+",
+   "year": 2021,
+   "players": [
+    4,
+    9
+   ],
+   "time": [
+    20,
+    40
+   ],
+   "age": 18,
+   "rating": 7.21,
+   "weight": 1.08,
+   "best": "6-7",
+   "coop": true,
+   "tags": [
+    "Ab 18",
+    "Partyspiel"
+   ],
+   "desc": "Die Erwachsenenversion von Top Ten mit frechen, schlüpfrigen Themen. Gleiches Prinzip: Antworten zur geheimen Zahl formulieren und richtig sortieren lassen.",
+   "descLang": "de",
+   "edition": "Deutsch - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/eYMLFAmqqNwOb0i7iqTudQ__itemrep@2x/img/40A12-iU1msZHIZeBneGKaW_IAY=/fit-in/492x600/filters:strip_icc()/pic6053974.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 263089,
+   "title": "Zoocracy",
+   "bgg": "Zoocracy",
+   "year": 2019,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 12,
+   "rating": 6.32,
+   "weight": 3.0,
+   "best": "4-6",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Bluff",
+    "Verhandeln"
+   ],
+   "desc": "Als Tierparteien kämpft ihr um Wahlen, Ämter und Gesetze im Zoo-Parlament. Verhandeln, Druck machen und Bündnisse schmieden – sprachunabhängig gestaltet.",
+   "descLang": "de",
+   "edition": "Englisch (Haas Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/WIlnh0nKLKkMqxj5l6kV-A__itemrep@2x/img/yaiNmNHBAwUWIN9XVjnx5ZTuk6k=/fit-in/492x600/filters:strip_icc()/pic4898225.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 242,
+   "title": "Junta",
+   "bgg": "Junta",
+   "year": 1979,
+   "players": [
+    2,
+    7
+   ],
+   "time": [
+    240,
+    240
+   ],
+   "age": 16,
+   "rating": 6.69,
+   "weight": 2.86,
+   "best": "7",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Humor",
+    "Verhandeln"
+   ],
+   "desc": "In einer fiktiven Bananenrepublik steckt ihr als Familien Auslandshilfe in eure Schweizer Konten. Abstimmungen, Attentate und Putschversuche machen das politische Chaos komplett.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/CJdl6aOlXL1FyXG7hfSJQg__itemrep@2x/img/wzyHivlibIZ8BpeJ1ncphkRk00E=/fit-in/492x600/filters:strip_icc()/pic2497596.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 220308,
+   "title": "Gaia Project",
+   "bgg": "Gaia Project",
+   "year": 2017,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    150
+   ],
+   "age": 12,
+   "rating": 8.35,
+   "weight": 4.4,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Zivilisation",
+    "Wirtschaft",
+    "Science-Fiction"
+   ],
+   "desc": "Ihr entwickelt Völker im Weltraum, besiedelt Planeten, wandelt sie um und baut Technologien aus. Der Nachfolger von Terra Mystica – asymmetrisch, tiefgehend und strategisch anspruchsvoll.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/hGWFm3hbMlCDsfCsauOQ4g__itemrep@2x/img/2rAPBRZ9t70zieK9W9f04CVYbrI=/fit-in/492x600/filters:strip_icc()/pic5375625.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 383179,
+   "title": "Age of Innovation",
+   "bgg": "Age of Innovation",
+   "year": 2023,
+   "players": [
+    1,
+    5
+   ],
+   "time": [
+    40,
+    200
+   ],
+   "age": 14,
+   "rating": 8.41,
+   "weight": 4.25,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Zivilisation",
+    "Wirtschaft",
+    "Fantasy"
+   ],
+   "desc": "Neuauflage des Terra-Mystica-Prinzips: Asymmetrische Völker gestalten Landschaften um, bauen Siedlungen und entwickeln Innovationen. Sehr variabel und anspruchsvoll.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/D1vrcFEptCEoD8Z6s_iRfw__itemrep@2x/img/hp3aw2I9vgAjr88P3ueeocZSSCI=/fit-in/492x600/filters:strip_icc()/pic7430993.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 96613,
+   "title": "Alcatraz: Verrat hinter Gittern",
+   "bgg": "Alcatraz: The Scapegoat",
+   "year": 2011,
+   "players": [
+    3,
+    4
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 15,
+   "rating": 6.28,
+   "weight": 2.33,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "semi-kooperativ",
+    "Bluff",
+    "Verhandeln"
+   ],
+   "desc": "Ihr arbeitet zusammen, um aus Alcatraz auszubrechen – doch in jeder Runde wird einer zum Sündenbock und muss allein klarkommen. Kooperation und Verrat im ständigen Wechsel.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/XLd0BYE82k7qn6KsBJuBpw__itemrep@2x/img/Iohg93EAPySDdLwhjWKIb5DW4uk=/fit-in/492x600/filters:strip_icc()/pic1345064.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 39856,
+   "title": "Dixit",
+   "bgg": "Dixit",
+   "year": 2008,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 8,
+   "rating": 7.18,
+   "weight": 1.19,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Humor",
+    "Partyspiel"
+   ],
+   "desc": "Ein Erzähler beschreibt eine traumhafte Bildkarte mit einem Wort oder Satz, die anderen legen passende Karten dazu. Ziel: weder zu offensichtlich noch zu kryptisch zu sein.",
+   "descLang": "de",
+   "edition": "Deutsch (Libellud)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__itemrep@2x/img/KLwExlTzRJJWirlhiyev9WV_pXQ=/fit-in/492x600/filters:strip_icc()/pic6738336.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 198454,
+   "title": "When I Dream",
+   "bgg": "When I Dream",
+   "year": 2016,
+   "players": [
+    4,
+    10
+   ],
+   "time": [
+    20,
+    40
+   ],
+   "age": 8,
+   "rating": 6.92,
+   "weight": 1.19,
+   "best": "6-7",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Deduktion",
+    "Partyspiel",
+    "Echtzeit"
+   ],
+   "desc": "Ein Spieler träumt mit verbundenen Augen, die anderen geben ihm Hinweise auf Begriffe – als gute Feen, böse Kobolde oder schelmische Sandmännchen. Am Ende erzählt der Träumer seinen Traum nach.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/E7bmvTXE2dWskxFaMwXYrA__itemrep@2x/img/S_Q-u3J0wZVJBOEhDy36A2FR8KE=/fit-in/492x600/filters:strip_icc()/pic3747128.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 13,
+   "title": "Die Siedler von Catan",
+   "bgg": "Catan",
+   "year": 1995,
+   "players": [
+    3,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 10,
+   "rating": 7.09,
+   "weight": 2.28,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Verhandeln"
+   ],
+   "desc": "Der Klassiker: Ihr besiedelt die Insel Catan, baut Straßen, Siedlungen und Städte und handelt kräftig mit Rohstoffen. Würfelglück und Verhandlungsgeschick entscheiden.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos) - alte Ausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/0XODRpReiZBFUffEcqT5-Q__itemrep@2x/img/81lS9PRn2JwyE4br1l7Z5fgSyFo=/fit-in/492x600/filters:strip_icc()/pic9156909.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 158899,
+   "title": "Colt Express",
+   "bgg": "Colt Express",
+   "year": 2014,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    40,
+    40
+   ],
+   "age": 10,
+   "rating": 7.1,
+   "weight": 1.83,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Wilder Westen",
+    "Bluff",
+    "Kampf"
+   ],
+   "desc": "Als Banditen überfallt ihr einen Zug im Wilden Westen. Aktionen werden vorausgeplant und dann nacheinander ausgeführt – das sorgt für herrliches Chaos, wenn Pläne durchkreuzt werden.",
+   "descLang": "de",
+   "edition": "Deutsch (Ludonaute)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/2HKX0QANk_DY7CIVK5O5fQ__itemrep@2x/img/XeJfZ66mTVfFmljMASTidQWzgpE=/fit-in/492x600/filters:strip_icc()/pic2869710.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 29805,
+   "title": "Ein bisschen Mord muss sein",
+   "bgg": "Petits Meurtres & Faits Divers",
+   "year": 2007,
+   "players": [
+    4,
+    7
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 12,
+   "rating": 6.92,
+   "weight": 1.74,
+   "best": "7",
+   "coop": false,
+   "tags": [
+    "Deduktion",
+    "Krimi"
+   ],
+   "desc": "Ein Inspektor verhört die Verdächtigen, die jeweils eine Geschichte mit vorgegebenen Wörtern erzählen müssen. Nur der Mörder hat andere Wörter – kann er sich herausreden?",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__itemrep/img/Igk6rdY6xlKiik7Otkw_kgma6lc=/fit-in/246x300/filters:strip_icc()/pic575745.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 176494,
+   "title": "Isle of Skye: Vom Häuptling zum König",
+   "bgg": "Isle of Skye: From Chieftain to King",
+   "year": 2015,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    30,
+    50
+   ],
+   "age": 8,
+   "rating": 7.38,
+   "weight": 2.26,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Gebietsaufbau"
+   ],
+   "desc": "Als Clanchefs auf der Isle of Skye legt ihr Landschaftsplättchen und setzt selbst Preise fest. Wechselnde Wertungen sorgen dafür, dass jede Partie anders gewertet wird.",
+   "descLang": "de",
+   "edition": "Deutsch (Lookout)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__itemrep@2x/img/MIFtfR80cTDQOmm6gF3tQ7tAqlE=/fit-in/492x600/filters:strip_icc()/pic2524838.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 30549,
+   "title": "Pandemic",
+   "bgg": "Pandemic",
+   "year": 2008,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 8,
+   "rating": 7.51,
+   "weight": 2.39,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Medizin",
+    "Reisen"
+   ],
+   "desc": "Vier Seuchen breiten sich weltweit aus, und ihr müsst als Team mit unterschiedlichen Rollen Heilmittel finden, bevor alles kippt. Der Klassiker des kooperativen Spiels.",
+   "descLang": "de",
+   "edition": "Deutsch (Z-Man) - englischer Titel auf der Schachtel",
+   "expansions": [
+    {
+     "id": 137136,
+     "title": "Pandemie: Im Labor"
+    },
+    {
+     "id": 40849,
+     "title": "Pandemie: Auf Messers Schneide"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__itemrep@2x/img/qnS9n-lo85ht2reXk7MsdbgeQfM=/fit-in/492x600/filters:strip_icc()/pic1534148.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 180263,
+   "title": "The 7th Continent",
+   "bgg": "The 7th Continent",
+   "year": 2017,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    5,
+    1000
+   ],
+   "age": 14,
+   "rating": 7.71,
+   "weight": 2.9,
+   "best": "1-2",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kartenspiel",
+    "Erkundung"
+   ],
+   "desc": "Ein kartengesteuertes Erkundungsabenteuer: Ihr reist auf einen mysteriösen Kontinent, um einen Fluch zu brechen. Eine Partie ist eine lange Reise, die gespeichert und später fortgesetzt werden kann.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/OYne8uBCHv5oEgRfpOrV0A__itemrep@2x/img/jNuMwAyNHnQ4QlmGX4GPrCK29Sg=/fit-in/492x600/filters:strip_icc()/pic2648303.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 258308,
+   "title": "Fuji",
+   "bgg": "Fuji",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 10,
+   "rating": 6.59,
+   "weight": 2.16,
+   "best": "3",
+   "coop": true,
+   "tags": [
+    "Würfel"
+   ],
+   "desc": "Der Fuji bricht aus und ihr flieht gemeinsam vor der Lava. Jeder würfelt hinter einem Sichtschirm und sieht nur die Würfel seiner Nachbarn – mit knappen Andeutungen müsst ihr euch abstimmen.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__itemrep@2x/img/UEMJMurH_b2TWYL2AIFDkj4Haxk=/fit-in/492x600/filters:strip_icc()/pic4264971.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 31624,
+   "title": "Sechsstädtebund",
+   "bgg": "League of Six",
+   "year": 2007,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    75,
+    120
+   ],
+   "age": 12,
+   "rating": 6.8,
+   "weight": 2.88,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Mittelalter"
+   ],
+   "desc": "Im Lausitz des 15. Jahrhunderts reist ihr durch die Städte des Sechsstädtebundes und sammelt Waren und Privilegien. Mit Bieten und Kalkül sichert ihr euch die wertvollsten Gunstplättchen.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger/CGE)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/a8syc3DFcDpa1zm_mfNYXw__itemrep@2x/img/9T3Ej5yQFQPvwToArs3Jkc8EN1U=/fit-in/492x600/filters:strip_icc()/pic273655.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 31481,
+   "title": "Galaxy Trucker",
+   "bgg": "Galaxy Trucker",
+   "year": 2007,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 10,
+   "rating": 7.32,
+   "weight": 2.33,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Echtzeit",
+    "Science-Fiction",
+    "Weltraum"
+   ],
+   "desc": "In einer Echtzeitphase baut ihr Raumschiffe aus Bauteilen zusammen, dann fliegt ihr durch Meteoriten, Piraten und Planeten. Was abbricht, ist weg – wer heil ankommt, verdient.",
+   "descLang": "de",
+   "edition": "Englisch (CGE) - Originalausgabe 2007",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__itemrep@2x/img/7In0HG1dXOR2vnopTWjXnG-BqM4=/fit-in/492x600/filters:strip_icc()/pic3926631.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 385529,
+   "title": "The Vale of Eternity",
+   "bgg": "The Vale of Eternity",
+   "year": 2023,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 14,
+   "rating": 7.59,
+   "weight": 2.15,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy",
+    "Mythologie"
+   ],
+   "desc": "Als Monsterbändiger draftet ihr Wesen aus fünf Elementen und setzt deren Fähigkeiten geschickt zu Kombos ein. Wer am meisten Punkte über zehn Runden sammelt, gewinnt.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/yWwckUmFXuGXxp41-vFaVQ__itemrep@2x/img/7VR27OwgARFwW6ealgj1EDWf9fE=/fit-in/492x600/filters:strip_icc()/pic7461472.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 414317,
+   "title": "Harmonies",
+   "bgg": "Harmonies",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 10,
+   "rating": 8.04,
+   "weight": 2.01,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Abstrakt",
+    "Tiere",
+    "Natur & Umwelt"
+   ],
+   "desc": "Ihr baut Landschaften aus farbigen Spielsteinen – Berge, Wälder, Flüsse, Gebäude – und schafft dadurch passende Lebensräume für Tiere. Ein ruhiges, elegantes Legespiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Libellud)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__itemrep@2x/img/eRw-ai-NVnY8tRnRrM-IGbHgW4M=/fit-in/492x600/filters:strip_icc()/pic8026369.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 237182,
+   "title": "Root",
+   "bgg": "Root",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 14,
+   "rating": 8.07,
+   "weight": 3.85,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Fantasy",
+    "Verhandeln"
+   ],
+   "desc": "Asymmetrischer Kampf um einen Wald: Die Katzen bauen eine Industrie auf, die Vögel folgen strengen Dekreten, die Allianz sammelt Unterstützer und der Vagabund geht eigene Wege. Jede Fraktion spielt sich völlig anders.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [
+    {
+     "id": 241386,
+     "title": "Root: Die Flussvolk-Erweiterung"
+    },
+    {
+     "id": 272637,
+     "title": "Root: Die Unterwelt-Erweiterung"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__itemrep@2x/img/ws8Cu10dtH9Dk0bzuc4xHmIKDEc=/fit-in/492x600/filters:strip_icc()/pic4254509.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 162886,
+   "title": "Spirit Island",
+   "bgg": "Spirit Island",
+   "year": 2017,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    90,
+    120
+   ],
+   "age": 13,
+   "rating": 8.34,
+   "weight": 4.08,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Natur & Umwelt",
+    "Fantasy",
+    "Mythologie"
+   ],
+   "desc": "Als Naturgeister verteidigt ihr gemeinsam eine Insel gegen Kolonisatoren. Mit einzigartigen Kräften jedes Geistes verjagt ihr die Eindringlinge – kooperativ, komplex und hochgelobt.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [
+    {
+     "id": 193065,
+     "title": "Spirit Island: Ast und Tatze"
+    },
+    {
+     "id": 262722,
+     "title": "Spirit Island: Zerklüftete Erde"
+    },
+    {
+     "id": 365137,
+     "title": "Spirit Island: Natur erwacht"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__itemrep@2x/img/-avAay86cuC29LAZVlTE84r5SSA=/fit-in/492x600/filters:strip_icc()/pic7013651.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 45315,
+   "title": "Dungeon Lords",
+   "bgg": "Dungeon Lords",
+   "year": 2009,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    90,
+    90
+   ],
+   "age": 12,
+   "rating": 7.34,
+   "weight": 3.58,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Fantasy",
+    "Kampf"
+   ],
+   "desc": "Ihr seid böse Dungeon-Herren, baut Gänge, stellt Monster und Fallen auf und wehrt die Helden ab. Ein humorvolles, aber knackiges Worker-Placement-Spiel von Vlaada Chvátil.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger/CGE)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/7B3t9ZgAvTqaAMsrPsBjPg__itemrep@2x/img/Q8LPT9CFauvuMjTWsXCvMXBT9po=/fit-in/492x600/filters:strip_icc()/pic569340.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 205637,
+   "title": "Arkham Horror: Das Kartenspiel",
+   "bgg": "Arkham Horror: The Card Game",
+   "year": 2016,
+   "players": [
+    1,
+    2
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 8.11,
+   "weight": 3.57,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kartenspiel",
+    "LCG"
+   ],
+   "desc": "Living-Card-Game im Lovecraft-Kosmos: Ein oder zwei Ermittler bestreiten mit eigenen Decks eine Kampagne aus verbundenen Szenarien. Erzählstark, mit dauerhafter Charakterentwicklung.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - ursprüngliche Grundbox 2016",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__itemrep@2x/img/bI4T-6lJDGNOkRW_gkyaUeDlmmo=/fit-in/492x600/filters:strip_icc()/pic3122349.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 207830,
+   "title": "5-Minute Dungeon",
+   "bgg": "5-Minute Dungeon",
+   "year": 2017,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    5,
+    30
+   ],
+   "age": 8,
+   "rating": 6.89,
+   "weight": 1.13,
+   "best": "4-5",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy",
+    "Kampf"
+   ],
+   "desc": "Fünf Minuten, ein Dungeon: Ihr legt in Echtzeit gemeinsam passende Symbolkarten auf Monster und Hindernisse. Hektischer, kooperativer Spaß für zwischendurch.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/uR7RqGbua7h_Z74fmz_-ng__itemrep/img/RNSZNm6jje9ttQI59g6yzB5nBug=/fit-in/246x300/filters:strip_icc()/pic9630053.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 230802,
+   "title": "Azul",
+   "bgg": "Azul",
+   "year": 2017,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 8,
+   "rating": 7.71,
+   "weight": 1.77,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Abstrakt",
+    "Renaissance"
+   ],
+   "desc": "Als Kunsthandwerker gestaltet ihr Palastwände mit Azulejo-Fliesen. Geschicktes Nehmen aus den Auslagen und präzises Legen bringen Punkte, Überschüsse kosten welche.",
+   "descLang": "de",
+   "edition": "Deutsch (Next Move)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__itemrep@2x/img/PH6uta5QGxUHg7aZ609yifJQrhY=/fit-in/492x600/filters:strip_icc()/pic6973671.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 287954,
+   "title": "Azul: Der Sommerpavillon",
+   "bgg": "Azul: Summer Pavilion",
+   "year": 2019,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 8,
+   "rating": 7.55,
+   "weight": 2.08,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Abstrakt",
+    "Puzzle"
+   ],
+   "desc": "Variante von Azul: Ihr legt rautenförmige Fliesen auf Sternmuster, wobei eine wechselnde Jokerfarbe pro Runde neue Möglichkeiten eröffnet. Etwas mehr Planung als im Original.",
+   "descLang": "de",
+   "edition": "Deutsch (Next Move) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/843kZ6WR0HfyXWEybA6L7A__itemrep@2x/img/d_cBpt9g8C4iWTy_Cd_Z0mjZPLM=/fit-in/492x600/filters:strip_icc()/pic4930887.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 346965,
+   "title": "Azul: Die Gärten der Königin",
+   "bgg": "Azul: Queen's Garden",
+   "year": 2021,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    60
+   ],
+   "age": 10,
+   "rating": 7.4,
+   "weight": 2.93,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Abstrakt",
+    "Puzzle",
+    "Renaissance"
+   ],
+   "desc": "Die komplexeste Azul-Variante: Ihr gestaltet einen Garten aus sechseckigen Plättchen und Ornamenten, kombiniert Farben und Motive. Mehr Puzzle und mehr Planung.",
+   "descLang": "de",
+   "edition": "Deutsch (Next Move) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/l-NBWJ1gIcfOCfrvAw8qvw__itemrep@2x/img/0V8B7psGv7tzvqSeAzJiuIMNx8c=/fit-in/492x600/filters:strip_icc()/pic6389125.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 340466,
+   "title": "Abgrundtief",
+   "bgg": "Unfathomable",
+   "year": 2021,
+   "players": [
+    3,
+    6
+   ],
+   "time": [
+    120,
+    240
+   ],
+   "age": 14,
+   "rating": 7.45,
+   "weight": 3.13,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Bluff",
+    "Deduktion",
+    "Fantasy"
+   ],
+   "desc": "Auf einem Dampfer 1913 wird die Reise von Tiefen Wesen bedroht. Menschen versuchen das Schiff zu retten, während versteckte Hybriden sabotieren – ein langes Spiel mit verborgenen Rollen.",
+   "descLang": "de",
+   "edition": "Deutsch (Fantasy Flight)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__itemrep@2x/img/B9kp2OMb57n4AnO7uC_tx7onhaI=/fit-in/492x600/filters:strip_icc()/pic8317346.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 338960,
+   "title": "Slay the Spire: Das Brettspiel",
+   "bgg": "Slay the Spire: The Board Game",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    150
+   ],
+   "age": 12,
+   "rating": 8.6,
+   "weight": 2.91,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Die Brettspielumsetzung des Videospiels: Ihr baut im Kampf gegen Monster ein Deck auf und klettert gemeinsam den Turm hinauf. Kooperativ, mit vielen Kartenkombos.",
+   "descLang": "de",
+   "edition": "Deutsch (Contention Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/PQzVclEoOQ_wr4e1V86kxA__itemrep@2x/img/-46swiY5b8F2Gv6nplJvhSoWdmY=/fit-in/492x600/filters:strip_icc()/pic8157856.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 240980,
+   "title": "Blood on the Clocktower",
+   "bgg": "Blood on the Clocktower",
+   "year": 2022,
+   "players": [
+    5,
+    21
+   ],
+   "time": [
+    30,
+    120
+   ],
+   "age": 15,
+   "rating": 8.31,
+   "weight": 3.01,
+   "best": "9-12",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Bluff",
+    "Deduktion",
+    "Krimi"
+   ],
+   "desc": "Ein Social-Deduction-Spiel für große Gruppen mit Erzähler: Ein Dämon und seine Diener verstecken sich im Dorf, die Guten versuchen sie mit Rollenfähigkeiten zu enttarnen. Auch Tote reden weiter mit.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__itemrep@2x/img/f8s-g70BViz6Thkzu5_jYoGf8BA=/fit-in/492x600/filters:strip_icc()/pic7009391.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 68448,
+   "title": "7 Wonders",
+   "bgg": "7 Wonders",
+   "year": 2010,
+   "players": [
+    2,
+    7
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 7.66,
+   "weight": 2.31,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Antike",
+    "Kartenspiel",
+    "Städtebau"
+   ],
+   "desc": "Ihr führt eine antike Zivilisation durch drei Zeitalter und draftet Karten für Rohstoffe, Militär, Wissenschaft und Bauwerke. Alle spielen gleichzeitig, daher auch mit vielen Personen flott.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos) - 1. Edition",
+   "expansions": [
+    {
+     "id": 111661,
+     "title": "7 Wonders: Cities"
+    },
+    {
+     "id": 92539,
+     "title": "7 Wonders: Leaders"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__itemrep@2x/img/C1Q2lgN2URAqsAtanK5XI72phN8=/fit-in/492x600/filters:strip_icc()/pic7149798.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 246192,
+   "title": "Gizmos",
+   "bgg": "Gizmos",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    40,
+    50
+   ],
+   "age": 14,
+   "rating": 7.36,
+   "weight": 2.08,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Science-Fiction"
+   ],
+   "desc": "Ihr baut Maschinen aus Bauteilkarten, die sich gegenseitig auslösen und Kettenreaktionen erzeugen. Leichtes Engine-Building mit schönem Murmelspender.",
+   "descLang": "de",
+   "edition": "Deutsch (CMON)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/zin82Hg4MXck86t8fzbsdA__itemrep@2x/img/oBCrkKnP0CUu0OvYln-Rb-RYgyI=/fit-in/492x600/filters:strip_icc()/pic4169718.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 396989,
+   "title": "Evenfall",
+   "bgg": "Evenfall",
+   "year": 2023,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 7.59,
+   "weight": 3.09,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Als magische Clans schickt ihr Hexen durch Portale des Weltenbaums, um Orte der Macht zu kontrollieren. Ein Karten- und Engine-Building-Spiel mit Worker-Placement-Elementen.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/hEbikkJceop4K5OIVPOmSQ__itemrep@2x/img/WjMdIiVR_Hpj3KGfFTeMMLUtieM=/fit-in/492x600/filters:strip_icc()/pic7657810.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 224517,
+   "title": "Brass: Birmingham",
+   "bgg": "Brass: Birmingham",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 8.56,
+   "weight": 3.86,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Aufklärung",
+    "Wirtschaft",
+    "Industrie"
+   ],
+   "desc": "Ihr baut als Unternehmer während der industriellen Revolution Fabriken, Kanäle und Eisenbahnen in Birmingham. Ein tiefgehendes Wirtschaftsspiel, regelmäßig an der Spitze der BGG-Rangliste.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/x3zxjr-Vw5iU4yDPg70Jgw__itemrep@2x/img/2FLfeGWkuKb1KEkjl1fO9MFsdHQ=/fit-in/492x600/filters:strip_icc()/pic3490053.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 83330,
+   "title": "Villen des Wahnsinns",
+   "bgg": "Mansions of Madness",
+   "year": 2011,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    120,
+    180
+   ],
+   "age": 13,
+   "rating": 7.25,
+   "weight": 3.24,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Fantasy"
+   ],
+   "desc": "Ein Spieler ist der Bewahrer, der die anderen Ermittler in einem Spukhaus mit Monstern und Rätseln bedrängt. Szenarien mit festen Handlungssträngen im Lovecraft-Stil (1. Edition).",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - 1. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/JtjGOgkaIxnLUeoV56cWFQ__itemrep@2x/img/I7HgSw9OBnejHOwHurTOF16MWzE=/fit-in/492x600/filters:strip_icc()/pic814011.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 113924,
+   "title": "Zombicide",
+   "bgg": "Zombicide",
+   "year": 2012,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 14,
+   "rating": 7.08,
+   "weight": 2.53,
+   "best": "3,6",
+   "coop": true,
+   "tags": [
+    "Kampf",
+    "Horror",
+    "Miniaturen"
+   ],
+   "desc": "Gemeinsam kämpft ihr euch als Überlebende durch zombieverseuchte Straßen, sucht Waffen und erfüllt Missionen. Je mehr Erfahrung, desto mehr Zombies – kooperativ mit vielen Miniaturen.",
+   "descLang": "de",
+   "edition": "Deutsch (CMON/Guillotine Games) - Season 1",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/ZqjfzvtaTIT5FYp1D2CfKw__itemrep/img/lXWYSxxNsi4RGF-SFjIm7iF89cw=/fit-in/246x300/filters:strip_icc()/pic1196191.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 137988,
+   "title": "Zombicide Season 2: Prison Outbreak",
+   "bgg": "Zombicide Season 2: Prison Outbreak",
+   "year": 2013,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 13,
+   "rating": 7.34,
+   "weight": 2.67,
+   "best": "2-3,6",
+   "coop": true,
+   "tags": [
+    "Horror",
+    "Miniaturen",
+    "Zombies"
+   ],
+   "desc": "Eigenständige Zombicide-Staffel im Gefängnis: neue Überlebende, Berserker-Zombies und Gefängnis-Kacheln. Kooperativ, mit dem Grundspiel kombinierbar.",
+   "descLang": "de",
+   "edition": "Deutsch (CMON/Guillotine Games) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/bV7_KecPk-fONtD80L-rLA__itemrep@2x/img/o6Nh2s8oJw4UE0yxyqHHpv59ZM0=/fit-in/492x600/filters:strip_icc()/pic1805937.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 220624,
+   "title": "Dino Party",
+   "bgg": "Dino Party",
+   "year": 2018,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    15,
+    20
+   ],
+   "age": 6,
+   "rating": 5.56,
+   "weight": 1.0,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Kinderspiel",
+    "Partyspiel"
+   ],
+   "desc": "Ihr schnippt Dinosaurier-Meeple auf einen Spielplan, um sie vor dem Untergang zu retten. Felder und Höhlen bringen Punkte, Dschungel und Meer bergen Gefahren – ein Geschicklichkeitsspiel für Familien.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/r3WzDkdSBchqeEo3fauDLA__itemrep@2x/img/zhl3MSs86vdJSs7Fje5RwPwYs64=/fit-in/492x600/filters:strip_icc()/pic3677653.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 251442,
+   "title": "Liberation",
+   "bgg": "Liberation",
+   "year": 2019,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 12,
+   "rating": 6.79,
+   "weight": 2.32,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Deduktion",
+    "Erkundung"
+   ],
+   "desc": "Zweipersonen-Deduktionsspiel: Die Dynastie sucht die geheime Rebellenbasis, die Liberation versucht, sie mit Bluff und Täuschung zu schützen. Asymmetrisch und spannend.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/NGOPT4gedNfJz2YQwAQkxw__itemrep@2x/img/3dC8uo51xj7Q4-MBK-OHwMSAlm4=/fit-in/492x600/filters:strip_icc()/pic4526360.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 98778,
+   "title": "Hanabi",
+   "bgg": "Hanabi",
+   "year": 2010,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    25,
+    25
+   ],
+   "age": 8,
+   "rating": 7.03,
+   "weight": 1.69,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Deduktion",
+    "Gedächtnis"
+   ],
+   "desc": "Kooperatives Kartenspiel, bei dem ihr eure eigenen Karten nicht seht, nur die der anderen. Mit begrenzten Hinweisen versucht ihr gemeinsam ein perfektes Feuerwerk zu legen.",
+   "descLang": "de",
+   "edition": "Deutsch (Abacus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/JDVksMwfcqoem1k_xtZrOA__itemrep@2x/img/LyLpjMu9OT3JXpx6wSMp5hlG7yg=/fit-in/492x600/filters:strip_icc()/pic2007286.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 249763,
+   "title": "Claim 2",
+   "bgg": "Claim 2",
+   "year": 2018,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    25,
+    25
+   ],
+   "age": 10,
+   "rating": 6.92,
+   "weight": 1.58,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Eigenständige Fortsetzung von Claim mit fünf neuen Fraktionen. Wieder kämpft ihr in zwei Phasen um Anhänger für euren Thronanspruch – ein schnelles Stichspiel zu zweit.",
+   "descLang": "de",
+   "edition": "Deutsch (Game Factory) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/lLKWqJzEFSlOU8Cs5G54dg__itemrep@2x/img/bWYamxtT2g6E8eCT-52RojmPwQU=/fit-in/492x600/filters:strip_icc()/pic4059108.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 233961,
+   "title": "Claim",
+   "bgg": "Claim",
+   "year": 2017,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    25,
+    25
+   ],
+   "age": 10,
+   "rating": 6.89,
+   "weight": 1.65,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Zu zweit buhlt ihr im Stichspiel um Anhänger aus fünf Fraktionen, um den verwaisten Thron zu beanspruchen. In der ersten Phase gewinnt ihr Unterstützer, in der zweiten kämpft ihr damit.",
+   "descLang": "de",
+   "edition": "Deutsch (Game Factory)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/XTnU0KdAC1l4WxxGr46F-g__itemrep@2x/img/bRKOimIY97DQV1yuFAyDHgLAsIU=/fit-in/492x600/filters:strip_icc()/pic3714302.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 375651,
+   "title": "That's Not a Hat",
+   "bgg": "That's Not a Hat",
+   "year": 2023,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 8,
+   "rating": 6.95,
+   "weight": 1.08,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Gedächtnis"
+   ],
+   "desc": "Geschenke werden verdeckt weitergegeben, und man muss sich merken, was man hat. Wer beim Lügen erwischt wird oder falsch anzweifelt, kassiert Minuspunkte – ein flottes Gedächtnis- und Bluffspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Ravensburger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/y_8E6IhpFg5z-_9KHdQYYQ__itemrep@2x/img/sDT10WsHwFZ3IGO18_1LJSAtqNE=/fit-in/492x600/filters:strip_icc()/pic7386321.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 1117,
+   "title": "Kuhhandel",
+   "bgg": "You're Bluffing!",
+   "year": 1985,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 10,
+   "rating": 6.59,
+   "weight": 1.63,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Ihr versteigert Tiere und handelt in verdeckten Kuhhändeln um ganze Viergespanne. Bluff und Geldmanagement sind entscheidend – ein Klassiker der Familienkartenspiele.",
+   "descLang": "de",
+   "edition": "Deutsch (Ravensburger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/j7k4vyu3nOY0vOlizLznZQ__itemrep@2x/img/cq5pzIJRFVwltGunNneHFsKJO3U=/fit-in/492x600/filters:strip_icc()/pic1068602.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 204135,
+   "title": "Skyjo",
+   "bgg": "Skyjo",
+   "year": 2015,
+   "players": [
+    2,
+    8
+   ],
+   "time": [
+    15,
+    45
+   ],
+   "age": 8,
+   "rating": 6.62,
+   "weight": 1.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Zahlen"
+   ],
+   "desc": "Jeder hat ein verdecktes Kartenraster vor sich und versucht durch Tauschen, möglichst niedrige Punkte zu sammeln. Drei gleiche in einer Spalte verschwinden – ein leichtes Familienkartenspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Magilano)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__itemrep@2x/img/20BOisNKi9A7FIAUrCO6NyIDJrc=/fit-in/492x600/filters:strip_icc()/pic4559127.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 139030,
+   "title": "Mascarade",
+   "bgg": "Mascarade",
+   "year": 2013,
+   "players": [
+    2,
+    13
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 6.55,
+   "weight": 1.53,
+   "best": "6-8",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Mittelalter"
+   ],
+   "desc": "Jeder hat eine verdeckte Rolle mit besonderer Fähigkeit, doch Karten werden ständig heimlich getauscht. Wer weiß noch, wer er ist? Bluff für bis zu 13 Personen.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__itemrep@2x/img/WZ37aJm-R5zFH-_LbDKINxS6SWQ=/fit-in/492x600/filters:strip_icc()/pic1762410.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 18723,
+   "title": "Ja, Herr und Meister!",
+   "bgg": "Aye, Dark Overlord! The Red Box",
+   "year": 2005,
+   "players": [
+    4,
+    16
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 13,
+   "rating": 5.84,
+   "weight": 1.28,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy",
+    "Humor"
+   ],
+   "desc": "Als Goblin-Diener müsst ihr dem Dunklen Herrscher erklären, warum die Mission scheiterte – und die Schuld möglichst auf andere schieben. Ein Erzähl- und Partyspiel mit viel Improvisation.",
+   "descLang": "de",
+   "edition": "Deutsch - 2 Ausgaben vorhanden (rot und blau)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/rKOHJmJWSjKPMVGZlCr6vQ__itemrep@2x/img/GFu-2MhGidW5ZJoayMKEv2dNQzc=/fit-in/492x600/filters:strip_icc()/pic5335995.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 204466,
+   "title": "Dark Is the Night",
+   "bgg": "Dark Is the Night",
+   "year": 2017,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    1,
+    15
+   ],
+   "age": 10,
+   "rating": 5.89,
+   "weight": 1.33,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Bluff",
+    "Deduktion"
+   ],
+   "desc": "Zweipersonen-Spiel: Eine Jägerin verbringt eine Nacht im dunklen Wald, eine Bestie lauert jenseits des Feuerscheins. Ein kurzes Duell aus Bluff und Ahnung.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/vMemXSFmaRCkiacdaoJLYA__itemrep@2x/img/zXkZHxIXTFkZcVFVnH0Hr0Zmor0=/fit-in/492x600/filters:strip_icc()/pic3107145.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 270269,
+   "title": "Ninja Academy",
+   "bgg": "Ninja Academy",
+   "year": 2019,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 8,
+   "rating": 6.77,
+   "weight": 1.0,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Partyspiel"
+   ],
+   "desc": "Als Ninja-Lehrlinge besteht ihr kurze Prüfungen aus Geschick, Schnelligkeit und Konzentration – mal gegen alle, mal im Duell. Ein abwechslungsreiches Partyspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Spiel das!)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/jj1SVDp8hZjNFm2zfZPeBg__itemrep@2x/img/WV3o_EKBt22owulITSCOdtINZMk=/fit-in/492x600/filters:strip_icc()/pic4782718.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 269210,
+   "title": "Doppelt so clever",
+   "bgg": "Twice as Clever!",
+   "year": 2019,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 7.41,
+   "weight": 2.27,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Würfel",
+    "Zahlen"
+   ],
+   "desc": "Der Nachfolger von Ganz schön clever: Würfel werden gewählt, Felder auf Wertungsbögen angekreuzt, Bonusse ausgelöst. Neue Bereiche und Kombinationen für noch mehr Taktik.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__itemrep@2x/img/Ju3IEq0cinpRq5wmLsPKpxJkrkw=/fit-in/492x600/filters:strip_icc()/pic8014068.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 244522,
+   "title": "Ganz schön clever",
+   "bgg": "That's Pretty Clever!",
+   "year": 2018,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 8,
+   "rating": 7.55,
+   "weight": 1.85,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Würfel",
+    "Zahlen"
+   ],
+   "desc": "Ihr wählt Würfel aus, kreuzt Werte in farbigen Bereichen an und lost dabei Kettenreaktionen von Boni aus. Die übrigen Würfel nutzen die Mitspieler – ein kniffliges Roll-and-Write.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__itemrep@2x/img/bzdb5VmENNx4IspduKOAbrAQlZo=/fit-in/492x600/filters:strip_icc()/pic8014078.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 329839,
+   "title": "So Kleever!",
+   "bgg": "So Clover!",
+   "year": 2021,
+   "players": [
+    3,
+    6
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 7.59,
+   "weight": 1.13,
+   "best": "3-4",
+   "coop": true,
+   "tags": [
+    "Partyspiel",
+    "Wortspiel"
+   ],
+   "desc": "Kooperatives Assoziationsspiel: Jeder schreibt Hinweise zwischen Wortpaare auf seinem Kleeblatt, die anderen müssen die Karten wieder richtig zuordnen. Ruhig, gemeinschaftlich, clever.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/8oipK9-ivkn53h7L5U2Yfg__itemrep@2x/img/j2CdYjTUTcnPLZ8ApldgPz6vWR4=/fit-in/492x600/filters:strip_icc()/pic6588069.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 257527,
+   "title": "Trapwords: Im Labyrinth der Wortfallen",
+   "bgg": "Trapwords",
+   "year": 2018,
+   "players": [
+    4,
+    8
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 8,
+   "rating": 6.99,
+   "weight": 1.41,
+   "best": "6",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Erkundung",
+    "Fantasy",
+    "Partyspiel"
+   ],
+   "desc": "Zwei Teams treten in einem Dungeon an. Die Gegner legen geheim fest, welche Wörter beim Umschreiben eines Begriffs verboten sind – eine Tabu-Variante mit Fallen.",
+   "descLang": "de",
+   "edition": "Deutsch (CGE)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/aU1dLvPuTgGY0NsFajD9HQ__itemrep@2x/img/aDa-pvEj213zyP8mZ6YMXv17ftM=/fit-in/492x600/filters:strip_icc()/pic4327157.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 231962,
+   "title": "Krazy Wordz",
+   "bgg": "Krazy Wordz",
+   "year": 2016,
+   "players": [
+    3,
+    7
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 10,
+   "rating": 7.17,
+   "weight": 1.15,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Partyspiel",
+    "Wortspiel"
+   ],
+   "desc": "Ihr erfindet aus zufälligen Buchstaben Fantasiewörter zu Begriffen wie 'Zahnarzt-Horrorfilm'. Die anderen müssen erraten, welches Wort zu welchem Begriff gehört.",
+   "descLang": "de",
+   "edition": "Deutsch (Ravensburger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/MvqWTmPcCkyeZQdoc1hGLg__itemrep@2x/img/Nw5H-y-j6m9o3PEeEontmpxxlVQ=/fit-in/492x600/filters:strip_icc()/pic5663946.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 254640,
+   "title": "Just One",
+   "bgg": "Just One",
+   "year": 2018,
+   "players": [
+    3,
+    7
+   ],
+   "time": [
+    20,
+    60
+   ],
+   "age": 8,
+   "rating": 7.59,
+   "weight": 1.03,
+   "best": "6-7",
+   "coop": true,
+   "tags": [
+    "Deduktion",
+    "Partyspiel",
+    "Wortspiel"
+   ],
+   "desc": "Kooperatives Ratespiel: Alle schreiben ein Hinweiswort zum Begriff, doch doppelte Hinweise fallen weg. Der Ratende muss mit dem verbliebenen Rest auskommen – Spiel des Jahres 2019.",
+   "descLang": "de",
+   "edition": "2 Exemplare: Deutsch (Repos) / Deutsch (Repos) - 2. Exemplar, Neuauflage mit anderen Begriffen",
+   "expansions": [
+    {
+     "id": 317124,
+     "title": "Just One: Neue Begriffe"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/74haNunMBn85beBi-yIKwA__itemrep@2x/img/_YnnbMx98OBEUCz7tq4aKts3-rg=/fit-in/492x600/filters:strip_icc()/pic8669313.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 173346,
+   "title": "7 Wonders Duel",
+   "bgg": "7 Wonders Duel",
+   "year": 2015,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 8.07,
+   "weight": 2.23,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Antike",
+    "Kartenspiel",
+    "Städtebau"
+   ],
+   "desc": "Die Zwei-Personen-Variante von 7 Wonders: Ihr nehmt Karten aus einer Pyramidenauslage und strebt Siege durch Militär, Wissenschaft oder Punkte an. Kurz, taktisch, sehr beliebt.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__itemrep@2x/img/MfMm8FX7KX0xxieQowGXpPfJlh4=/fit-in/492x600/filters:strip_icc()/pic2576399.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 312484,
+   "title": "Die verlorenen Ruinen von Arnak",
+   "bgg": "Lost Ruins of Arnak",
+   "year": 2020,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    120
+   ],
+   "age": 12,
+   "rating": 8.09,
+   "weight": 2.94,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Kartenspiel",
+    "Erkundung"
+   ],
+   "desc": "Ihr erforscht eine Insel und ihre verlorenen Ruinen. Deckbau und Worker-Placement greifen ineinander: Karten bringen Ressourcen, Arbeiter erkunden neue Orte und Wächter.",
+   "descLang": "de",
+   "edition": "Deutsch (CGE)",
+   "expansions": [
+    {
+     "id": 341254,
+     "title": "Arnak: Die verschollene Expedition"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__itemrep@2x/img/hX4PzEbU71mE4VPlo3l-mLFC2W0=/fit-in/492x600/filters:strip_icc()/pic5674958.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 391163,
+   "title": "Mischwald",
+   "bgg": "Forest Shuffle",
+   "year": 2023,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    40,
+    60
+   ],
+   "age": 10,
+   "rating": 7.73,
+   "weight": 2.22,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Lernspiel"
+   ],
+   "desc": "Ihr pflanzt Bäume und siedelt an ihren Seiten Tiere und Pflanzen an. Durch geschickte Kombinationen entstehen Wertungsketten – ein Karten-Engine-Spiel mit Naturthema.",
+   "descLang": "de",
+   "edition": "Deutsch (Lookout)",
+   "expansions": [
+    {
+     "id": 424129,
+     "title": "Mischwald: Waldrand"
+    },
+    {
+     "id": 412576,
+     "title": "Mischwald: Alpin"
+    },
+    {
+     "id": 438231,
+     "title": "Mischwald: Entdeckungen"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/08bC8NviSTNc4Zvur4pueA__itemrep@2x/img/bfBHWEE4iEFwIlKUQbkut4izu4M=/fit-in/492x600/filters:strip_icc()/pic7578350.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 438402,
+   "title": "Mischwald Dartmoor",
+   "bgg": "Forest Shuffle: Dartmoor",
+   "year": 2025,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 10,
+   "rating": 7.7,
+   "weight": 2.29,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Lernspiel"
+   ],
+   "desc": "Eigenständige Mischwald-Ausgabe im Moorland von Dartmoor: Neue Gehölze, Pflanzen und Tiere, die sich wieder an Bäumen ansiedeln. Gleiches Prinzip wie im Original, mit dem Grundspiel kombinierbar.",
+   "descLang": "de",
+   "edition": "Deutsch (Lookout) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/OJoqz6Yzq1sUMxMQRyBPhA__itemrep@2x/img/AlR2KxyTJb3UgUsyIjFW_HL7ifQ=/fit-in/492x600/filters:strip_icc()/pic9821868.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 170416,
+   "title": "Vast: Die Kristallhöhlen",
+   "bgg": "Vast: The Crystal Caverns",
+   "year": 2016,
+   "players": [
+    1,
+    5
+   ],
+   "time": [
+    75,
+    150
+   ],
+   "age": 10,
+   "rating": 7.08,
+   "weight": 3.65,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Erkundung",
+    "Fantasy"
+   ],
+   "desc": "Völlig asymmetrisch: Ein Ritter, Goblins, ein Drache, die Höhle selbst und ein Dieb verfolgen jeweils eigene Siegbedingungen. Komplex, aber sehr originell.",
+   "descLang": "de",
+   "edition": "Deutsch (Leder Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/CeXtELC0X1xjwuend_7pTg__itemrep@2x/img/s_aDRQt37lGAdrQnLoMobzRRZ_c=/fit-in/492x600/filters:strip_icc()/pic2962290.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 244521,
+   "title": "Die Quacksalber von Quedlinburg",
+   "bgg": "Quacks",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 10,
+   "rating": 7.8,
+   "weight": 1.95,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Fantasy"
+   ],
+   "desc": "Ihr zieht als Quacksalber Zutaten aus einem Beutel und braut Tränke – doch zu viele Knallerbsen lassen den Kessel explodieren. Push-your-luck mit Beutelbau, Kennerspiel des Jahres 2018.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__itemrep@2x/img/c7pCgJKI_O0UOz1_lM49Z7N_rxw=/fit-in/492x600/filters:strip_icc()/pic8780293.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 328479,
+   "title": "Living Forest",
+   "bgg": "Living Forest",
+   "year": 2021,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    40,
+    40
+   ],
+   "age": 10,
+   "rating": 7.21,
+   "weight": 2.22,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Natur & Umwelt"
+   ],
+   "desc": "Als Naturgeister verdrängt ihr Onibi-Feuer und baut euer Deck aus Schutztieren auf. Drei Siegwege: Bäume pflanzen, Feuer löschen oder heilige Blumen sammeln.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/fPhdfZX9UTLr4-SVgK0zoQ__itemrep@2x/img/kiV6QoOhk-ae2Nv28OTpWQywbUg=/fit-in/492x600/filters:strip_icc()/pic5899025.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 368058,
+   "title": "Die Wölfe",
+   "bgg": "The Wolves",
+   "year": 2022,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    75,
+    75
+   ],
+   "age": 14,
+   "rating": 7.23,
+   "weight": 2.82,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Gebietsaufbau"
+   ],
+   "desc": "Ihr führt ein Wolfsrudel, erobert Reviere, rekrutiert einsame Wölfe und jagt Beute. Ein Gebietskontrollspiel mit Plättchen, bei dem man nicht zu weit in fremde Gebiete vordringen sollte.",
+   "descLang": "de",
+   "edition": "Deutsch (Skellig Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/6irYLjUf_o0rK7E_4qI-gw__itemrep@2x/img/VDYAHaQAAjgwL_Nrl9KMKVp0FcQ=/fit-in/492x600/filters:strip_icc()/pic6990829.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 370591,
+   "title": "Dorfromantik: Das Brettspiel",
+   "bgg": "Dorfromantik: The Board Game",
+   "year": 2022,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 8,
+   "rating": 7.57,
+   "weight": 1.64,
+   "best": "1-2",
+   "coop": true,
+   "tags": [
+    "Natur & Umwelt",
+    "Puzzle",
+    "Gebietsaufbau"
+   ],
+   "desc": "Kooperatives Legespiel: Ihr baut gemeinsam eine idyllische Landschaft aus Sechseckplättchen und erfüllt Aufträge. Über mehrere Partien schaltet ihr neue Inhalte frei – Spiel des Jahres 2023.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Nqw3SzV4JDd64lcDgytPEg__itemrep@2x/img/5V-CQwWFOf9zQJODWdYxQ36qZHE=/fit-in/492x600/filters:strip_icc()/pic7227691.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 342942,
+   "title": "Arche Nova",
+   "bgg": "Ark Nova",
+   "year": 2021,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    90,
+    150
+   ],
+   "age": 14,
+   "rating": 8.54,
+   "weight": 3.8,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Natur & Umwelt"
+   ],
+   "desc": "Ihr plant einen modernen Zoo, baut Gehege, siedelt Tiere an und unterstützt Artenschutzprojekte. Ein umfangreiches Engine-Building-Spiel mit über 250 Karten.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [
+    {
+     "id": 368966,
+     "title": "Arche Nova: Wasserwelten"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__itemrep@2x/img/Pr8zSaMINlALYjR0agud0_EFESs=/fit-in/492x600/filters:strip_icc()/pic6293412.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 251247,
+   "title": "Wasserkraft",
+   "bgg": "Barrage",
+   "year": 2019,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    90,
+    180
+   ],
+   "age": 14,
+   "rating": 8.13,
+   "weight": 4.12,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft",
+    "Natur & Umwelt",
+    "Industrie"
+   ],
+   "desc": "Ihr baut in den Alpen Staudämme, Leitungen und Kraftwerke, um Wasser für die Stromerzeugung zu nutzen – und anderen das Wasser abzugraben. Ein hartes Wirtschaftsspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/jEPmWvvYpqkWrKOzqIHFsg__itemrep@2x/img/aS773dDJTpgmO9UxQF-emlZpBeI=/fit-in/492x600/filters:strip_icc()/pic4336469.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 319910,
+   "title": "Pagan: Schicksal von Roanoke",
+   "bgg": "Pagan: Fate of Roanoke",
+   "year": 2022,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 12,
+   "rating": 7.83,
+   "weight": 3.05,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Abenteuer",
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Asymmetrisches Zweipersonenspiel im Jahr 1587: Eine Hexe versucht ein Ritual zu vollenden, ein Hexenjäger sucht ihre wahre Identität unter neun Dorfbewohnern. Deduktion und Bluff.",
+   "descLang": "de",
+   "edition": "Deutsch (Wyrmgold)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/UReUHUg3rKE0JkB2InwMfg__itemrep@2x/img/KJNWk2oOCtLDUAC6MSEx3oXrAu8=/fit-in/492x600/filters:strip_icc()/pic8063277.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 360692,
+   "title": "Septima",
+   "bgg": "Septima",
+   "year": 2023,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    50,
+    100
+   ],
+   "age": 12,
+   "rating": 7.32,
+   "weight": 3.67,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Fantasy",
+    "Mythologie"
+   ],
+   "desc": "Als Hexen wetteifert ihr darum, Nachfolgerin der Septima zu werden – durch Heilen, Tränkebrauen und Wahrsagen in den Dörfern. Doch Hexenjäger lauern, und ein Prozess kann euch zurückwerfen.",
+   "descLang": "de",
+   "edition": "Deutsch - Deluxe-Ausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/TEx3V_COEF6Vik8y3Ax3hA__itemrep@2x/img/dpvCYV-gVNxdwNbbhFmi2AB7NhA=/fit-in/492x600/filters:strip_icc()/pic6810993.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 266192,
+   "title": "Flügelschlag",
+   "bgg": "Wingspan",
+   "year": 2019,
+   "players": [
+    1,
+    5
+   ],
+   "time": [
+    40,
+    70
+   ],
+   "age": 10,
+   "rating": 7.99,
+   "weight": 2.48,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Lernspiel"
+   ],
+   "desc": "Als Vogelliebhaber lockt ihr Vögel in eure Lebensräume, die Eier legen, Nahrung sammeln und sich gegenseitig verstärken. Ein Engine-Building-Spiel mit liebevoll gestalteten Karten.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [
+    {
+     "id": 290448,
+     "title": "Flügelschlag: Europa-Erweiterung"
+    },
+    {
+     "id": 300580,
+     "title": "Flügelschlag: Ozeanien-Erweiterung"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__itemrep@2x/img/veohwKEtFpERbDq7xGMggHqLKX8=/fit-in/492x600/filters:strip_icc()/pic4458123.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 266304,
+   "title": "Megacity: Oceania",
+   "bgg": "MegaCity: Oceania",
+   "year": 2019,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    60
+   ],
+   "age": 8,
+   "rating": 6.66,
+   "weight": 1.85,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Städtebau",
+    "Science-Fiction"
+   ],
+   "desc": "Ihr stapelt Gebäudeteile zu einer futuristischen schwimmenden Stadt nach Bauplänen. Ein Geschicklichkeitsspiel mit Wertung für Höhe und Nachbarschaft.",
+   "descLang": "de",
+   "edition": "Deutsch (Hub Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/cZCahfLC3nxVbFirEnrD5A__itemrep@2x/img/vX2BUV1iFocDl9Z0bap48r8ZYdo=/fit-in/492x600/filters:strip_icc()/pic4563288.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 264055,
+   "title": "Draftosaurus",
+   "bgg": "Draftosaurus",
+   "year": 2019,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 8,
+   "rating": 7.08,
+   "weight": 1.24,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Würfel",
+    "Urzeit"
+   ],
+   "desc": "Ihr draftet kleine Dinosaurier-Figuren und setzt sie in die Gehege eures Parks. Ein Würfel schränkt jede Runde ein, wo man einsetzen darf – kurz, freundlich und taktisch.",
+   "descLang": "de",
+   "edition": "Englisch (Ankama)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/JahbLRZ_jEe8P8gisXUtJw__itemrep@2x/img/t3mMf2gcz1j6PDIZzdqEUL6BQNs=/fit-in/492x600/filters:strip_icc()/pic4447676.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 246784,
+   "title": "Cryptid",
+   "bgg": "Cryptid",
+   "year": 2018,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    30,
+    50
+   ],
+   "age": 10,
+   "rating": 7.42,
+   "weight": 2.27,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Deduktion"
+   ],
+   "desc": "Jeder kennt einen Hinweis, wo sich ein Kryptid versteckt. Durch Fragen und Antworten versucht ihr, das einzige passende Feld zu finden – ein reines Deduktionsspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Skellig Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__itemrep@2x/img/w2HYpSCAGm0fdyH5QXxe0L6EGdY=/fit-in/492x600/filters:strip_icc()/pic4037705.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 247763,
+   "title": "Underwater Cities",
+   "bgg": "Underwater Cities",
+   "year": 2018,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    80,
+    150
+   ],
+   "age": 12,
+   "rating": 8.04,
+   "weight": 3.59,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Städtebau",
+    "Industrie"
+   ],
+   "desc": "Ihr baut eine Unterwasser-Metropole aus Kuppeln, Tunneln und Produktionsstätten. Karten und Aktionsfelder müssen farblich passen, um Bonusaktionen zu erhalten – strategisch und tief.",
+   "descLang": "de",
+   "edition": "Deutsch (Delicious Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/PwOwTVHovJAUQgghnGqCOg__itemrep/img/CHpbozXB266LtImU0nze5uXJ-HI=/fit-in/246x300/filters:strip_icc()/pic4837710.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 295947,
+   "title": "Cascadia: Im Herzen der Natur",
+   "bgg": "Cascadia",
+   "year": 2021,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 10,
+   "rating": 7.88,
+   "weight": 1.85,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Natur & Umwelt"
+   ],
+   "desc": "Ihr legt Landschaftsplättchen und setzt Tiere ein, die bestimmte Muster bilden wollen. Leicht zu lernen, mit viel Raum für Optimierung – Spiel des Jahres 2022.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [
+    {
+     "id": 385318,
+     "title": "Cascadia: Landmarks"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__itemrep@2x/img/jluk2bo_VuQ6kgX2bH9gFI9j0AM=/fit-in/492x600/filters:strip_icc()/pic5100691.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 38713,
+   "title": "Time's Up! Party",
+   "bgg": "Time's Up! Party",
+   "year": 2008,
+   "players": [
+    4,
+    12
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 12,
+   "rating": 7.58,
+   "weight": 1.07,
+   "best": "6,8,10",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Humor",
+    "Partyspiel"
+   ],
+   "desc": "In drei Runden erklärt ihr Begriffe: erst frei, dann mit einem Wort, dann pantomimisch. Die immer gleichen Begriffe sorgen für viele Insider-Witze im Team.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/vGuFv3zZz486JWRBHpnwTw__itemrep@2x/img/6NjSYt_CmjBLrdbH7ucsNuHNDjU=/fit-in/492x600/filters:strip_icc()/pic393663.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 135779,
+   "title": "A Fake Artist Goes to New York",
+   "bgg": "A Fake Artist Goes to New York",
+   "year": 2011,
+   "players": [
+    5,
+    10
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 8,
+   "rating": 7.09,
+   "weight": 1.09,
+   "best": "6-7",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Deduktion",
+    "Partyspiel"
+   ],
+   "desc": "Alle malen gemeinsam ein Bild zu einem Begriff, doch einer kennt ihn nicht und muss mitmalen. Die anderen versuchen den Fälscher zu enttarnen, der wiederum den Begriff erraten will.",
+   "descLang": "de",
+   "edition": "Englisch (Oink Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__itemrep@2x/img/lFzbHrftKVGhLZ6HH_WerdmYFzY=/fit-in/492x600/filters:strip_icc()/pic3678404.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 32441,
+   "title": "Bezzerwizzer",
+   "bgg": "Bezzerwizzer",
+   "year": 2007,
+   "players": [
+    2,
+    12
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 14,
+   "rating": 6.42,
+   "weight": 1.51,
+   "best": "4,8",
+   "coop": false,
+   "tags": [
+    "Partyspiel",
+    "Quiz"
+   ],
+   "desc": "Ein Quizspiel aus Dänemark mit 20 Kategorien: Ihr sortiert eure Kategorien nach Stärke und könnt Fragen anderer als „Besserwisser“ an euch reißen. Wissen trifft Taktik.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/YP3pi215dwdkNt10WX4RHA__itemrep@2x/img/2HCPi2_hq5q3rlEj0fLjZACVwKE=/fit-in/492x600/filters:strip_icc()/pic646758.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 171233,
+   "title": "Das Grimoire des Wahnsinns",
+   "bgg": "The Big Book of Madness",
+   "year": 2015,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 12,
+   "rating": 6.86,
+   "weight": 2.7,
+   "best": "3",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Als Zauberlehrlinge bekämpft ihr gemeinsam die Monster eines verbotenen Zauberbuchs. Ihr lernt neue Sprüche und baut euer Deck aus – doch Wahnsinnskarten verstopfen es nach und nach.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger/iello)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/-LL30JqMelQiFx51xjzIVg__itemrep@2x/img/NQiAerzbqlGxeDuqBdjZ4c405BI=/fit-in/492x600/filters:strip_icc()/pic2750172.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 206915,
+   "title": "Tempel des Schreckens",
+   "bgg": "Tempel des Schreckens",
+   "year": 2016,
+   "players": [
+    3,
+    10
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 8,
+   "rating": 7.25,
+   "weight": 1.15,
+   "best": "6-7",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Bluff",
+    "Kartenspiel",
+    "Deduktion"
+   ],
+   "desc": "Abenteurer suchen im Tempel nach Gold, Wächterinnen wollen sie in Fallen locken. Wer zu welchem Team gehört, ist geheim – ein schnelles Bluffspiel für große Runden.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/ClTSck2VjriYWdVDv4FKNQ__itemrep@2x/img/mxJCmFFV_cBmTUrTnEvbtkNxZ_8=/fit-in/492x600/filters:strip_icc()/pic3141267.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 246761,
+   "title": "Tippi Toppi",
+   "bgg": "Cahoots",
+   "year": 2018,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 10,
+   "rating": 7.11,
+   "weight": 1.1,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Kartenspiel"
+   ],
+   "desc": "Kooperativ legt ihr Karten auf vier Ablagestapel, passend in Farbe oder Zahl. Dabei müsst ihr gemeinsam offene Aufträge erfüllen, ohne eure Handkarten zu verraten.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__itemrep@2x/img/v-Dd42ZgCuFokzrOrVkqji0pAaw=/fit-in/492x600/filters:strip_icc()/pic3989425.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 15818,
+   "title": "Heckmeck am Bratwurmeck",
+   "bgg": "Pick-omino",
+   "year": 2005,
+   "players": [
+    2,
+    7
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 8,
+   "rating": 6.59,
+   "weight": 1.15,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Würfel"
+   ],
+   "desc": "Würfelspiel um gebratene Würmer: Ihr würfelt, legt Symbole zur Seite und versucht, Bratwurm-Plättchen aus der Mitte oder von Mitspielern zu ergattern. Push-your-luck für die ganze Familie.",
+   "descLang": "de",
+   "edition": "mehrsprachig (Zoch)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/gWIFE9exHsFPBwTlja41Yg__itemrep@2x/img/TkuLa9hDSNcVJIoiKNInZMWLK2k=/fit-in/492x600/filters:strip_icc()/pic2345051.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 225167,
+   "title": "Human Punishment",
+   "bgg": "Human Punishment: Social Deduction 2.0",
+   "year": 2018,
+   "players": [
+    4,
+    16
+   ],
+   "time": [
+    15,
+    90
+   ],
+   "age": 10,
+   "rating": 7.26,
+   "weight": 2.56,
+   "best": "5-7",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Kartenspiel",
+    "Deduktion",
+    "Partyspiel"
+   ],
+   "desc": "Social Deduction für 4–16 Personen: Menschen, Maschinen und Ausgestoßene ringen in einer fernen Zukunft um die Macht. Ermitteln, Waffen ziehen und den richtigen Moment wählen.",
+   "descLang": "de",
+   "edition": "Englisch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/3vOdrN4dDxNP7gjZgoWGdQ__itemrep@2x/img/8_OWoOsZiStJ-FZ2y15t2Gh_H3w=/fit-in/492x600/filters:strip_icc()/pic3662950.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 284083,
+   "title": "Die Crew: Reist gemeinsam zum 9. Planeten",
+   "bgg": "The Crew: The Quest for Planet Nine",
+   "year": 2019,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 10,
+   "rating": 7.74,
+   "weight": 1.97,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Science-Fiction",
+    "Weltraum"
+   ],
+   "desc": "Kooperatives Stichspiel in 50 Missionen: Gemeinsam erfüllt ihr Aufgaben, bestimmte Stiche durch bestimmte Spieler zu gewinnen – mit stark eingeschränkter Kommunikation. Kennerspiel des Jahres 2020.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__itemrep@2x/img/1ZTS88m5qgAXS-EN3F_4e07zwEc=/fit-in/492x600/filters:strip_icc()/pic5687013.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 324856,
+   "title": "Die Crew: Mission Tiefsee",
+   "bgg": "The Crew: Mission Deep Sea",
+   "year": 2021,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 10,
+   "rating": 8.03,
+   "weight": 2.06,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Abenteuer",
+    "Kartenspiel",
+    "Mythologie"
+   ],
+   "desc": "Die Fortsetzung des kooperativen Stichspiels: Statt fester Aufgaben bekommt ihr pro Mission eine Mischung aus Aufträgen mit Schwierigkeitswert. Kennerspiel des Jahres 2022.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__itemrep@2x/img/UWb0vhCXqH3MPIp3F7oHtcinDys=/fit-in/492x600/filters:strip_icc()/pic5988903.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 133835,
+   "title": "Steam Noir: Revolution",
+   "bgg": "Dark Empire: Revolution",
+   "year": 2013,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 12,
+   "rating": 6.51,
+   "weight": 2.56,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Comic"
+   ],
+   "desc": "Fünf Fraktionen erheben sich gegen den Kaiser – Studenten, Bettler, Stadtwache, Alchemisten und beseelte Roboter. Gemeinsam müsst ihr ihn stürzen, doch nur eine Fraktion wird am Ende herrschen.",
+   "descLang": "de",
+   "edition": "Deutsch (Spielpunk)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/GU7iSPha5OebxV3eIPtSWA__itemrep@2x/img/QB6ykT7OB28L8AL4MXtmjH4x0_8=/fit-in/492x600/filters:strip_icc()/pic3235557.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 41114,
+   "title": "Der Widerstand",
+   "bgg": "The Resistance",
+   "year": 2009,
+   "players": [
+    5,
+    10
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 13,
+   "rating": 7.18,
+   "weight": 1.59,
+   "best": "7",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Bluff",
+    "Kartenspiel",
+    "Deduktion"
+   ],
+   "desc": "Widerstandskämpfer erfüllen gemeinsame Missionen, doch Spione sabotieren heimlich. Wer vertraut wem? Ein reines Social-Deduction-Spiel für größere Runden.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__itemrep@2x/img/5qEOS48H-iQzqqK5NUv4Up90gvs=/fit-in/492x600/filters:strip_icc()/pic2576459.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 358690,
+   "title": "Mantis",
+   "bgg": "Mantis",
+   "year": 2022,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    10,
+    10
+   ],
+   "age": 7,
+   "rating": 6.62,
+   "weight": 1.04,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Kartenspiel"
+   ],
+   "desc": "Auf jeder Kartenrückseite sind drei mögliche Farben zu sehen. Ihr entscheidet: Karte für euch selbst aufdecken und mit passenden Farben punkten – oder einem Mitspieler alle Karten dieser Farbe klauen. Schnell und frech.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__itemrep@2x/img/NX4pYYd47fb1p3u_VwDSR7_8NWg=/fit-in/492x600/filters:strip_icc()/pic6811649.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 11971,
+   "title": "Kakerlakenpoker",
+   "bgg": "Cockroach Poker",
+   "year": 2004,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 8,
+   "rating": 6.8,
+   "weight": 1.09,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Partyspiel"
+   ],
+   "desc": "Ihr schiebt euch verdeckt Kakerlaken, Ratten und andere Tierkarten zu und behauptet, was es ist. Glauben oder anzweifeln? Wer vier gleiche kassiert, verliert.",
+   "descLang": "de",
+   "edition": "Deutsch (Drei Magier)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/lHadyVLPUQfNz_qV6MMp_Q__itemrep@2x/img/mSYE6mW7amyka11XYBx-i5aGig8=/fit-in/492x600/filters:strip_icc()/pic3218988.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 105593,
+   "title": "Mogel Motte",
+   "bgg": "Cheating Moth",
+   "year": 2011,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 7,
+   "rating": 6.39,
+   "weight": 1.16,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Kartenspiel"
+   ],
+   "desc": "Ein Kartenspiel, bei dem Schummeln ausdrücklich erlaubt ist. Wer sich beim Wegschmuggeln von Karten nicht vom Wächter erwischen lässt, ist schnell blank.",
+   "descLang": "de",
+   "edition": "Deutsch (Drei Magier)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/7w7ht4bmAnu0j-_qgcYPiQ__itemrep/img/71EZtVqWgq4ANjnWMB43jhOTh9w=/fit-in/246x300/filters:strip_icc()/pic2220182.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 131357,
+   "title": "Coup",
+   "bgg": "Coup",
+   "year": 2012,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 13,
+   "rating": 6.98,
+   "weight": 1.41,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Deduktion"
+   ],
+   "desc": "Jeder hat zwei verdeckte Rollen und behauptet Fähigkeiten, die er vielleicht gar nicht hat. Bluffen, anzweifeln, Einfluss entziehen – wer zuletzt noch eine Rolle hat, gewinnt. Kurz und intensiv.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__itemrep/img/QRw3T5XGsrRs-QKCSpzwE7nFqOg=/fit-in/246x300/filters:strip_icc()/pic2016054.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 223040,
+   "title": "Fantastische Reiche",
+   "bgg": "Fantasy Realms",
+   "year": 2017,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 14,
+   "rating": 7.5,
+   "weight": 1.82,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Ihr haltet sieben Karten, die sich gegenseitig verstärken oder aufheben. Durch Ziehen und Ablegen sucht ihr die stärkste Kombination – ein schnelles, cleveres Kartenspiel.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__itemrep@2x/img/LCV8H8WhWlVxu6YmZiPGLgaeL2c=/fit-in/492x600/filters:strip_icc()/pic6177962.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 274960,
+   "title": "Punkte Salat",
+   "bgg": "Point Salad",
+   "year": 2019,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    15,
+    30
+   ],
+   "age": 10,
+   "rating": 7.08,
+   "weight": 1.16,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel"
+   ],
+   "desc": "Ihr sammelt Gemüse- und Rezeptkarten: Jede Karte ist auf einer Seite Zutat, auf der anderen Wertungsregel. Sehr leicht zu lernen, mit zahllosen Kombinationen.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Xy0W9NtEpX0EVjwgxO3IEA__itemrep@2x/img/51lebiJMRLmlkof17nSVgDjA_q8=/fit-in/492x600/filters:strip_icc()/pic4621571.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 235902,
+   "title": "Natives: Dein Stamm",
+   "bgg": "Natives",
+   "year": 2017,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    20,
+    40
+   ],
+   "age": 8,
+   "rating": 6.66,
+   "weight": 1.85,
+   "best": "3-4",
+   "coop": false,
+   "tags": [
+    "Wilder Westen",
+    "Kartenspiel"
+   ],
+   "desc": "Jeder führt einen Stamm und bereitet ihn auf den Winter vor. Ihr nehmt Karten aus der Prärie und legt sie in eurem Stamm an – Stammesmitglieder eurer Farbe zählen sogar, wenn sie bei anderen liegen. Leichtes Kartensammelspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/-h3cZuyXOYWYZOXB16YgQQ__itemrep@2x/img/G4cUd1pB5PqNQKjEKpgEVdpRzmg=/fit-in/492x600/filters:strip_icc()/pic3870918.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 385761,
+   "title": "Faraway",
+   "bgg": "Faraway",
+   "year": 2023,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    25,
+    25
+   ],
+   "age": 10,
+   "rating": 7.53,
+   "weight": 1.95,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy",
+    "Puzzle"
+   ],
+   "desc": "Ihr reist durch ein fantastisches Land und legt dabei acht Karten aus. Gewertet wird aber rückwärts – vom Ende der Reise zum Anfang –, sodass spätere Karten die früheren freischalten. Kurz und knifflig.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__itemrep@2x/img/VV2_TwOzKj4Cy0v_y7TH6PwzDPs=/fit-in/492x600/filters:strip_icc()/pic7570101.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 257,
+   "title": "Kill Doktor Lucky",
+   "bgg": "Kill Doctor Lucky",
+   "year": 1996,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 12,
+   "rating": 6.16,
+   "weight": 1.64,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Humor",
+    "Krimi"
+   ],
+   "desc": "Alle wollen den alten Doktor Lucky in seiner Villa ins Jenseits befördern – aber nur, wenn gerade niemand zusieht. Die anderen spielen Fehlschlagkarten, um den Versuch zu vereiteln. Schwarzer Humor.",
+   "descLang": "de",
+   "edition": "Deutsch (Truant) - Deluxe-Jubiläumsausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/HzSvdAtAiktVmdTfDEIayA__itemrep@2x/img/-pprf3PSBVIs0zDAiqRW8BtPCkg=/fit-in/492x600/filters:strip_icc()/pic2923257.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 120,
+   "title": "Adel verpflichtet",
+   "bgg": "Hoity Toity",
+   "year": 1990,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    45,
+    45
+   ],
+   "age": 12,
+   "rating": 6.51,
+   "weight": 1.86,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Bluff"
+   ],
+   "desc": "Gelangweilte Adelige sammeln altes Gerümpel und präsentieren es in Ausstellungen. Ihr wählt geheim, wohin ihr geht, und versucht dabei den Dieb zu erwischen – Spiel des Jahres 1990.",
+   "descLang": "de",
+   "edition": "Deutsch (FX Schmid)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/hOby2j2vNp7CJSySwmczyA__itemrep@2x/img/SW7m5k9-cs7KYFYxwFicJssf9tM=/fit-in/492x600/filters:strip_icc()/pic38466.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 238094,
+   "title": "Mutabo",
+   "bgg": "Mutabo",
+   "year": 2017,
+   "players": [
+    3,
+    6
+   ],
+   "time": [
+    25,
+    45
+   ],
+   "age": 12,
+   "rating": 7.45,
+   "weight": 1.04,
+   "best": "5-6",
+   "coop": true,
+   "tags": [
+    "Humor",
+    "Partyspiel"
+   ],
+   "desc": "Eine Stille-Post-Variante mit Stift: Abwechselnd wird geschrieben und gezeichnet, und Sätze verwandeln sich unterwegs in etwas völlig anderes. Lachen garantiert.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/qHb8IOtYgYzV59dlEB7RAA__itemrep@2x/img/jddVRyKW5nIa8d4hk7LyzQgvXro=/fit-in/492x600/filters:strip_icc()/pic8648824.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 136991,
+   "title": "Loony Quest",
+   "bgg": "Loony Quest",
+   "year": 2015,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    20,
+    30
+   ],
+   "age": 8,
+   "rating": 6.86,
+   "weight": 1.19,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Kinderspiel",
+    "Fantasy"
+   ],
+   "desc": "Ihr zeichnet auf transparenten Folien Linien und Kreise, die auf dem Spielbrett Ziele treffen sollen. Erst danach wird die Folie aufgelegt – ein Zeichen-Geschicklichkeitsspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Libellud)",
+   "expansions": [
+    {
+     "id": 191302,
+     "title": "Loony Quest: Versunkene Stadt"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/iIIGoA267xJDn3RuOfXBeQ__itemrep@2x/img/A9m4OoXdLTrvgAgTKbKynOIciiQ=/fit-in/492x600/filters:strip_icc()/pic3043308.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 209778,
+   "title": "Magic Maze",
+   "bgg": "Magic Maze",
+   "year": 2017,
+   "players": [
+    1,
+    8
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 8,
+   "rating": 6.93,
+   "weight": 1.75,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Erkundung",
+    "Fantasy",
+    "Labyrinth"
+   ],
+   "desc": "Kooperatives Echtzeitspiel: Jeder darf die Helden nur in eine bestimmte Richtung bewegen, und Sprechen ist meist verboten. Gemeinsam plündert ihr eine Einkaufspassage und flieht.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/NVsxRYyE_vIBzObK72maCQ__itemrep@2x/img/BhWG4pIaDlR005yeXUjxNUnsU9k=/fit-in/492x600/filters:strip_icc()/pic9402780.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 217861,
+   "title": "Paper Tales",
+   "bgg": "Paper Tales",
+   "year": 2017,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 12,
+   "rating": 7.01,
+   "weight": 2.18,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Fantasy"
+   ],
+   "desc": "Ihr draftet Einheiten für euer Reich, kämpft mit Nachbarn und errichtet Gebäude. Einheiten altern und sterben nach einigen Runden – kurz, taktisch und mit viel Charme.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [
+    {
+     "id": 245473,
+     "title": "Paper Tales: Die Tore der Unterwelt"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/V62ulI0ifY0LIGocVuKCIQ__itemrep@2x/img/MyyXf1r0XY_4iSD7PRcRpmyhv4Y=/fit-in/492x600/filters:strip_icc()/pic4043983.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 71021,
+   "title": "Evolution: Fressen und gefressen werden",
+   "bgg": "Evolution: The Origin of Species",
+   "year": 2010,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 12,
+   "rating": 6.24,
+   "weight": 2.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel"
+   ],
+   "desc": "Ihr entwickelt Tierarten mit Eigenschaften wie Fleischfresser, Schwimmer oder Tarnung, die um Nahrung konkurrieren. Wer seine Arten am besten anpasst, überlebt.",
+   "descLang": "de",
+   "edition": "Deutsch (Schmidt)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/uTx4IxFHBHWHd5E7UU3cww__itemrep@2x/img/1B8bOgksoW_jYBgS4MMW-5u94mU=/fit-in/492x600/filters:strip_icc()/pic1048340.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 166384,
+   "title": "Agent Undercover",
+   "bgg": "Spyfall",
+   "year": 2014,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 13,
+   "rating": 6.73,
+   "weight": 1.23,
+   "best": "6",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Deduktion",
+    "Humor"
+   ],
+   "desc": "Alle bekommen den gleichen geheimen Ort – bis auf einen Spion, der nicht weiß, wo ihr seid. Durch Fragen versucht ihr ihn zu enttarnen, während er den Ort herausfinden will.",
+   "descLang": "de",
+   "edition": "Deutsch (Piatnik)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__itemrep@2x/img/HlnXRv8NnxohDUCpKAT26avDMCg=/fit-in/492x600/filters:strip_icc()/pic2453926.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 155362,
+   "title": "Cash 'n Guns (Second Edition)",
+   "bgg": "Ca$h 'n Guns: Second Edition",
+   "year": 2014,
+   "players": [
+    4,
+    8
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 6.8,
+   "weight": 1.25,
+   "best": "6-8",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kampf",
+    "Humor"
+   ],
+   "desc": "Gangster teilen die Beute, doch zuerst werden Pistolen aufeinander gerichtet. Wer kneift, geht leer aus, wer bleibt, riskiert Kugeln – ein lautes Bluffspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Repos) - 2. Edition",
+   "expansions": [
+    {
+     "id": 181228,
+     "title": "More Cash 'n More Guns"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/b4qSA5fvVJe9QQOKPCMoNA__itemrep@2x/img/XxyPICM2Nc56B9775dmm2LiWy1Y=/fit-in/492x600/filters:strip_icc()/pic2907864.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 178900,
+   "title": "Codenames",
+   "bgg": "Codenames",
+   "year": 2015,
+   "players": [
+    2,
+    8
+   ],
+   "time": [
+    15,
+    15
+   ],
+   "age": 10,
+   "rating": 7.52,
+   "weight": 1.25,
+   "best": "6,8",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Kartenspiel",
+    "Deduktion",
+    "Partyspiel"
+   ],
+   "desc": "Zwei Teams versuchen, ihre Agenten auf einem Raster aus Begriffen zu finden. Der Agentenchef gibt Ein-Wort-Hinweise, die möglichst viele Begriffe verbinden.",
+   "descLang": "de",
+   "edition": "Deutsch (CGE/Heidelberger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__itemrep@2x/img/aunQPNKfQbrb3ok4ayEhC4osqkc=/fit-in/492x600/filters:strip_icc()/pic8907965.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 224037,
+   "title": "Codenames Duett",
+   "bgg": "Codenames: Duet",
+   "year": 2017,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    15,
+    30
+   ],
+   "age": 11,
+   "rating": 7.4,
+   "weight": 1.36,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Deduktion",
+    "Agenten"
+   ],
+   "desc": "Die kooperative Zweierversion von Codenames: Beide geben sich gegenseitig Hinweise, um gemeinsam alle Agenten zu finden – mit begrenzten Runden und Attentätern, die man meiden muss.",
+   "descLang": "de",
+   "edition": "Deutsch (CGE)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/VG31TvBpKngZ8ztV-N4Dcg__itemrep@2x/img/gH053_0BOdX8ts2eOc9gtczzEJo=/fit-in/492x600/filters:strip_icc()/pic8911183.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 313262,
+   "title": "Shamans",
+   "bgg": "Shamans",
+   "year": 2021,
+   "players": [
+    3,
+    5
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 10,
+   "rating": 6.83,
+   "weight": 2.0,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Kartenspiel",
+    "Deduktion",
+    "Fantasy"
+   ],
+   "desc": "Schamanen und Schatten kämpfen um die Geisterwelt, wer zu welcher Seite gehört, ist geheim. Jede gespielte Karte stabilisiert die Welt, ermöglicht Rituale oder Artefakte und führt zum finalen Showdown.",
+   "descLang": "de",
+   "edition": "Englisch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/BNmYPPip0PZBPx9qJCEUxA__itemrep@2x/img/iVJhA0RgVqTIZkOuOmEi0b4Egv4=/fit-in/492x600/filters:strip_icc()/pic6021323.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 320718,
+   "title": "Heimliche Herrschaft",
+   "bgg": "Hidden Leaders",
+   "year": 2022,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    20,
+    40
+   ],
+   "age": 10,
+   "rating": 6.69,
+   "weight": 1.84,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel",
+    "Deduktion"
+   ],
+   "desc": "Nach dem Tod des Kaisers kämpfen Fraktionen um den Thron. Jeder hat einen verborgenen Anführer mit eigener Siegbedingung – ein flottes Bluff- und Kartenspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Board Game Circus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__itemrep@2x/img/_o1zxSLtTblEt9r1IOeECyM-i4I=/fit-in/492x600/filters:strip_icc()/pic5845169.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 156878,
+   "title": "tummple!",
+   "bgg": "tummple!",
+   "year": 0,
+   "players": [
+    2,
+    10
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 8,
+   "rating": 6.47,
+   "weight": 1.0,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Partyspiel"
+   ],
+   "desc": "Ein Würfel entscheidet, ob ihr einen Stein oder ein Hindernis platziert. Wer Steine fallen lässt, muss sie behalten – am Ende gewinnt, wer am wenigsten hat.",
+   "descLang": "de",
+   "edition": "sprachneutral (Game Factory)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/fuynmsKos_9rfemM7ydCxA__itemrep@2x/img/zkbCkeFg4KHtJIIXCadFKMoOx_U=/fit-in/492x600/filters:strip_icc()/pic4061388.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 415036,
+   "title": "Medical Mysteries: New York Emergency Room",
+   "bgg": "Medical Mysteries: NYC Emergency Room",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 14,
+   "rating": 7.53,
+   "weight": 2.13,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Deduktion",
+    "Medizin",
+    "Krimi"
+   ],
+   "desc": "Kooperativer Medizinkrimi: Ihr untersucht Patienten in einer New Yorker Notaufnahme, fragt nach Symptomen und stellt eine Diagnose. Wie ein Escape-Room für Mediziner und Laien.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/TkTyTkM7vVMia8Igfdhdjg__itemrep@2x/img/Yj6yK2WXihmp31SLg-p1ix4cVIw=/fit-in/492x600/filters:strip_icc()/pic8043539.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 419293,
+   "title": "Medical Mysteries: Miami",
+   "bgg": "Medical Mysteries: Miami Flatline",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 14,
+   "rating": 7.77,
+   "weight": 1.92,
+   "best": "2",
+   "coop": true,
+   "tags": [
+    "Deduktion",
+    "Medizin",
+    "Krimi"
+   ],
+   "desc": "Weitere Fälle der Medical-Mysteries-Reihe, diesmal in Miami: Ihr befragt Patienten, ordnet Untersuchungen an und stellt gemeinsam eine Diagnose. Ein kooperatives Rätselspiel für Laien und Fachleute.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/IJ8Q9KXOGxhHaiHR9Kyhtw__itemrep@2x/img/MjtllChSrcAV0GCaSG76O8ljn4c=/fit-in/492x600/filters:strip_icc()/pic8313887.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 299169,
+   "title": "Spicy",
+   "bgg": "Spicy",
+   "year": 2020,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    15,
+    20
+   ],
+   "age": 10,
+   "rating": 7.14,
+   "weight": 1.29,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Gewürzkarten werden verdeckt gespielt und mit Sorte und Zahl angesagt. Glaubt man, dass gelogen wird, deckt man auf – wer falsch liegt, nimmt den Stapel. Ein flottes Bluffkartenspiel.",
+   "descLang": "de",
+   "edition": "mehrsprachig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__itemrep@2x/img/EBnzsdV1PpaxbVOzKYuzM-kmuBw=/fit-in/492x600/filters:strip_icc()/pic5181748.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 402283,
+   "title": "Hof-Verrat",
+   "bgg": "Courtisans",
+   "year": 2024,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    20,
+    30
+   ],
+   "age": 8,
+   "rating": 7.25,
+   "weight": 1.33,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Mittelalter"
+   ],
+   "desc": "Beim Bankett der Königin spielt ihr Karten an ihren Tisch, in eure Domäne oder zu einem Gegner. Ziel ist, bevorzugte Familien zu stärken und andere zu schwächen.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/JK1HbIGtiVfsIbnw3Q543w__itemrep@2x/img/0pYzUMNB_aZ0CvwKecyxfzg7Lq8=/fit-in/492x600/filters:strip_icc()/pic8004908.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 271519,
+   "title": "Ökosystem",
+   "bgg": "Ecosystem",
+   "year": 2019,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    15,
+    20
+   ],
+   "age": 10,
+   "rating": 7.02,
+   "weight": 1.6,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Lernspiel"
+   ],
+   "desc": "Ihr draftet Karten mit Tieren, Pflanzen und Lebensräumen in ein 4×5-Raster, um ein florierendes Ökosystem zu schaffen. Jede Art punktet nach eigenen Regeln.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/JuVtJCgUUf-wTjzUUXcAOw__itemrep@2x/img/qwn40rWlEaGs6k2_GeURaHIIFH4=/fit-in/492x600/filters:strip_icc()/pic4944962.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 277458,
+   "title": "Kluster",
+   "bgg": "Kluster",
+   "year": 2018,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    10,
+    20
+   ],
+   "age": 14,
+   "rating": 6.54,
+   "weight": 1.03,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Abstrakt",
+    "Geschicklichkeit",
+    "Partyspiel"
+   ],
+   "desc": "Magnetsteine werden nacheinander in einen Bereich innerhalb einer Kordel gelegt. Ziehen sie sich an und klacken zusammen, müsst ihr sie zurücknehmen – wer zuerst alle los ist, gewinnt.",
+   "descLang": "de",
+   "edition": "sprachneutral - französische Ausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/emWxjnD9LSb6NSkX2h2p0w__itemrep@2x/img/4QOW-vzCjaWViE7tpH5GjsaB04o=/fit-in/492x600/filters:strip_icc()/pic9151948.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 234260,
+   "title": "Schnitzeljagd",
+   "bgg": "Prey Another Day",
+   "year": 2023,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    15,
+    20
+   ],
+   "age": 8,
+   "rating": 6.82,
+   "weight": 1.1,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Ihr setzt verdeckt große und kleine Tiere auf die Jagd. Große fressen kleine, kleine können entwischen – wer die Absichten der anderen errät und zuerst fünf Futtermarker hat, gewinnt.",
+   "descLang": "de",
+   "edition": "Deutsch (Edition Spielwiese/Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/pfEw73TNwLWHNKwssoI4mg__itemrep@2x/img/BFzzRx0frn-UG49XshOsIbD0pBg=/fit-in/492x600/filters:strip_icc()/pic7615075.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 416851,
+   "title": "Castle Combo",
+   "bgg": "Castle Combo",
+   "year": 2024,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    10,
+    25
+   ],
+   "age": 10,
+   "rating": 7.67,
+   "weight": 1.74,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Mittelalter"
+   ],
+   "desc": "Mit Münzen kauft ihr Karten aus zwei Auslagen und baut ein 3×3-Raster aus Burgbewohnern. Jede Karte punktet abhängig von ihren Nachbarn oder vom Gesamtbild – kurz, aber mit viel Kombinationsfreude.",
+   "descLang": "de",
+   "edition": "Deutsch (Kosmos)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__itemrep@2x/img/jjp97z9cm3bbV1oaBcl65QJ8pTw=/fit-in/492x600/filters:strip_icc()/pic8250341.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 196326,
+   "title": "Love Letter (Big Box)",
+   "bgg": "Love Letter: Premium Edition",
+   "year": 2016,
+   "players": [
+    2,
+    8
+   ],
+   "time": [
+    20,
+    30
+   ],
+   "age": 8,
+   "rating": 7.42,
+   "weight": 1.3,
+   "best": "4-6",
+   "coop": false,
+   "tags": [
+    "Kartenspiel",
+    "Deduktion"
+   ],
+   "desc": "Die große Version von Love Letter für 2–8 Personen: Mit nur einer Handkarte und einer gezogenen versucht ihr, euren Liebesbrief der Prinzessin zukommen zu lassen.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus) - Big Box",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/40eKIHpHIDO6VBsZtHAXpA__itemrep/img/IcznG5pagi-Irx8K14A6hnFi3ug=/fit-in/246x300/filters:strip_icc()/pic3124998.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 437,
+   "title": "Labyrinth der Meister",
+   "bgg": "Master Labyrinth",
+   "year": 1991,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    20,
+    30
+   ],
+   "age": 10,
+   "rating": 6.3,
+   "weight": 1.77,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Kinderspiel",
+    "Fantasy",
+    "Labyrinth"
+   ],
+   "desc": "Ihr verschiebt die Gänge des Labyrinths, um euren Zauberer zu Gegenständen zu führen, die eine Zauberformel verlangt. Wer am meisten Punkte holt, wird neuer Meister des Labyrinths.",
+   "descLang": "de",
+   "edition": "Deutsch (Ravensburger)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/aO1Yr8UG_2EsWh3s2WoF4g__itemrep@2x/img/5HJuJ4doE5TUQzAv4Ux2gZt96cY=/fit-in/492x600/filters:strip_icc()/pic2888783.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 181,
+   "title": "Risiko",
+   "bgg": "Risk",
+   "year": 1959,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    120,
+    120
+   ],
+   "age": 10,
+   "rating": 5.61,
+   "weight": 2.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Gebietsaufbau",
+    "Kriegsspiel"
+   ],
+   "desc": "Der Kriegsklassiker: Ihr verteilt Armeen über die Weltkarte, erobert Länder und haltet ganze Kontinente für Verstärkung. Würfel entscheiden die Schlachten, Auftragskarten das Siegziel.",
+   "descLang": "de",
+   "edition": "Deutsch (Parker) - alte Ausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/Oem1TTtSgxOghRFCoyWRPw__itemrep@2x/img/ukgjDD8MPf6qub_hYYp4z3PTHlw=/fit-in/492x600/filters:strip_icc()/pic4916782.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 17226,
+   "title": "Descent: Die Reise ins Dunkel (1. Edition)",
+   "bgg": "Descent: Journeys in the Dark",
+   "year": 2005,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    120,
+    240
+   ],
+   "age": 13,
+   "rating": 7.27,
+   "weight": 3.35,
+   "best": "5",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Abenteuer",
+    "Erkundung",
+    "Fantasy"
+   ],
+   "desc": "Ein Spieler ist der Overlord und führt Monster und Fallen, die anderen sind Helden, die Dungeons durchqueren und Schätze sammeln. Die erste Edition – mit vielen Miniaturen und langen Partien.",
+   "descLang": "de",
+   "edition": "Deutsch (Heidelberger) - 1. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/915Abv-1k4_f_-__SkXybg__itemrep@2x/img/4fuXsrLES3Qxs434bNgCMSW6Rtg=/fit-in/492x600/filters:strip_icc()/pic249300.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 320,
+   "title": "Scrabble",
+   "bgg": "Scrabble",
+   "year": 1948,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    90,
+    90
+   ],
+   "age": 10,
+   "rating": 6.28,
+   "weight": 2.05,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Wortspiel"
+   ],
+   "desc": "Der Klassiker der Wortspiele: Aus gezogenen Buchstabensteinen legt ihr Wörter kreuzworträtselartig aufs Brett. Seltene Buchstaben und Prämienfelder bringen besonders viele Punkte.",
+   "descLang": "de",
+   "edition": "Deutsch (Spear) - Ausgabe 1988",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/mVmmntn2oQd0PfFrWBvwIQ__itemrep@2x/img/vcGsi6l6XMyjIGctlmK9TVd6pQQ=/fit-in/492x600/filters:strip_icc()/pic404651.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 1406,
+   "title": "Monopoly",
+   "bgg": "Monopoly",
+   "year": 1935,
+   "players": [
+    2,
+    8
+   ],
+   "time": [
+    60,
+    180
+   ],
+   "age": 8,
+   "rating": 4.37,
+   "weight": 1.61,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Wirtschaft"
+   ],
+   "desc": "Der Klassiker um Straßen und Mieten: Ihr würfelt euch über das Spielfeld, kauft Grundstücke, baut Häuser und Hotels und kassiert Miete. Wer am Ende nicht pleite ist, gewinnt.",
+   "descLang": "de",
+   "edition": "Deutsch - alte Ausgabe",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__itemrep@2x/img/Zz16xaNMWZagI4qS2JrJmCTVsow=/fit-in/492x600/filters:strip_icc()/pic5786795.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 1111,
+   "title": "Tabu",
+   "bgg": "Taboo",
+   "year": 1989,
+   "players": [
+    4,
+    10
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 12,
+   "rating": 6.32,
+   "weight": 1.2,
+   "best": "6,8",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Partyspiel",
+    "Echtzeit",
+    "Wortspiel"
+   ],
+   "desc": "Zwei Teams erklären Begriffe gegen die Sanduhr – ohne die fünf verbotenen Wörter auf der Karte. Wer eines sagt, wird vom Gegner mit dem Summer erwischt.",
+   "descLang": "de",
+   "edition": "Deutsch - 3. Edition",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/TdOB9V-wTf0LenXk8QWo-A__itemrep@2x/img/HL-fbB54tu6F8zTzPeirD-MsGyg=/fit-in/492x600/filters:strip_icc()/pic8377520.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 177524,
+   "title": "Ice Cool",
+   "bgg": "ICECOOL",
+   "year": 2016,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 6,
+   "rating": 6.78,
+   "weight": 1.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Tiere",
+    "Kinderspiel"
+   ],
+   "desc": "Als Pinguine schnippt ihr euch durch die Räume einer Schule, um Fische zu fangen, während ein Fänger euch erwischen will. Lustiges Geschicklichkeitsspiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Amigo)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/xVx8ex1fjO9C7W8rRvWdVQ__itemrep@2x/img/XkWCaOMb5VYyYk5Mo1eZPPM53Ps=/fit-in/492x600/filters:strip_icc()/pic3320017.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 244513,
+   "title": "Ice Cool 2",
+   "bgg": "ICECOOL2",
+   "year": 2018,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 6,
+   "rating": 7.14,
+   "weight": 1.06,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Tiere",
+    "Kinderspiel"
+   ],
+   "desc": "Eigenständige Fortsetzung von Ice Cool: Wieder schnippt ihr Pinguine durch Räume, um Fische einzusammeln, während der Fänger euch abfangen will. Mit neuen Räumen und kombinierbar mit Teil 1.",
+   "descLang": "de",
+   "edition": "Deutsch (Amigo)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/IgZB5TaWWO1QLHH5T00MYQ__itemrep/img/-Pf8G8HLAHgfdUkKefu3Lw0jmCY=/fit-in/246x300/filters:strip_icc()/pic3950733.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 260407,
+   "title": "Soviet Kitchen Unleashed",
+   "bgg": "Soviet Kitchen Unleashed",
+   "year": 2018,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    25,
+    25
+   ],
+   "age": 12,
+   "rating": 6.73,
+   "weight": 1.29,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Kartenspiel",
+    "Humor"
+   ],
+   "desc": "Als sowjetische Feldköche werft ihr gemeinsam Zutatenkarten in einen virtuellen Fleischwolf: Eine App scannt die Karten und mischt die Farben. Das Gericht muss wie bestellt aussehen – und darf die Gäste nicht vergiften.",
+   "descLang": "de",
+   "edition": "Deutsch/Englisch (HYBR) - Kartenspiel mit App",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/PZt1wHdi7SE7izj9pNPErg__itemrep@2x/img/0940hnxu9OC9HBVRk2FygUk4akE=/fit-in/492x600/filters:strip_icc()/pic4790735.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 199792,
+   "title": "Everdell",
+   "bgg": "Everdell",
+   "year": 2018,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    40,
+    80
+   ],
+   "age": 10,
+   "rating": 7.97,
+   "weight": 2.84,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Städtebau"
+   ],
+   "desc": "Ihr baut eine Stadt der Waldwesen auf, sammelt Zweige, Harz, Kiesel und Beeren und spielt Bauwerke und Bewohner aus, die sich gegenseitig verstärken. Prachtvoll ausgestattet, mit großem 3D-Baum.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [
+    {
+     "id": 289057,
+     "title": "Everdell: Bellfaire"
+    },
+    {
+     "id": 289056,
+     "title": "Everdell: Spirecrest"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__itemrep@2x/img/rCk5yWDLA7IBpIqBw8Sc0OOh7aE=/fit-in/492x600/filters:strip_icc()/pic3918905.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 329500,
+   "title": "Das Unbewusste",
+   "bgg": "Unconscious Mind",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 12,
+   "rating": 7.86,
+   "weight": 4.03,
+   "best": "2-3",
+   "coop": false,
+   "tags": [
+    "Medizin",
+    "19. Jahrhundert"
+   ],
+   "desc": "Im Wien um 1900 seid ihr Psychoanalytiker in Freuds Mittwochsgesellschaft. Ihr analysiert Träume von Patienten und bekommt dafür Einfluss und Ansehen.",
+   "descLang": "de",
+   "edition": "Deutsch (Frosted Games)",
+   "expansions": [
+    {
+     "id": 379330,
+     "title": "Das Unbewusste: Schrecken in der Nacht"
+    }
+   ],
+   "image": "https://cf.geekdo-images.com/ufkAbhulnKJ7uDpi09TXOQ__itemrep@2x/img/eejJUi01WT-JZiV-B8XSr6j0BAE=/fit-in/492x600/filters:strip_icc()/pic7127448.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 366013,
+   "title": "Heat: Pedal to the Metal",
+   "bgg": "Heat: Pedal to the Metal",
+   "year": 2022,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    30,
+    60
+   ],
+   "age": 10,
+   "rating": 7.99,
+   "weight": 2.2,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Rennen",
+    "Sport"
+   ],
+   "desc": "Ihr fahrt Autorennen mit Gangschaltung: Höhere Gänge bringen Tempo, zu schnelle Kurven aber Hitzekarten, die eure Hand verstopfen. Mit Wetter, Rennstrecken und Meisterschafts-Modus.",
+   "descLang": "de",
+   "edition": "Deutsch (Days of Wonder)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/-vOrd4bOspibyohYExLqWg__itemrep@2x/img/S1Vm6B8-yVTbjq6pOf091HNeKMg=/fit-in/492x600/filters:strip_icc()/pic6940449.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 281549,
+   "title": "Beast",
+   "bgg": "Beast",
+   "year": 2023,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 7.43,
+   "weight": 3.04,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Deduktion",
+    "Fantasy",
+    "Kampf"
+   ],
+   "desc": "Ein Spieler übernimmt eine mächtige Bestie, die anderen sind Jäger in einer rauen Wildnis. Die Bestie bewegt sich verdeckt, die Jäger lesen Spuren und stellen ihr nach – asymmetrisch und spannend.",
+   "descLang": "de",
+   "edition": "Deutsch (Studio Midhall)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/xBmc3a72EF_SnrvQzJNW9g__itemrep@2x/img/f4iBxaEhNNqZ2P1mlq1JuvGJ3Mk=/fit-in/492x600/filters:strip_icc()/pic9407649.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 367966,
+   "title": "Endeavor: Die Tiefsee",
+   "bgg": "Endeavor: Deep Sea",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 10,
+   "rating": 8.2,
+   "weight": 2.94,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Natur & Umwelt",
+    "Erkundung",
+    "Seefahrt"
+   ],
+   "desc": "Ihr leitet Forschungsinstitute, erkundet die Weltmeere, gründet Stützpunkte und schützt Meeresregionen. Neben dem Wettstreit um Punkte müsst ihr gemeinsam dafür sorgen, dass der Ozean gesund bleibt – sonst verlieren alle.",
+   "descLang": "de",
+   "edition": "Deutsch (Frosted Games/Board Game Circus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__itemrep@2x/img/P37UZGkdxUihbzkwUh4ZoZbUxlA=/fit-in/492x600/filters:strip_icc()/pic6996584.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 397931,
+   "title": "Deep Regrets",
+   "bgg": "Deep Regrets",
+   "year": 2025,
+   "players": [
+    1,
+    5
+   ],
+   "time": [
+    30,
+    150
+   ],
+   "age": 14,
+   "rating": 7.34,
+   "weight": 2.35,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Würfel",
+    "Horror",
+    "Seefahrt"
+   ],
+   "desc": "Ein Angelspiel mit Horror: Mit Spezialwürfeln holt ihr immer schrecklichere Dinge aus der Tiefe. Ihr entscheidet, was ihr esst, verkauft oder ausstellt – und wie viel Bedauern ihr dabei ertragt.",
+   "descLang": "de",
+   "edition": "Deutsch (Board Game Circus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/WUvpRzsNSZgq1gyvjiQcWw__itemrep@2x/img/QR0Qt7F8_nz0DokogydNkGQTLzE=/fit-in/492x600/filters:strip_icc()/pic8156363.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 400495,
+   "title": "Dito!",
+   "bgg": "JinxO",
+   "year": 2024,
+   "players": [
+    3,
+    7
+   ],
+   "time": [
+    30,
+    45
+   ],
+   "age": 10,
+   "rating": 7.3,
+   "weight": 1.04,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Humor",
+    "Partyspiel",
+    "Wortspiel"
+   ],
+   "desc": "Ein Wortassoziationsspiel: Alle schreiben zu einem Begriff Antworten auf, die anderen auch einfallen könnten. Stimmt man mit genau einer Person überein, gibt es Extrapunkte.",
+   "descLang": "de",
+   "edition": "Deutsch (Game Factory)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/oSfPNoH9s5wKpjBCRW3jPg__itemrep@2x/img/c_hZ6qlCYghecfPS_8fouYth-zo=/fit-in/492x600/filters:strip_icc()/pic9902268.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 291453,
+   "title": "Scout",
+   "bgg": "SCOUT",
+   "year": 2019,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 9,
+   "rating": 7.76,
+   "weight": 1.4,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Kartenspiel"
+   ],
+   "desc": "Die Reihenfolge eurer Handkarten ist fest. Entweder spielt ihr eine stärkere Kombination aus nebeneinanderliegenden Karten aus, oder ihr „scoutet“ eine Karte aus der Auslage und steckt sie an beliebiger Stelle in eure Hand.",
+   "descLang": "de",
+   "edition": "mehrsprachig (Oink Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/cf0xxkevbwTGF3VUZymKjg__itemrep@2x/img/JomVCns_IU5hlP6teQ-J5JkxSYQ=/fit-in/492x600/filters:strip_icc()/pic6398727.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 171,
+   "title": "Schach",
+   "bgg": "Chess",
+   "year": 1475,
+   "players": [
+    2,
+    2
+   ],
+   "time": [
+    0,
+    0
+   ],
+   "age": 6,
+   "rating": 7.25,
+   "weight": 3.64,
+   "best": "2",
+   "coop": false,
+   "tags": [
+    "Abstrakt"
+   ],
+   "desc": "Der Klassiker der abstrakten Strategie: Zwei Armeen, sechs Figurentypen, kein Zufall. Wer den gegnerischen König mattsetzt, gewinnt.",
+   "descLang": "de",
+   "edition": "– - Holzkiste",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/0_RWFMNapgr5yCrdhvGi_Q__itemrep@2x/img/dF65ixtsL8DCBab1acUS71fBauo=/fit-in/492x600/filters:strip_icc()/pic8785991.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 1115,
+   "title": "Poker",
+   "bgg": "Poker",
+   "year": 1810,
+   "players": [
+    2,
+    10
+   ],
+   "time": [
+    60,
+    60
+   ],
+   "age": 12,
+   "rating": 6.72,
+   "weight": 2.42,
+   "best": "5-6",
+   "coop": false,
+   "tags": [
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Das klassische Kartenspiel um Einsätze, Wahrscheinlichkeiten und Bluff. Wer das beste Blatt hat – oder die anderen glauben lässt, es zu haben –, gewinnt den Pot.",
+   "descLang": "de",
+   "edition": "– - Pokerset im Alukoffer",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/QhsvR9GY0LbTpj27fairWA__itemrep/img/IIsS7i2vl6oxHijl8GrGzIc7SHM=/fit-in/246x300/filters:strip_icc()/pic186610.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 258779,
+   "title": "Planet Unknown",
+   "bgg": "Planet Unknown",
+   "year": 2022,
+   "players": [
+    1,
+    6
+   ],
+   "time": [
+    60,
+    80
+   ],
+   "age": 10,
+   "rating": 7.75,
+   "weight": 2.26,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Städtebau",
+    "Industrie",
+    "Puzzle"
+   ],
+   "desc": "Alle legen gleichzeitig Polyomino-Plättchen auf ihren Planeten, um Ressourcen zu fördern, Lebewesen zu entdecken und Meteoriten zu räumen. Die Plättchenauswahl kommt über eine drehbare Scheibe in der Tischmitte.",
+   "descLang": "de",
+   "edition": "Deutsch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/3HkjDovk8Yr2wMumcSUGog__itemrep@2x/img/b88bm2yO6lpzyMBed3xyOdTJQFA=/fit-in/492x600/filters:strip_icc()/pic4843622.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 417197,
+   "title": "Rebirth: Aufbruch in eine neue Zeit",
+   "bgg": "Rebirth",
+   "year": 2024,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    45,
+    60
+   ],
+   "age": 10,
+   "rating": 7.76,
+   "weight": 1.98,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Natur & Umwelt",
+    "Fantasy",
+    "Landwirtschaft"
+   ],
+   "desc": "Nach einer Katastrophe baut ihr Schottland neu auf: Ihr legt Landschaftsplättchen, errichtet Burgen und Siedlungen und kämpft um die Mehrheit in Regionen. Ein Legespiel von Reiner Knizia.",
+   "descLang": "de",
+   "edition": "Deutsch (Frosted Games)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/tyv6lPMlyU7YIUztlILQYQ__itemrep@2x/img/lQMHypGthw9PcbLsx2hiBK2n4V4=/fit-in/492x600/filters:strip_icc()/pic8587890.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 413246,
+   "title": "Bomb Busters",
+   "bgg": "Bomb Busters",
+   "year": 2024,
+   "players": [
+    2,
+    5
+   ],
+   "time": [
+    30,
+    30
+   ],
+   "age": 10,
+   "rating": 8.02,
+   "weight": 2.01,
+   "best": "4",
+   "coop": true,
+   "tags": [
+    "Deduktion"
+   ],
+   "desc": "Kooperativ entschärft ihr eine Bombe: Jeder sieht nur seine eigenen nummerierten Drähte und muss die passenden Paare bei den anderen erschließen. Viele Missionen mit steigender Schwierigkeit.",
+   "descLang": "de",
+   "edition": "Deutsch (Pegasus)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__itemrep@2x/img/A8_IHx1vZ0zRJVoFoKVorxp9IW0=/fit-in/492x600/filters:strip_icc()/pic8303080.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 232414,
+   "title": "Ozeane",
+   "bgg": "Oceans",
+   "year": 2020,
+   "players": [
+    2,
+    4
+   ],
+   "time": [
+    60,
+    90
+   ],
+   "age": 12,
+   "rating": 7.38,
+   "weight": 2.85,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Kartenspiel",
+    "Lernspiel"
+   ],
+   "desc": "Ihr entwickelt Meeresarten, die um Nahrung konkurrieren, sich anpassen und gegenseitig fressen. Ein Spiel aus der Evolution-Familie mit sehr schönen Illustrationen und dem geheimnisvollen „Tiefsee“-Deck.",
+   "descLang": "de",
+   "edition": "Deutsch (Schwerkraft)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/1J7_qmdohyypZNyvu8B45A__itemrep@2x/img/gLf1ixuYTBz_PNth5dm7u7UAxBk=/fit-in/492x600/filters:strip_icc()/pic4382323.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 380607,
+   "title": "Great Western Trail: Neuseeland",
+   "bgg": "Great Western Trail: New Zealand",
+   "year": 2023,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    75,
+    150
+   ],
+   "age": 12,
+   "rating": 8.43,
+   "weight": 3.99,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Wirtschaft",
+    "Landwirtschaft"
+   ],
+   "desc": "Statt Rinder treibt ihr Schafe durch Neuseeland, schert sie und verschifft die Wolle. Deckbau, Routenplanung und ein Wettlauf um Arbeiter und Häfen – ein anspruchsvolles Strategiespiel.",
+   "descLang": "de",
+   "edition": "Deutsch (Lookout) - eigenständig",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/X4KaD6ADLW1ohOznNay7xg__itemrep@2x/img/dgiABft6NzoSlzub4FVYh3HrAg8=/fit-in/492x600/filters:strip_icc()/pic7350809.png",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 420805,
+   "title": "Black Forest",
+   "bgg": "Black Forest",
+   "year": 2024,
+   "players": [
+    1,
+    4
+   ],
+   "time": [
+    60,
+    120
+   ],
+   "age": 14,
+   "rating": 7.56,
+   "weight": 3.18,
+   "best": "3",
+   "coop": false,
+   "tags": [
+    "Städtebau",
+    "Wirtschaft",
+    "Industrie"
+   ],
+   "desc": "Ein Rosenberg-Spiel im Schwarzwald: Ihr baut eure Domäne mit Teichen, Feldern und Gebäuden aus und reist von Dorf zu Dorf, um Spezialisten anzuwerben. Ressourcen-Management mit vielen Kombinationen.",
+   "descLang": "de",
+   "edition": "Deutsch (Feuerland)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/zyc92pV4Mn2G6HCegMGPWQ__itemrep@2x/img/Ar70XZC6WPxMmTUaEX6gVQEsmDI=/fit-in/492x600/filters:strip_icc()/pic8194217.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 153938,
+   "title": "Camel Up",
+   "bgg": "Camel Up",
+   "year": 2014,
+   "players": [
+    2,
+    8
+   ],
+   "time": [
+    20,
+    30
+   ],
+   "age": 8,
+   "rating": 7.03,
+   "weight": 1.5,
+   "best": "4-5",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Orient",
+    "Würfel"
+   ],
+   "desc": "Ihr wettet auf ein chaotisches Kamelrennen in der Wüste. Kamele landen aufeinander und werden huckepack mitgetragen – wer am besten tippt, gewinnt. Spiel des Jahres 2014.",
+   "descLang": "de",
+   "edition": "Deutsch/Englisch (eggertspiele/Pegasus) - 1. Edition (2014)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__itemrep@2x/img/w27drRCmkwmd7HwgY0_NUXqubuQ=/fit-in/492x600/filters:strip_icc()/pic1918028.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 62219,
+   "title": "Dominant Species",
+   "bgg": "Dominant Species",
+   "year": 2010,
+   "players": [
+    2,
+    6
+   ],
+   "time": [
+    120,
+    240
+   ],
+   "age": 14,
+   "rating": 7.8,
+   "weight": 4.04,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Tiere",
+    "Natur & Umwelt",
+    "Urzeit"
+   ],
+   "desc": "Am Ende der Eiszeit ringen Tierklassen – Säuger, Reptilien, Vögel und mehr – um Lebensräume und Dominanz. Über Aktionsfelder passt ihr eure Art an, breitet euch aus und verdrängt andere. Lang, konfrontativ und strategisch.",
+   "descLang": "de",
+   "edition": "Deutsch (UGG)",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__itemrep@2x/img/lpzkMw-XRXgQVrWOcAq2C5LoKiw=/fit-in/492x600/filters:strip_icc()/pic784193.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 30933,
+   "title": "Bang! The Bullet!",
+   "bgg": "BANG! The Bullet!",
+   "year": 2007,
+   "players": [
+    3,
+    8
+   ],
+   "time": [
+    20,
+    40
+   ],
+   "age": 8,
+   "rating": 6.92,
+   "weight": 1.85,
+   "best": "6-7",
+   "coop": false,
+   "tags": [
+    "Teams",
+    "Wilder Westen",
+    "Bluff",
+    "Kartenspiel"
+   ],
+   "desc": "Die Deluxe-Ausgabe von Bang!: Ein Sheriff kämpft mit seinen Hilfssheriffs gegen Banditen und einen Abtrünnigen. Geheime Rollen und viel Spaß im Wilden Westen.",
+   "descLang": "de",
+   "edition": "Englisch",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/omqNXDxHuFcizPoSm79ADA__itemrep@2x/img/5HC8Tp40XLVQ1b9dD1l-tmvbovU=/fit-in/492x600/filters:strip_icc()/pic3835714.jpg",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 2452,
+   "title": "Holz-Wackelturm",
+   "bgg": "Jenga",
+   "year": 1983,
+   "players": [
+    1,
+    8
+   ],
+   "time": [
+    20,
+    20
+   ],
+   "age": 6,
+   "rating": 5.67,
+   "weight": 1.1,
+   "best": "4",
+   "coop": false,
+   "tags": [
+    "Geschicklichkeit",
+    "Partyspiel"
+   ],
+   "desc": "Holzklötze werden vorsichtig aus dem Turm gezogen und oben wieder aufgelegt. Der Turm wird immer wackliger – wer ihn zum Einsturz bringt, verliert.",
+   "descLang": "de",
+   "edition": "sprachneutral - Jenga-ähnlich",
+   "expansions": [],
+   "image": "https://cf.geekdo-images.com/YH5C06snaoJtDqKjwMROPw__itemrep@2x/img/6y3KNeQQ2P1IO6aUuNbq5PJCC2g=/fit-in/492x600/filters:strip_icc()/pic5140451.jpg",
+   "added": "2026-12-18"
+  }
+ ]
+}

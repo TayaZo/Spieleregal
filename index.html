@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hendriks Spieleregal</title>
+<meta name="description" content="Hendriks Brettspielsammlung – durchsuchen, filtern, Spieleabend planen.">
+<meta name="theme-color" content="#16181b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+:root{--bg:#16181b;--bg2:#1f2326;--bg3:#2a2f33;--line:#353b40;--text:#eceff1;--muted:#9aa3ab;--accent:#e5a00d;--good:#5cc28f}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:20;background:rgba(15,17,19,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top)}
+.bar{max-width:1600px;margin:0 auto;padding:12px 24px;display:flex;gap:12px 16px;align-items:center;flex-wrap:wrap}
+.logo{font-weight:800;font-size:21px;white-space:nowrap}.logo span{color:var(--accent)}
+.search{flex:1 1 220px;position:relative;max-width:440px}
+.search input{width:100%;padding:9px 14px 9px 36px;border-radius:20px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:16px;outline:none}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);opacity:.6}
+.actions{display:flex;gap:8px;margin-left:auto;align-items:center}
+.count{color:var(--muted);font-size:14px;white-space:nowrap}
+.btn{border:1px solid var(--line);background:var(--bg2);padding:8px 13px;border-radius:18px;font-size:14px;cursor:pointer;white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#1a1a1a;font-weight:700}
+.btn .n{background:var(--accent);color:#1a1a1a;border-radius:9px;padding:0 6px;font-size:12px;font-weight:700}
+#filterBtn{display:none}
+.filters{max-width:1600px;margin:0 auto;padding:0 24px 12px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.fgroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.flabel{font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-right:2px}
+.chip{border:1px solid var(--line);background:var(--bg2);padding:5px 11px;border-radius:16px;font-size:13px;cursor:pointer;user-select:none}
+.chip:hover{border-color:var(--muted)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#1a1a1a;font-weight:600}
+select.chip{appearance:none;-webkit-appearance:none;color:var(--text);padding-right:26px;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.reset{color:var(--muted);font-size:13px;cursor:pointer;text-decoration:underline;background:none;border:none}
+main{max-width:1600px;margin:0 auto;padding:18px 24px 70px}
+.letter{font-size:20px;font-weight:700;color:var(--accent);margin:22px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:22px 18px}
+.card{display:flex;flex-direction:column;justify-content:flex-start;align-self:start;width:100%;cursor:pointer;outline:none;background:none;border:none;padding:0;text-align:left;color:inherit}
+.poster{position:relative;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:var(--bg3);box-shadow:0 4px 14px rgba(0,0,0,.45);transition:transform .18s,box-shadow .18s}
+.poster .blur{position:absolute;inset:-12%;background-size:cover;background-position:center;filter:blur(18px) brightness(.55)}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.poster .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-weight:700;color:var(--muted)}
+.card:hover .poster,.card:focus-visible .poster{transform:translateY(-3px) scale(1.03);box-shadow:0 0 0 3px var(--accent),0 10px 24px rgba(0,0,0,.6)}
+.badge{position:absolute;background:rgba(0,0,0,.78);font-weight:700;font-size:12px;padding:3px 7px;border-radius:10px}
+.b-r{top:7px;right:7px;color:var(--accent)}.b-c{top:7px;left:7px;color:#9fe0bf}.b-x{bottom:7px;right:7px;color:#dfe4e8}
+.ct{margin-top:8px;font-size:14px;font-weight:600;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.cs{font-size:12px;color:var(--muted);margin-top:3px}
+.empty{color:var(--muted);text-align:center;padding:60px 0;font-size:16px}
+.foot{color:var(--muted);font-size:12px;text-align:center;margin-top:40px;line-height:1.6}
+.foot a{color:var(--muted)}
+/* overlays */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 16px;overscroll-behavior:contain}
+.overlay.open{display:flex}
+#ov{z-index:60}
+.sheet{position:relative;max-width:980px;width:100%;background:var(--bg2);border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+.close{position:absolute;top:12px;right:14px;z-index:5;background:rgba(0,0,0,.55);border:none;color:#fff;font-size:22px;width:40px;height:40px;border-radius:50%;cursor:pointer}
+.hero{position:relative;display:flex;gap:28px;padding:30px;overflow:hidden}
+.hero .bg{position:absolute;inset:-20%;background-size:cover;background-position:center;filter:blur(30px) brightness(.32)}
+.hero>*:not(.bg){position:relative}
+.hero .cover{width:250px;flex:0 0 250px;border-radius:8px;box-shadow:0 8px 30px rgba(0,0,0,.6);align-self:flex-start;background:var(--bg3)}
+.hero h2{margin:4px 50px 4px 0;font-size:30px;line-height:1.15}
+.sub{color:var(--muted);font-size:15px;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tag{font-size:12px;padding:3px 9px;border-radius:12px;background:rgba(255,255,255,.1);color:#dfe4e8}
+.tag.coop{background:rgba(76,175,125,.28);color:#b9f0d3}
+.desc{font-size:15.5px;line-height:1.58;color:#dde2e6;margin:0}
+.desc .en{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.stat{background:var(--bg2);padding:16px 20px}
+.stat .k{font-size:11.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted)}
+.stat .v{font-size:20px;font-weight:700;margin-top:4px}
+.stat .v small{font-size:13px;color:var(--muted);font-weight:400}
+.wbar{height:6px;background:var(--bg3);border-radius:3px;margin-top:8px;overflow:hidden}.wbar i{display:block;height:100%;background:var(--accent)}
+.sect{padding:20px 30px 24px;border-top:1px solid var(--line)}
+.sect h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted)}
+.sect ul{margin:0;padding-left:18px;line-height:1.7}
+/* Spieleabend */
+.night{padding:26px 30px 30px}
+.night h2{margin:0 50px 4px 0;font-size:26px}
+.night .lead{color:var(--muted);margin:0 0 18px;font-size:14.5px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:12px 0}
+.row .flabel{min-width:110px}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.stepper button{background:var(--bg3);border:none;width:38px;height:36px;font-size:20px;cursor:pointer}
+.stepper span{min-width:46px;text-align:center;font-weight:700;font-size:18px}
+.res-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+.res-head b{font-size:16px}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:16px 12px}
+.mini .ct{font-size:13px}
+.pick{display:flex;gap:18px;align-items:center;background:var(--bg3);border-radius:10px;padding:14px;margin-bottom:16px;cursor:pointer;border:2px solid var(--accent)}
+.pick img{width:96px;height:96px;object-fit:contain;border-radius:6px;background:#111}
+.pick .t{font-size:19px;font-weight:700}.pick .s{color:var(--muted);font-size:13px;margin-top:4px}
+.pick .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--accent);font-weight:700}
+@media (max-width:760px){
+  .bar{padding:10px 12px;gap:10px}
+  .logo{font-size:18px;flex:1}
+  .search{order:3;flex:1 1 100%;max-width:none}
+  .count{display:none}
+  #filterBtn{display:inline-flex}
+  .btn{padding:7px 11px;font-size:13.5px}
+  .filters{display:none;padding:2px 12px 14px;gap:12px;max-height:65vh;overflow-y:auto}
+  .filters.open{display:flex}
+  .fgroup{width:100%}
+  main{padding:10px 12px 60px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:16px 10px}
+  .ct{font-size:13px}.cs{font-size:11.5px}
+  .hero{flex-direction:column;padding:20px;gap:16px}
+  .hero .cover{width:180px;flex-basis:auto}
+  .hero h2{font-size:24px}
+  .sect{padding:16px 20px}
+  .overlay{padding:0}
+  .sheet{border-radius:0;min-height:100%}
+  .night{padding:20px}
+  .row .flabel{min-width:100%}
+  .mini{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">Hendriks <span>Spieleregal</span></div>
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="Spiel suchen …" autocomplete="off" aria-label="Spiel suchen">
+    </div>
+    <div class="actions">
+      <span class="count" id="count"></span>
+      <button class="btn" id="filterBtn" aria-expanded="false">Filter <span class="n" id="fcount" hidden></span></button>
+      <button class="btn primary" id="nightBtn">🎲 Spieleabend</button>
+    </div>
+  </div>
+  <div class="filters" id="filters">
+    <div class="fgroup"><span class="flabel">Personen</span><span id="players"></span><span class="chip" id="bestOnly" title="Nur Spiele, bei denen diese Personenzahl laut BGG-Community am besten ist">nur „beste“ Anzahl</span></div>
+    <div class="fgroup"><span class="flabel">Dauer</span><span id="times"></span></div>
+    <div class="fgroup"><span class="flabel">Art</span><span class="chip" id="coop">kooperativ</span></div>
+    <div class="fgroup"><span class="flabel">Komplexität</span><span id="weights"></span></div>
+    <div class="fgroup"><span class="flabel">Sortierung</span>
+      <select class="chip" id="sort" aria-label="Sortierung">
+        <option value="az">A – Z</option>
+        <option value="added">Zuletzt hinzugekommen</option>
+        <option value="rating">BGG-Bewertung</option>
+        <option value="weight">Komplexität</option>
+        <option value="time">Spieldauer</option>
+      </select>
+    </div>
+    <button class="reset" id="reset">Filter zurücksetzen</button>
+  </div>
+</header>
+<main id="main"><div class="empty">Lade Sammlung …</div></main>
+
+<div class="overlay" id="ov" role="dialog" aria-modal="true"><div class="sheet" id="detail"></div></div>
+<div class="overlay" id="nv" role="dialog" aria-modal="true"><div class="sheet" id="night"></div></div>
+
+<script>
+"use strict";
+let GAMES=[], UPDATED="";
+const $=s=>document.querySelector(s);
+const state={q:"",players:null,bestOnly:false,time:null,coop:false,weight:null,sort:"az"};
+const night={n:4,time:90,mode:"egal",weight:null,bestOnly:true,pick:null};
+const TIMES=[[30,"≤ 30 Min"],[60,"≤ 60 Min"],[90,"≤ 90 Min"],[120,"≤ 2 Std"]];
+const WEIGHTS=[["leicht",0,2],["mittel",2,3],["schwer",3,9]];
+
+function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss");}
+function sortKey(s){return norm(s).replace(/^(die|der|das|the|a|ein|eine)\s+/,"");}
+function parseRanges(s){const out=[];String(s||"").split(",").forEach(p=>{const m=p.trim().match(/^(\d+)(?:-(\d+))?(\+)?$/);if(!m)return;const a=+m[1],b=m[2]?+m[2]:a;for(let i=a;i<=b;i++)out.push(i);if(m[3])for(let i=b+1;i<=20;i++)out.push(i);});return out;}
+function weightLabel(w){return !w?"–":w<2?"leicht":w<3?"mittel":"schwer";}
+function maxTime(g){return g.time[1]||g.time[0];}
+function timeText(t){const[a,b]=t;if(!a&&!b)return"variabel";if(b>=600)return"Kampagne";if(!b||a===b)return a+" Min";return a+"–"+b+" Min";}
+function playersText(p){const[a,b]=p;return a===b?String(a):a+"–"+b;}
+function bestText(s){return s?String(s).replace(/,/g,", ").replace(/-/g,"–"):"–";}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function cover(g){return "covers/"+g.id+".jpg";}
+function imgTag(g,cls){return `<img ${cls?`class="${cls}"`:""} loading="lazy" alt="" src="${cover(g)}" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${esc(g.image||"")}'}else{this.remove()}">`;}
+function posterHTML(g,badges){
+  return `<div class="poster"><div class="blur" style="background-image:url('${cover(g)}'),url('${esc(g.image||"")}')"></div>${imgTag(g)}
+  ${badges?`${g.rating?`<span class="badge b-r">★ ${g.rating.toFixed(1)}</span>`:""}${g.coop?`<span class="badge b-c">Koop</span>`:""}${g.expansions.length?`<span class="badge b-x" title="Erweiterungen">+${g.expansions.length}</span>`:""}`:""}</div>`;
+}
+
+function fitsPlayers(g,n,best){
+  if(best){const b=parseRanges(g.best);return n>=8?b.some(x=>x>=8):b.includes(n);}
+  const[a,b]=g.players;return n>=8?b>=8:(n>=a&&n<=b);
+}
+function matches(g){
+  if(state.q){const q=norm(state.q);if(!(norm(g.title).includes(q)||norm(g.bgg).includes(q)||g.expansions.some(e=>norm(e.title).includes(q))||(g.tags||[]).some(t=>norm(t)===q)))return false;}
+  if(state.players&&!fitsPlayers(g,state.players,state.bestOnly))return false;
+  if(state.time){const t=maxTime(g);if(!t||t>state.time)return false;}
+  if(state.coop&&!g.coop)return false;
+  if(state.weight){const[,lo,hi]=WEIGHTS.find(w=>w[0]===state.weight);if(!(g.weight>=lo&&g.weight<hi))return false;}
+  return true;
+}
+function activeFilters(){return [state.players,state.time,state.coop,state.weight].filter(Boolean).length;}
+
+function buildFilters(){
+  $("#players").innerHTML=[1,2,3,4,5,6,7,8].map(n=>`<span class="chip" data-n="${n}">${n===8?"8+":n}</span>`).join(" ");
+  $("#times").innerHTML=TIMES.map(([m,l])=>`<span class="chip" data-m="${m}">${l}</span>`).join(" ");
+  $("#weights").innerHTML=WEIGHTS.map(([w])=>`<span class="chip" data-w="${w}">${w}</span>`).join(" ");
+  document.querySelectorAll("#players .chip").forEach(c=>c.onclick=()=>{const n=+c.dataset.n;state.players=state.players===n?null:n;render();});
+  document.querySelectorAll("#times .chip").forEach(c=>c.onclick=()=>{const m=+c.dataset.m;state.time=state.time===m?null:m;render();});
+  document.querySelectorAll("#weights .chip").forEach(c=>c.onclick=()=>{const w=c.dataset.w;state.weight=state.weight===w?null:w;render();});
+  $("#bestOnly").onclick=()=>{state.bestOnly=!state.bestOnly;render();};
+  $("#coop").onclick=()=>{state.coop=!state.coop;render();};
+  $("#sort").onchange=e=>{state.sort=e.target.value;render();};
+  $("#q").oninput=e=>{state.q=e.target.value;render();};
+  $("#reset").onclick=()=>{Object.assign(state,{q:"",players:null,bestOnly:false,time:null,coop:false,weight:null});$("#q").value="";render();};
+  $("#filterBtn").onclick=()=>{const o=$("#filters").classList.toggle("open");$("#filterBtn").setAttribute("aria-expanded",o);};
+  $("#nightBtn").onclick=openNight;
+}
+
+function render(){
+  document.querySelectorAll("#players .chip").forEach(c=>c.classList.toggle("on",+c.dataset.n===state.players));
+  document.querySelectorAll("#times .chip").forEach(c=>c.classList.toggle("on",+c.dataset.m===state.time));
+  document.querySelectorAll("#weights .chip").forEach(c=>c.classList.toggle("on",c.dataset.w===state.weight));
+  $("#bestOnly").classList.toggle("on",state.bestOnly);$("#coop").classList.toggle("on",state.coop);
+  const fc=activeFilters();$("#fcount").hidden=!fc;$("#fcount").textContent=fc;
+
+  const az=(a,b)=>sortKey(a.title).localeCompare(sortKey(b.title),"de");
+  const cmp={az,added:(a,b)=>(b.added||"").localeCompare(a.added||"")||az(a,b),rating:(a,b)=>b.rating-a.rating,weight:(a,b)=>b.weight-a.weight,time:(a,b)=>(maxTime(a)||999)-(maxTime(b)||999)}[state.sort];
+  const list=GAMES.filter(matches).sort(cmp);
+  $("#count").textContent=list.length===GAMES.length?GAMES.length+" Spiele":list.length+" von "+GAMES.length;
+  $("#q").placeholder=`${list.length} Spiele durchsuchen …`;
+
+  const main=$("#main");main.innerHTML="";
+  if(!list.length){main.innerHTML='<div class="empty">Kein Spiel passt zu diesen Filtern.</div>';return;}
+  let grid=null,last=null;const frag=document.createDocumentFragment();
+  list.forEach(g=>{
+    if(state.sort==="az"){let L=(sortKey(g.title)[0]||"#").toUpperCase();if(!/[A-ZÄÖÜ]/.test(L))L="#";if(L!==last){last=L;const h=document.createElement("div");h.className="letter";h.textContent=L;frag.appendChild(h);grid=null;}}
+    if(!grid){grid=document.createElement("div");grid.className="grid";frag.appendChild(grid);}
+    grid.appendChild(cardEl(g));
+  });
+  main.appendChild(frag);
+  const f=document.createElement("div");f.className="foot";
+  f.innerHTML=`Stand der Sammlung: ${esc(fmtDate(UPDATED))} · Spieldaten, Cover und Bewertungen von <a href="https://boardgamegeek.com" rel="noopener">BoardGameGeek</a>`;
+  main.appendChild(f);
+}
+function cardEl(g){
+  const c=document.createElement("button");c.className="card";
+  c.innerHTML=`${posterHTML(g,true)}<div class="ct">${esc(g.title)}</div><div class="cs">${playersText(g.players)} Pers. · ${timeText(g.time)}</div>`;
+  c.onclick=()=>openDetail(g);return c;
+}
+function fmtDate(s){if(!s)return"–";const[y,m,d]=s.split("-");return `${+d}.${+m}.${y}`;}
+
+function openDetail(g,noHash){
+  const w=Math.round((g.weight/5)*100);
+  $("#detail").innerHTML=`
+  <button class="close" aria-label="Schließen" onclick="closeOv('ov')">×</button>
+  <div class="hero"><div class="bg" style="background-image:url('${cover(g)}'),url('${esc(g.image||"")}')"></div>
+    ${imgTag(g,"cover")}
+    <div>
+      <h2>${esc(g.title)}</h2>
+      <div class="sub">${g.bgg&&norm(g.bgg)!==norm(g.title)?esc(g.bgg)+" · ":""}${g.year||""}</div>
+      <div class="tags">${g.coop?'<span class="tag coop">kooperativ</span>':""}${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+      <p class="desc">${esc(g.desc)}${g.descLang==="en"?'<span class="en">Originalbeschreibung von BGG (englisch) – deutsche Fassung folgt.</span>':""}</p>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="k">Personen</div><div class="v">${playersText(g.players)}</div></div>
+    <div class="stat"><div class="k">Am besten mit</div><div class="v">${bestText(g.best)}</div></div>
+    <div class="stat"><div class="k">Spieldauer</div><div class="v">${timeText(g.time)}</div></div>
+    <div class="stat"><div class="k">Komplexität</div><div class="v">${g.weight?g.weight.toFixed(1):"–"} <small>/ 5 · ${weightLabel(g.weight)}</small></div><div class="wbar"><i style="width:${w}%"></i></div></div>
+    <div class="stat"><div class="k">BGG-Bewertung</div><div class="v">${g.rating?g.rating.toFixed(1):"–"} <small>/ 10</small></div></div>
+    <div class="stat"><div class="k">Alter</div><div class="v">${g.age?g.age+"+":"–"}</div></div>
+  </div>
+  ${g.expansions.length?`<div class="sect"><h3>Erweiterungen im Regal</h3><ul>${g.expansions.map(e=>`<li>${esc(e.title)}</li>`).join("")}</ul></div>`:""}
+  ${g.edition?`<div class="sect"><h3>Meine Ausgabe</h3><div>${esc(g.edition)}</div></div>`:""}`;
+  openOv("ov");
+  if(!noHash)history.replaceState(null,"","#spiel-"+g.id);
+}
+function openOv(id){$("#"+id).classList.add("open");$("#"+id).scrollTop=0;document.body.style.overflow="hidden";}
+function closeOv(id){$("#"+id).classList.remove("open");if(!document.querySelector(".overlay.open"))document.body.style.overflow="";if(id==="ov"&&location.hash)history.replaceState(null,"",location.pathname+location.search);}
+document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)closeOv(o.id);}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){if($("#ov").classList.contains("open"))closeOv("ov");else closeOv("nv");}});
+
+/* ---------- Spieleabend ---------- */
+function nightList(){
+  return GAMES.filter(g=>{
+    if(!fitsPlayers(g,night.n,night.bestOnly))return false;
+    const t=maxTime(g);if(night.time&&(!t||t>night.time))return false;
+    if(night.mode==="koop"&&!g.coop)return false;
+    if(night.mode==="gegen"&&g.coop)return false;
+    if(night.weight){const[,lo,hi]=WEIGHTS.find(w=>w[0]===night.weight);if(!(g.weight>=lo&&g.weight<hi))return false;}
+    return true;
+  }).sort((a,b)=>b.rating-a.rating);
+}
+function openNight(){night.pick=null;renderNight();openOv("nv");}
+function chipRow(label,opts,cur,key){return `<div class="row"><span class="flabel">${label}</span>${opts.map(([v,l])=>`<span class="chip${cur===v?" on":""}" data-k="${key}" data-v="${v}">${l}</span>`).join("")}</div>`;}
+function renderNight(){
+  const list=nightList();
+  const p=night.pick&&list.includes(night.pick)?night.pick:null;
+  $("#night").innerHTML=`<button class="close" aria-label="Schließen" onclick="closeOv('nv')">×</button>
+  <div class="night">
+    <h2>🎲 Spieleabend</h2>
+    <p class="lead">Wie viele seid ihr, wie viel Zeit habt ihr? Die passenden Spiele erscheinen unten, sortiert nach BGG-Bewertung.</p>
+    <div class="row"><span class="flabel">Personen</span><span class="stepper"><button data-step="-1" aria-label="weniger">−</button><span>${night.n}</span><button data-step="1" aria-label="mehr">+</button></span>
+      <span class="chip${night.bestOnly?" on":""}" data-k="bestOnly" data-v="x">nur wo diese Anzahl „am besten“ ist</span></div>
+    ${chipRow("Zeit",[[30,"30 Min"],[45,"45 Min"],[60,"1 Std"],[90,"1,5 Std"],[120,"2 Std"],[180,"3 Std"],[0,"egal"]],night.time,"time")}
+    ${chipRow("Spielweise",[["egal","egal"],["koop","miteinander"],["gegen","gegeneinander"]],night.mode,"mode")}
+    ${chipRow("Anspruch",[["","egal"],["leicht","leicht"],["mittel","mittel"],["schwer","schwer"]],night.weight||"","weight")}
+    <div class="res-head"><b>${list.length} passende Spiele</b>${list.length?`<button class="btn primary" id="rnd">Überrasch uns!</button>`:""}</div>
+    ${p?`<div class="pick" id="pickCard"><img src="${cover(p)}" onerror="this.src='${esc(p.image||"")}'" alt=""><div><div class="lbl">Heute spielt ihr</div><div class="t">${esc(p.title)}</div><div class="s">${playersText(p.players)} Pers. · ${timeText(p.time)} · ${weightLabel(p.weight)} · ★ ${p.rating.toFixed(1)}</div></div></div>`:""}
+    ${list.length?`<div class="mini" id="mini"></div>`:`<div class="empty" style="padding:24px 0">Nichts gefunden – vielleicht „nur am besten“ ausschalten oder mehr Zeit einplanen?</div>`}
+  </div>`;
+  const mini=$("#mini");if(mini)list.forEach(g=>mini.appendChild(cardEl(g)));
+  $("#night").querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>{night.n=Math.max(1,Math.min(12,night.n+ +b.dataset.step));night.pick=null;renderNight();});
+  $("#night").querySelectorAll(".chip[data-k]").forEach(c=>c.onclick=()=>{const k=c.dataset.k,v=c.dataset.v;
+    if(k==="bestOnly")night.bestOnly=!night.bestOnly;else if(k==="time")night.time=+v;else if(k==="weight")night.weight=v||null;else night[k]=v;
+    night.pick=null;renderNight();});
+  const r=$("#rnd");if(r)r.onclick=()=>{let g;do{g=list[Math.floor(Math.random()*list.length)];}while(list.length>1&&g===night.pick);night.pick=g;renderNight();$("#nv").scrollTop=0;};
+  const pc=$("#pickCard");if(pc)pc.onclick=()=>openDetail(p);
+}
+
+/* ---------- Start ---------- */
+buildFilters();
+fetch("data/games.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+  GAMES=d.games;UPDATED=d.updated;GAMES.forEach(g=>{g.expansions=g.expansions||[];});render();
+  const m=location.hash.match(/^#spiel-(\d+)/);if(m){const g=GAMES.find(x=>x.id===+m[1]);if(g)openDetail(g,true);}
+}).catch(()=>{$("#main").innerHTML='<div class="empty">Die Sammlung konnte nicht geladen werden.</div>';});
+if("serviceWorker" in navigator&&location.protocol==="https:"){
+  navigator.serviceWorker.register("sw.js");
+  navigator.serviceWorker.ready.then(reg=>{const send=()=>GAMES.length?reg.active&&reg.active.postMessage({type:"precache-covers",urls:GAMES.map(cover)}):setTimeout(send,1000);setTimeout(send,3000);});
+}
+</script>
+</body>
+</html>
