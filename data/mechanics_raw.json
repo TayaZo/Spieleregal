@@ -1,0 +1,3366 @@
+{
+ "202077": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Hand Management",
+   "Modular Board",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Miniatures",
+   "Crowdfunding: Kickstarter",
+   "Players: Games with Solitaire Rules",
+   "Theme: Cthulhu Mythos",
+   "Theme: Under the Sea"
+  ]
+ },
+ "96848": {
+  "mechanics": [
+   "Card Play Conflict Resolution",
+   "Cooperative Game",
+   "Deck, Bag, and Pool Building",
+   "Dice Rolling",
+   "Grid Movement",
+   "Hand Management",
+   "Hexagon Grid",
+   "Map Addition",
+   "Modular Board",
+   "Multi-Use Cards",
+   "Open Drafting",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Turn Order: Claim Action",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Clix",
+   "Components: Miniatures",
+   "Components: Multi-Use Cards",
+   "Players: Games with Solitaire Rules",
+   "Setting: Mage Knight"
+  ]
+ },
+ "10547": {
+  "mechanics": [
+   "Dice Rolling",
+   "Map Addition",
+   "Modular Board",
+   "Player Elimination",
+   "Role Playing",
+   "Storytelling",
+   "Team-Based Game",
+   "Traitor Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Digital Implementations: VASSAL",
+   "Misc: Dice Tower Hall of Fame",
+   "Players: One versus Many",
+   "Series: Betrayal (Avalon Hill)",
+   "Theme: Spooky Old Houses"
+  ]
+ },
+ "161936": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Hand Management",
+   "Legacy Game",
+   "Multi-Use Cards",
+   "Point to Point Movement",
+   "Scenario / Mission / Campaign Game",
+   "Set Collection",
+   "Tags",
+   "Trading",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Map (Global Scale)",
+   "Components: Multi-Use Cards",
+   "Game: Pandemic",
+   "Mechanism: Campaign Games",
+   "Mechanism: Legacy",
+   "Medical: Diseases",
+   "Misc: Limited Replayability",
+   "Misc: Made by Panda",
+   "Occupation: Dispatcher",
+   "Occupation: Medic / Doctor / Nurses",
+   "Occupation: Researcher / Scientist",
+   "Region: The World"
+  ]
+ },
+ "221107": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Hand Management",
+   "Legacy Game",
+   "Pick-up and Deliver",
+   "Point to Point Movement",
+   "Scenario / Mission / Campaign Game",
+   "Set Collection",
+   "Tags",
+   "Trading",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Map (Global Scale)",
+   "Game: Pandemic",
+   "Mechanism: Campaign Games",
+   "Mechanism: Legacy",
+   "Medical: Diseases",
+   "Misc: Limited Replayability",
+   "Misc: Made by Panda",
+   "Occupation: Medic / Doctor / Nurses",
+   "Occupation: Researcher / Scientist",
+   "Theme: Post-Apocalyptic",
+   "Versions & Editions: Legacy Versions of Non-Legacy Games",
+   "Versions & Editions: Sequels"
+  ]
+ },
+ "146021": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Events",
+   "Pick-up and Deliver",
+   "Point to Point Movement",
+   "Resource to Move",
+   "Role Playing",
+   "Solo / Solitaire Game",
+   "Stat Check Resolution",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Map (Global Scale)",
+   "Components: Standees",
+   "Game: Eldritch Horror",
+   "Players: Games with Solitaire Rules",
+   "Series: Arkham Horror Files (Fantasy Flight Games)",
+   "Theme: Cthulhu Mythos"
+  ]
+ },
+ "39953": {
+  "mechanics": [
+   "Hand Management",
+   "Open Drafting",
+   "Simultaneous Action Selection",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Books: A Song of Ice and Fire",
+   "Collectible: Living Card Game (Fantasy Flight Games)",
+   "Game: A Game of Thrones – The Card Game (LCG)"
+  ]
+ },
+ "6472": {
+  "mechanics": [
+   "Area Movement",
+   "Auction / Bidding",
+   "Events",
+   "Hand Management",
+   "Memory",
+   "Order Counters",
+   "Player Elimination",
+   "Simultaneous Action Selection",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Books: A Song of Ice and Fire",
+   "Components: Map (Continental / National scale)",
+   "Game: A Game of Thrones – The Board Game"
+  ]
+ },
+ "274566": {
+  "mechanics": [
+   "Area Movement",
+   "Deck, Bag, and Pool Building",
+   "Modular Board",
+   "Traitor Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Miniatures"
+  ]
+ },
+ "124708": {
+  "mechanics": [
+   "Area Movement",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Multiple Maps",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Storytelling",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Animals: Cockroaches",
+   "Animals: Ladybugs / Ladybirds",
+   "Animals: Mice",
+   "Animals: Rats",
+   "Animals: Spiders",
+   "Category: Dungeon Crawler",
+   "Components: Dice with Icons",
+   "Components: Miniatures",
+   "Game: Mice and Mystics",
+   "Mechanism: Campaign Games",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules"
+  ]
+ },
+ "170216": {
+  "mechanics": [
+   "Action Points",
+   "Area Majority / Influence",
+   "Area Movement",
+   "Card Play Conflict Resolution",
+   "Closed Drafting",
+   "Contracts",
+   "Hand Management",
+   "Interrupts",
+   "Map Reduction",
+   "Memory",
+   "Simultaneous Action Selection",
+   "Take That",
+   "Turn Order: Progressive"
+  ],
+  "families": [
+   "Animals: Wild boar",
+   "Components: Control Boards",
+   "Components: Dynamic Event Boards",
+   "Components: Map (Continental / National scale)",
+   "Components: Miniatures",
+   "Creatures: Monsters",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Steam",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Game: Blood Rage",
+   "Misc: DIZED Tutorial"
+  ]
+ },
+ "269207": {
+  "mechanics": [
+   "Deck, Bag, and Pool Building",
+   "Dice Rolling",
+   "Open Drafting",
+   "Turn Order: Progressive",
+   "Worker Placement",
+   "Worker Placement with Dice Workers"
+  ],
+  "families": [
+   "Components: Coloured Dice",
+   "Country: Germany",
+   "Digital Implementations: Tabletopia",
+   "Digital Implementations: Yucata",
+   "Food & Drink: Beer",
+   "Mechanism: Dice Drafting",
+   "Misc: Watch It Played How To Videos",
+   "Theme: Pub, Bars, Bistros..."
+  ]
+ },
+ "317511": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Cooperative Game",
+   "End Game Bonuses",
+   "Events",
+   "Grid Movement",
+   "Hexagon Grid",
+   "Hidden Victory Points",
+   "Modular Board",
+   "Negotiation",
+   "Scenario / Mission / Campaign Game",
+   "Semi-Cooperative Game",
+   "Solo / Solitaire Game",
+   "Tile Placement",
+   "Traitor Game",
+   "Turn Order: Stat-Based",
+   "Variable Set-up",
+   "Worker Placement, Different Worker Types"
+  ],
+  "families": [
+   "Crowdfunding: Gamefound",
+   "Crowdfunding: Spieleschmiede",
+   "Digital Implementations: Tabletopia",
+   "Islands: Canaries (Spain)",
+   "Organizations: Board Games Association of Creators in Spain (LUDO)"
+  ]
+ },
+ "150376": {
+  "mechanics": [
+   "Action Points",
+   "Area Movement",
+   "Dice Rolling",
+   "Hand Management",
+   "Narrative Choice / Paragraph",
+   "Push Your Luck",
+   "Scenario / Mission / Campaign Game",
+   "Semi-Cooperative Game",
+   "Storytelling",
+   "Trading",
+   "Traitor Game",
+   "Turn Order: Progressive",
+   "Variable Player Powers",
+   "Voting"
+  ],
+  "families": [
+   "Components: Dynamic Event Boards",
+   "Components: Standees",
+   "Creatures: Zombies",
+   "Digital Implementations: VASSAL",
+   "Misc: Made by Panda",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with expansions that change player count",
+   "Series: Crossroads (Plaid Hat Games)",
+   "Setting: Dead of Winter",
+   "Theme: Post-Apocalyptic",
+   "Theme: Survival"
+  ]
+ },
+ "104162": {
+  "mechanics": [
+   "Action Points",
+   "Dice Rolling",
+   "Grid Movement",
+   "Hand Management",
+   "Line of Sight",
+   "Map Addition",
+   "Modular Board",
+   "Movement Points",
+   "Multiple Maps",
+   "Once-Per-Game Abilities",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Stat Check Resolution",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Miniatures",
+   "Creatures: Dragons",
+   "Creatures: Goblins",
+   "Creatures: Monsters",
+   "Game: Descent – Journeys in the Dark",
+   "Mechanism: Campaign Games",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules",
+   "Players: One versus Many",
+   "Setting: The Realms of Terrinoth"
+  ]
+ },
+ "27162": {
+  "mechanics": [
+   "Dice Rolling",
+   "Tech Trees / Tech Tracks",
+   "Turn Order: Random",
+   "Worker Placement with Dice Workers"
+  ],
+  "families": [
+   "Components: Coloured Dice",
+   "Digital Implementations: BrettspielWelt"
+  ]
+ },
+ "85394": {
+  "mechanics": [
+   "Acting",
+   "Role Playing",
+   "Storytelling",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": []
+ },
+ "30957": {
+  "mechanics": [
+   "Auction / Bidding",
+   "Hand Management",
+   "Open Drafting",
+   "Set Collection",
+   "Sudden Death Ending",
+   "Worker Placement"
+  ],
+  "families": [
+   "Ancient: Rome"
+  ]
+ },
+ "314491": {
+  "mechanics": [
+   "Hand Management",
+   "Layering",
+   "Open Drafting",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Worker Placement, Different Worker Types"
+  ],
+  "families": [
+   "Digital Implementations: Tabletopia",
+   "Game: Meadow (Rebel Studio)",
+   "Mechanism: Tableau Building",
+   "Theme: Ecology",
+   "Theme: Nature",
+   "Theme: Trees and Forests"
+  ]
+ },
+ "300531": {
+  "mechanics": [
+   "Action / Event",
+   "Cooperative Game",
+   "Deck, Bag, and Pool Building",
+   "Memory",
+   "Scenario / Mission / Campaign Game",
+   "Simultaneous Action Selection",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Mammoths",
+   "Animals: Wolves",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Campaign Games",
+   "Misc: DIZED Tutorial",
+   "Theme: Art",
+   "Theme: Survival"
+  ]
+ },
+ "104006": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Contracts",
+   "Set Collection",
+   "Turn Order: Claim Action",
+   "Worker Placement",
+   "Worker Placement, Different Worker Types"
+  ],
+  "families": [
+   "Components: Draw Bag",
+   "Digital Implementations: Tabletopia",
+   "Game: Village"
+  ]
+ },
+ "188920": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Events",
+   "Grid Movement",
+   "Narrative Choice / Paragraph",
+   "Push Your Luck",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Simulation",
+   "Solo / Solitaire Game",
+   "Storytelling",
+   "Variable Player Powers",
+   "Worker Placement"
+  ],
+  "families": [
+   "Components: Miniatures",
+   "Crowdfunding: Kickstarter",
+   "Game: This War of Mine (Awaken Realms)",
+   "Mechanism: Campaign Games",
+   "Players: Games with Solitaire Rules",
+   "Theme: Survival"
+  ]
+ },
+ "424435": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Square Grid"
+  ],
+  "families": [
+   "Components: 7 x 7 Grids",
+   "Components: Dry Erase Markers / Dry Erase Surfaces",
+   "Mechanism: Give a Clue / Get a Clue"
+  ]
+ },
+ "261114": {
+  "mechanics": [
+   "Player Elimination",
+   "Stacking and Balancing"
+  ],
+  "families": [
+   "Mechanism: Tower Stacking",
+   "Theme: Construction"
+  ]
+ },
+ "223953": {
+  "mechanics": [
+   "Action Timer",
+   "Cooperative Game",
+   "Real-Time",
+   "Simulation",
+   "Solo / Solitaire Game",
+   "Worker Placement"
+  ],
+  "families": [
+   "Components: Sand Timers",
+   "Crowdfunding: Kickstarter",
+   "Game: Kitchen Rush",
+   "Misc: LongPack Games",
+   "Players: Games with Solitaire Rules",
+   "Theme: Restaurant/Café"
+  ]
+ },
+ "193214": {
+  "mechanics": [
+   "Open Drafting",
+   "Pattern Building",
+   "Push Your Luck",
+   "Real-Time",
+   "Stacking and Balancing"
+  ],
+  "families": [
+   "Animals: Camels",
+   "Animals: Elephants",
+   "Animals: Horses",
+   "Animals: Seals",
+   "Animals: Tigers",
+   "Components:  Meeples",
+   "Components: Meeples (Animal) / Animeeples",
+   "Components: Official Music Soundtrack",
+   "Mechanism: Tower Stacking",
+   "Meeple Circus",
+   "Theme: Circus"
+  ]
+ },
+ "148443": {
+  "mechanics": [
+   "Dice Rolling",
+   "Grid Movement",
+   "Pattern Building",
+   "Take That",
+   "Three Dimensional Movement"
+  ],
+  "families": [
+   "Admin: Better Description Needed!"
+  ]
+ },
+ "121921": {
+  "mechanics": [
+   "Action Queue",
+   "Area Movement",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Die Icon Resolution",
+   "Events",
+   "Hexagon Grid",
+   "Map Addition",
+   "Movement Points",
+   "Narrative Choice / Paragraph",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Tile Placement",
+   "Turn Order: Progressive",
+   "Variable Player Powers",
+   "Worker Placement"
+  ],
+  "families": [
+   "Books: Robinson Crusoe",
+   "Components: Dice with Icons",
+   "Components: Wooden pieces & boards",
+   "Digital Implementations: Tabletopia",
+   "Game: Robinson Crusoe – Adventures on the Cursed Island",
+   "Islands: Fictional",
+   "Misc: DIZED Tutorial",
+   "Misc: LongPack Games",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules",
+   "Theme: Colonial",
+   "Theme: Survival"
+  ]
+ },
+ "36218": {
+  "mechanics": [
+   "Deck, Bag, and Pool Building",
+   "Delayed Purchase",
+   "Hand Management",
+   "Open Drafting",
+   "Take That",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Crowdfunding: Wspieram",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Digital Implementations: VASSAL",
+   "Game: Dominion",
+   "Mechanism: Pure Deckbuilding",
+   "Misc: BGG Hall of Fame",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: Mensa Select"
+  ]
+ },
+ "300905": {
+  "mechanics": [
+   "Cooperative Game",
+   "Deduction",
+   "Ordering",
+   "Player Judge",
+   "Targeted Clues"
+  ],
+  "families": [
+   "Misc: LongPack Games"
+  ]
+ },
+ "334137": {
+  "mechanics": [
+   "Cooperative Game",
+   "Targeted Clues"
+  ],
+  "families": [
+   "Versions & Editions: Adult Versions of Family-Friendly Games"
+  ]
+ },
+ "263089": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Hand Management",
+   "Simulation",
+   "Variable Player Powers",
+   "Voting"
+  ],
+  "families": [
+   "Crowdfunding: Kickstarter",
+   "Political: Elections",
+   "Theme: Anthropomorphic Animals"
+  ]
+ },
+ "242": {
+  "mechanics": [
+   "Area Movement",
+   "Betting and Bluffing",
+   "Dice Rolling",
+   "Events",
+   "Hand Management",
+   "Simultaneous Action Selection",
+   "Trading",
+   "Variable Player Powers",
+   "Voting"
+  ],
+  "families": [
+   "Game: Junta",
+   "Misc: LongPack Games",
+   "Theme: Tropical"
+  ]
+ },
+ "220308": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hexagon Grid",
+   "Income",
+   "Modular Board",
+   "Network and Route Building",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Tech Trees / Tech Tracks",
+   "Turn Order: Pass Order",
+   "Variable Player Powers",
+   "Variable Set-up",
+   "Victory Points as a Resource"
+  ],
+  "families": [
+   "Category: Combinatorial",
+   "Components: Control Boards",
+   "Components: Map (Interplanetary or Interstellar scale)",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Mechanism: Tableau Building",
+   "Misc: Made by Panda",
+   "Organizations: Automa Factory",
+   "Players: Games with Solitaire Rules"
+  ]
+ },
+ "383179": {
+  "mechanics": [
+   "Contracts",
+   "End Game Bonuses",
+   "Hexagon Grid",
+   "Income",
+   "Modular Board",
+   "Network and Route Building",
+   "Tech Trees / Tech Tracks",
+   "Turn Order: Pass Order",
+   "Variable Player Powers",
+   "Variable Set-up",
+   "Victory Points as a Resource"
+  ],
+  "families": [
+   "Category: Combinatorial",
+   "Components: Control Boards",
+   "Digital Implementations: Board Game Arena",
+   "Series: Terra Mystica"
+  ]
+ },
+ "96613": {
+  "mechanics": [
+   "Action Points",
+   "Grid Movement",
+   "Modular Board",
+   "Pick-up and Deliver",
+   "Semi-Cooperative Game",
+   "Set Collection",
+   "Single Loser Game",
+   "Trading",
+   "Voting"
+  ],
+  "families": [
+   "Cities: San Francisco (California, USA)",
+   "Constructions: Alcatraz (USA)",
+   "Theme: Jail / Prison (Modern)"
+  ]
+ },
+ "39856": {
+  "mechanics": [
+   "Race",
+   "Simultaneous Action Selection",
+   "Singing",
+   "Storytelling",
+   "Targeted Clues",
+   "Voting"
+  ],
+  "families": [
+   "Components: Meeples (Animal) / Animeeples",
+   "Digital Implementations: Boiteajeux",
+   "Digital Implementations: VASSAL",
+   "Game: Dixit",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Mechanism: Image Interpretation",
+   "Mechanism: Judging Games",
+   "Misc: Dice Tower Hall of Fame"
+  ]
+ },
+ "198454": {
+  "mechanics": [
+   "Communication Limits",
+   "Hidden Roles",
+   "Memory",
+   "Role Playing",
+   "Storytelling",
+   "Team-Based Game"
+  ],
+  "families": [
+   "Components: Blindfolds / Blackout Glasses",
+   "Components: Game Trayz Inside",
+   "Theme: Dreams / Nightmares",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "13": {
+  "mechanics": [
+   "Chaining",
+   "Dice Rolling",
+   "Hand Management",
+   "Hexagon Grid",
+   "Hidden Victory Points",
+   "Income",
+   "Market",
+   "Modular Board",
+   "Negotiation",
+   "Network and Route Building",
+   "Race",
+   "Random Production",
+   "Take That",
+   "Trading",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Sheep",
+   "Components: Hexagonal Tiles",
+   "Components: HexHex3 Grids",
+   "Components: Wooden pieces & boards",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: BrettspielWelt",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Screentop.gg",
+   "Digital Implementations: Steam",
+   "Game: Catan",
+   "Islands: Fictional"
+  ]
+ },
+ "158899": {
+  "mechanics": [
+   "Action Queue",
+   "Hand Management",
+   "Memory",
+   "Programmed Movement",
+   "Take That",
+   "Turn Order: Progressive",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: 3-Dimensional (3D)",
+   "Components: Oversized Editions",
+   "Components: Wooden pieces & boards",
+   "Digital Implementations: Board Game Arena",
+   "Game: Colt Express",
+   "Players: Games with expansions that add solo play",
+   "Players: Games with expansions that change player count",
+   "States: New Mexico",
+   "Theme: Burglary and Heists",
+   "Versions & Editions: Bigger Versions of Regular-Size Games"
+  ]
+ },
+ "29805": {
+  "mechanics": [
+   "Acting",
+   "Storytelling"
+  ],
+  "families": [
+   "Components: Sand Timers",
+   "Mechanism: Story Creation"
+  ]
+ },
+ "176494": {
+  "mechanics": [
+   "Auction: Multiple Lot",
+   "Catch the Leader",
+   "Commodity Speculation",
+   "I Cut, You Choose",
+   "Set Collection",
+   "Tile Placement",
+   "Turn Order: Progressive"
+  ],
+  "families": [
+   "Components: Draw Bag",
+   "Components: Player Screens",
+   "Country: Scotland",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Game: Isle of Skye (Lookout Games)"
+  ]
+ },
+ "30549": {
+  "mechanics": [
+   "Action Points",
+   "Chaining",
+   "Contracts",
+   "Cooperative Game",
+   "Events",
+   "Hand Management",
+   "Multi-Use Cards",
+   "Point to Point Movement",
+   "Set Collection",
+   "Simulation",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Trading",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Map (Global Scale)",
+   "Components: Multi-Use Cards",
+   "Containers: Unique Shape",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Game: Pandemic",
+   "Medical: Diseases",
+   "Misc: BGG Hall of Fame",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: Made by Panda"
+  ]
+ },
+ "180263": {
+  "mechanics": [
+   "Area Movement",
+   "Cooperative Game",
+   "Hand Management",
+   "Map Addition",
+   "Modular Board",
+   "Narrative Choice / Paragraph",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Storytelling",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Map (Continental / National scale)",
+   "Components: Miniatures",
+   "Components: Official Music Soundtrack",
+   "Crowdfunding: Kickstarter",
+   "Mechanism: Campaign Games",
+   "Misc: Limited Replayability",
+   "Misc: Made by Panda",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules",
+   "Series: The 7th Continent"
+  ]
+ },
+ "258308": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Grid Movement",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Color Dice",
+   "Components: Player Screens",
+   "Country: Japan",
+   "Mountains: Mount Fuji (Japan)",
+   "Theme: Volcanoes"
+  ]
+ },
+ "31624": {
+  "mechanics": [
+   "Auction / Bidding",
+   "Pick-up and Deliver"
+  ],
+  "families": []
+ },
+ "31481": {
+  "mechanics": [
+   "Dice Rolling",
+   "Events",
+   "Grid Coverage",
+   "Open Drafting",
+   "Pattern Building",
+   "Push Your Luck",
+   "Real-Time",
+   "Relative Movement",
+   "Square Grid",
+   "Team-Based Game",
+   "Tile Placement",
+   "Track Movement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Gems/Crystals",
+   "Components: Sand Timers",
+   "Creatures: Aliens / Extraterrestrials",
+   "Digital Implementations: Google Play",
+   "Game: Galaxy Trucker",
+   "Misc: Dice Tower Hall of Fame",
+   "Occupation: Astronaut"
+  ]
+ },
+ "385529": {
+  "mechanics": [
+   "Hand Management",
+   "Multi-Use Cards",
+   "Open Drafting",
+   "Race",
+   "Set Collection",
+   "Tags",
+   "Turn Order: Progressive"
+  ],
+  "families": [
+   "Components: Standees",
+   "Creatures: Dragons",
+   "Creatures: Monsters",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Tableau Building",
+   "Misc: Mensa Select",
+   "Misc: Watch It Played How To Videos",
+   "Theme: Pets / Companion Animals"
+  ]
+ },
+ "414317": {
+  "mechanics": [
+   "Chaining",
+   "Hexagon Grid",
+   "Open Drafting",
+   "Pattern Building",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tile Placement",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Scoring pad",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Misc: LongPack Games",
+   "Theme: Nature"
+  ]
+ },
+ "237182": {
+  "mechanics": [
+   "Action / Event",
+   "Action Points",
+   "Action Queue",
+   "Action Retrieval",
+   "Area Majority / Influence",
+   "Area Movement",
+   "Dice Rolling",
+   "Hand Management",
+   "Multi-Use Cards",
+   "Negotiation",
+   "Point to Point Movement",
+   "Race",
+   "Sudden Death Ending",
+   "Take That",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Beavers",
+   "Animals: Birds",
+   "Animals: Cats",
+   "Animals: Foxes",
+   "Animals: Mice",
+   "Animals: Rabbits / Hares",
+   "Animals: Raccoons",
+   "Components: Control Boards",
+   "Components: Map (Continental / National scale)",
+   "Components: Meeples (Animal) / Animeeples",
+   "Components: Polyhedral (not D6) dice",
+   "Components: Wooden pieces & boards"
+  ]
+ },
+ "162886": {
+  "mechanics": [
+   "Action Retrieval",
+   "Area Majority / Influence",
+   "Automatic Resource Growth",
+   "Campaign / Battle Card Driven",
+   "Cooperative Game",
+   "Deck, Bag, and Pool Building",
+   "Hand Management",
+   "Modular Board",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Control Boards",
+   "Components: Map (Continental / National scale)",
+   "Components: Miniatures",
+   "Components: Official Music Soundtrack",
+   "Components: Wooden pieces & boards",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Game: Spirit Island",
+   "Islands: Fictional",
+   "Misc: DIZED Tutorial"
+  ]
+ },
+ "45315": {
+  "mechanics": [
+   "Action Queue",
+   "Hand Management",
+   "Simultaneous Action Selection",
+   "Tile Placement",
+   "Worker Placement"
+  ],
+  "families": [
+   "Digital Implementations: Boiteajeux",
+   "Game: Dungeon Lords",
+   "Theme: Construction",
+   "Theme: Villainy"
+  ]
+ },
+ "205637": {
+  "mechanics": [
+   "Action Points",
+   "Area Movement",
+   "Communication Limits",
+   "Cooperative Game",
+   "Deck Construction",
+   "Events",
+   "Hand Management",
+   "Map Deformation",
+   "Modular Board",
+   "Player Elimination",
+   "Push Your Luck",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Stat Check Resolution",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Collectible: Living Card Game (Fantasy Flight Games)",
+   "Components: Customizable",
+   "Components: Draw Bag",
+   "Game: Arkham Horror – The Card Game",
+   "Mechanism: Campaign Games",
+   "Mechanism: Tableau Building",
+   "Players: Games with expansions that change player count",
+   "Players: Games with Solitaire Rules",
+   "Series: Arkham Horror Files (Fantasy Flight Games)",
+   "Theme: Cthulhu Mythos",
+   "Versions & Editions: Card Versions of Non-Card Games"
+  ]
+ },
+ "207830": {
+  "mechanics": [
+   "Card Play Conflict Resolution",
+   "Cooperative Game",
+   "Elapsed Real Time Ending",
+   "Hand Management",
+   "Move Through Deck",
+   "Real-Time",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Containers: Unique Shape",
+   "Crowdfunding: Kickstarter",
+   "Players: Games with expansions that change player count",
+   "Series: 5-Minute (Connor Reid)",
+   "Theme: Boss Battle"
+  ]
+ },
+ "230802": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Grid Coverage",
+   "Open Drafting",
+   "Pattern Building",
+   "Set Collection",
+   "Square Grid",
+   "Tile Placement",
+   "Turn Order: Claim Action"
+  ],
+  "families": [
+   "Components: 5 x 5 Grids",
+   "Components: Draw Bag",
+   "Country: Portugal",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Game: Azul",
+   "Misc: Mensa Select",
+   "Theme: Art",
+   "Versions & Editions: Travel Versions of Non-Travel Games"
+  ]
+ },
+ "287954": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Open Drafting",
+   "Pattern Building",
+   "Set Collection",
+   "Tile Placement",
+   "Turn Order: Claim Action"
+  ],
+  "families": [
+   "Components: Draw Bag",
+   "Country: Portugal",
+   "Digital Implementations: Board Game Arena",
+   "Game: Azul",
+   "Theme: Art",
+   "Versions & Editions: Travel Versions of Non-Travel Games"
+  ]
+ },
+ "346965": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Pattern Building",
+   "Set Collection",
+   "Tile Placement",
+   "Turn Order: Claim Action"
+  ],
+  "families": [
+   "Components: Draw Bag",
+   "Country: Portugal",
+   "Digital Implementations: Board Game Arena",
+   "Game: Azul",
+   "Theme: Art"
+  ]
+ },
+ "340466": {
+  "mechanics": [
+   "Area Movement",
+   "Hand Management",
+   "Hidden Roles",
+   "Team-Based Game",
+   "Traitor Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Miniatures",
+   "Misc: Watch It Played How To Videos",
+   "Series: Arkham Horror Files (Fantasy Flight Games)",
+   "Theme: Art style – Art Nouveau",
+   "Theme: Cruise ships",
+   "Theme: Cthulhu Mythos"
+  ]
+ },
+ "338960": {
+  "mechanics": [
+   "Cooperative Game",
+   "Deck, Bag, and Pool Building",
+   "Dice Rolling",
+   "Hand Management",
+   "Scenario / Mission / Campaign Game",
+   "Simultaneous Action Selection",
+   "Solo / Solitaire Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Miniatures",
+   "Creatures: Gremlins",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Steam",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Misc: LongPack Games",
+   "Players: Games with Solitaire Rules",
+   "Theme: Boss Battle"
+  ]
+ },
+ "240980": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Deduction",
+   "Hidden Roles",
+   "Negotiation",
+   "Prisoner's Dilemma",
+   "Rock-Paper-Scissors",
+   "Roles with Asymmetric Information",
+   "Team-Based Game",
+   "Traitor Game",
+   "Variable Player Powers",
+   "Voting"
+  ],
+  "families": [
+   "Components: Game Box Used In Play",
+   "Crowdfunding: Kickstarter",
+   "Game: Werewolf / Mafia",
+   "Misc: Made by Panda"
+  ]
+ },
+ "68448": {
+  "mechanics": [
+   "Closed Drafting",
+   "End Game Bonuses",
+   "Hand Management",
+   "Melding and Splaying",
+   "Multi-Use Cards",
+   "Neighbor Scope",
+   "Once-Per-Game Abilities",
+   "Score-and-Reset Game",
+   "Set Collection",
+   "Simultaneous Action Selection",
+   "Tags",
+   "Tech Trees / Tech Tracks",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Ancient: Babylon",
+   "Ancient: Egypt",
+   "Ancient: Greece",
+   "Constructions: Lighthouses",
+   "Constructions: Pyramids",
+   "Constructions: The Hanging Gardens of Babylon",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: BrettspielWelt",
+   "Digital Implementations: Google Play",
+   "Game: 7 Wonders",
+   "Mechanism: Artificial Player",
+   "Mechanism: Tableau Building"
+  ]
+ },
+ "246192": {
+  "mechanics": [
+   "Action Queue",
+   "Contracts",
+   "Open Drafting",
+   "Race"
+  ],
+  "families": [
+   "Components: Drop Tower",
+   "Components: Marbles",
+   "Digital Implementations: Board Game Arena",
+   "Game: Gizmos",
+   "Mechanism: Tableau Building",
+   "Misc: Mensa Select"
+  ]
+ },
+ "396989": {
+  "mechanics": [
+   "Chaining",
+   "End Game Bonuses",
+   "Hand Management",
+   "Multi-Use Cards",
+   "Variable Player Powers",
+   "Worker Placement",
+   "Worker Placement, Different Worker Types"
+  ],
+  "families": [
+   "Mechanism: Tableau Building",
+   "Misc: LongPack Games",
+   "Theme: Witches"
+  ]
+ },
+ "224517": {
+  "mechanics": [
+   "Action Points",
+   "Chaining",
+   "End Game Bonuses",
+   "Hand Management",
+   "Income",
+   "Loans",
+   "Market",
+   "Multi-Use Cards",
+   "Network and Route Building",
+   "Ownership",
+   "Tags",
+   "Tech Trees / Tech Tracks",
+   "Tile Placement",
+   "Turn Order: Stat-Based",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Cities: Birmingham (England)",
+   "Components: Map (Regional scale)",
+   "Components: Multi-Use Cards",
+   "Components: PVC Cards",
+   "Country: England",
+   "Country: United Kingdom",
+   "Crowdfunding: Kickstarter",
+   "Crowdfunding: Spieleschmiede",
+   "Digital Implementations: Steam",
+   "Digital Implementations: Tabletopia",
+   "Digital Implementations: VASSAL",
+   "Food & Drink: Beer"
+  ]
+ },
+ "83330": {
+  "mechanics": [
+   "Area Movement",
+   "Dice Rolling",
+   "Hand Management",
+   "Modular Board",
+   "Pick-up and Deliver",
+   "Role Playing",
+   "Scenario / Mission / Campaign Game",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Miniatures",
+   "Components: Player Screens",
+   "Game: Mansions of Madness (First Edition)",
+   "Players: One versus Many",
+   "Series: Arkham Horror Files (Fantasy Flight Games)",
+   "Series: Mansions of Madness",
+   "Theme: Cthulhu Mythos",
+   "Theme: Mad Science / Mad Scientist",
+   "Theme: Spooky Old Houses"
+  ]
+ },
+ "113924": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Grid Movement",
+   "Hand Management",
+   "Modular Board",
+   "Player Elimination",
+   "Scenario / Mission / Campaign Game",
+   "Trading",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Miniatures",
+   "Creatures: Zombies",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Game: Zombicide",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules"
+  ]
+ },
+ "137988": {
+  "mechanics": [
+   "Action Points",
+   "Cooperative Game",
+   "Dice Rolling",
+   "Hand Management",
+   "Modular Board",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Creatures: Zombies",
+   "Crowdfunding: Kickstarter",
+   "Game: Zombicide",
+   "Players: Games with Solitaire Rules",
+   "Theme: Jail / Prison (Modern)"
+  ]
+ },
+ "220624": {
+  "mechanics": [
+   "Modular Board"
+  ],
+  "families": []
+ },
+ "251442": {
+  "mechanics": [
+   "Deduction",
+   "Hand Management",
+   "Hidden Movement",
+   "Take That",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Containers: Wallets",
+   "Contests: Button Shy Game Design Contests and Challenges",
+   "Crowdfunding: Kickstarter",
+   "Game: Liberation",
+   "Players: Two-Player Only Games",
+   "Series: Micro Game (Matagot)",
+   "Series: Wallet & Box Micro Games (Button Shy)",
+   "Setting: Pocket Universe (Button Shy)"
+  ]
+ },
+ "98778": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Hand Management",
+   "Memory",
+   "Ordering",
+   "Set Collection"
+  ],
+  "families": [
+   "Containers: Tin/Metal Box",
+   "Country: Japan",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Boardible (Mobile)",
+   "Game: Hanabi",
+   "Holidays: New Year",
+   "Mechanism: Deduction – Blind Man's Buff",
+   "Misc: Dice Tower Hall of Fame",
+   "Theme: Fireworks"
+  ]
+ },
+ "249763": {
+  "mechanics": [
+   "Take That",
+   "Trick-taking"
+  ],
+  "families": [
+   "Containers: Tin/Metal Box",
+   "Digital Implementations: Board Game Arena",
+   "Game: Claim",
+   "Players: Two-Player Only Games",
+   "Versions & Editions: Sequels"
+  ]
+ },
+ "233961": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Auction / Bidding",
+   "Auction: Once Around",
+   "Trick-taking"
+  ],
+  "families": [
+   "Digital Implementations: Board Game Arena",
+   "Game: Claim",
+   "Players: Two-Player Only Games"
+  ]
+ },
+ "375651": {
+  "mechanics": [
+   "Memory"
+  ],
+  "families": []
+ },
+ "1117": {
+  "mechanics": [
+   "Auction: Turn Order Until Pass",
+   "Betting and Bluffing",
+   "Hand Management",
+   "Memory",
+   "Set Collection",
+   "Simultaneous Action Selection",
+   "Trading"
+  ],
+  "families": [
+   "Series: Kartenspiele (Ravensburger)"
+  ]
+ },
+ "204135": {
+  "mechanics": [
+   "Pattern Building",
+   "Score-and-Reset Game",
+   "Set Collection"
+  ],
+  "families": [
+   "Card Games: Draw and Discard",
+   "Card Games: Exchange",
+   "Components: 3 x 4 Grids",
+   "Misc: Lowest Score Wins",
+   "Traditional Card Games: Golf"
+  ]
+ },
+ "139030": {
+  "mechanics": [
+   "Hidden Roles",
+   "Memory",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Theme: Witches"
+  ]
+ },
+ "18723": {
+  "mechanics": [
+   "Acting",
+   "Role Playing",
+   "Single Loser Game",
+   "Storytelling"
+  ],
+  "families": [
+   "Comic Books: Rigor Mortis",
+   "Creatures: Goblins",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Storytelling Card Game",
+   "Series: Fantasy Flight Silver Line",
+   "Theme: Villainy"
+  ]
+ },
+ "204466": {
+  "mechanics": [
+   "Deduction",
+   "Grid Movement",
+   "Hidden Movement",
+   "Memory",
+   "Secret Unit Deployment",
+   "Square Grid",
+   "Turn Order: Role Order",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: 3 x 3 Grids",
+   "Crowdfunding: Kickstarter",
+   "Crowdfunding: Spieleschmiede",
+   "Players: Two-Player Only Games"
+  ]
+ },
+ "270269": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Flicking",
+   "Stacking and Balancing"
+  ],
+  "families": [
+   "Country: Japan",
+   "Series: Mini Games (IELLO)",
+   "Theme: Ninjas"
+  ]
+ },
+ "269210": {
+  "mechanics": [
+   "Dice Rolling",
+   "Highest-Lowest Scoring",
+   "Paper-and-Pencil",
+   "Re-rolling and Locking",
+   "Solo / Solitaire Game"
+  ],
+  "families": [
+   "Components: Coloured Dice",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: BrettspielWelt",
+   "Digital Implementations: Google Play",
+   "Game: Ganz Schön Clever",
+   "Mechanism: Dice Drafting",
+   "Mechanism: Roll-and-Write",
+   "Players: Games with Solitaire Rules",
+   "Series: Klein & Fein (Schmidt Spiele)"
+  ]
+ },
+ "244522": {
+  "mechanics": [
+   "Dice Rolling",
+   "Highest-Lowest Scoring",
+   "Paper-and-Pencil",
+   "Re-rolling and Locking",
+   "Solo / Solitaire Game"
+  ],
+  "families": [
+   "Components: Coloured Dice",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: BrettspielWelt",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Game: Ganz Schön Clever",
+   "Mechanism: Dice Drafting",
+   "Mechanism: Roll-and-Write",
+   "Players: Games with Solitaire Rules",
+   "Series: Klein & Fein (Schmidt Spiele)"
+  ]
+ },
+ "329839": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game"
+  ],
+  "families": [
+   "Components: Dry Erase Markers / Dry Erase Surfaces",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Misc: LongPack Games",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "257527": {
+  "mechanics": [
+   "Communication Limits",
+   "Modular Board",
+   "Team-Based Game"
+  ],
+  "families": [
+   "Components: Sand Timers",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "231962": {
+  "mechanics": [
+   "Simultaneous Action Selection",
+   "Spelling"
+  ],
+  "families": [
+   "Versions & Editions: Junior Versions of Grown-Up Games"
+  ]
+ },
+ "254640": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Deduction",
+   "Paper-and-Pencil",
+   "Score-and-Reset Game"
+  ],
+  "families": [
+   "Components: Dry Erase Markers / Dry Erase Surfaces",
+   "Digital Implementations: Board Game Arena",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Misc: LongPack Games",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "173346": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Income",
+   "Melding and Splaying",
+   "Modular Board",
+   "Multi-Use Cards",
+   "Once-Per-Game Abilities",
+   "Open Drafting",
+   "Score-and-Reset Game",
+   "Set Collection",
+   "Sudden Death Ending",
+   "Tags",
+   "Tech Trees / Tech Tracks",
+   "Track Movement",
+   "Tug of War",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Ancient: Babylon",
+   "Ancient: Egypt",
+   "Ancient: Greece",
+   "Ancient: Rome",
+   "Components: Scoring pad",
+   "Constructions: Lighthouses",
+   "Constructions: Pyramids",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Google Play",
+   "Game: 7 Wonders",
+   "Mechanism: Tableau Building"
+  ]
+ },
+ "312484": {
+  "mechanics": [
+   "Area Movement",
+   "Contracts",
+   "Deck, Bag, and Pool Building",
+   "Delayed Purchase",
+   "End Game Bonuses",
+   "Hand Management",
+   "Multi-Use Cards",
+   "Once-Per-Game Abilities",
+   "Open Drafting",
+   "Resource to Move",
+   "Solo / Solitaire Game",
+   "Track Movement",
+   "Turn Order: Progressive",
+   "Worker Placement"
+  ],
+  "families": [
+   "Components: Gems/Crystals",
+   "Components: Multi-Use Cards",
+   "Components: Official Music Soundtrack",
+   "Creatures: Monsters",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Yucata",
+   "Game: Lost Ruins of Arnak",
+   "Islands: Fictional",
+   "Occupation: Adventurer / Explorer",
+   "Players: Games with expansions that change player count",
+   "Players: Games with Solitaire Rules",
+   "Theme: Archaeology / Paleontology"
+  ]
+ },
+ "391163": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hand Management",
+   "Layering",
+   "Melding and Splaying",
+   "Multi-Use Cards",
+   "Open Drafting",
+   "Set Collection",
+   "Tags"
+  ],
+  "families": [
+   "Animals: Ants",
+   "Animals: Badgers",
+   "Animals: Bats",
+   "Animals: Bears",
+   "Animals: Bees",
+   "Animals: Birds",
+   "Animals: Butterflies",
+   "Animals: Deer / Antelope",
+   "Animals: Foxes",
+   "Animals: Frogs / Toads",
+   "Animals: Hedgehogs / Porcupines",
+   "Animals: Insects"
+  ]
+ },
+ "438402": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hand Management",
+   "Layering",
+   "Multi-Use Cards",
+   "Open Drafting",
+   "Set Collection",
+   "Tags"
+  ],
+  "families": [
+   "Card Games: Draw and Discard",
+   "Country: England",
+   "Digital Implementations: Board Game Arena",
+   "Game: Forest Shuffle",
+   "Series: Greenline (Lookout Games)",
+   "Theme: Nature",
+   "Theme: Trees and Forests",
+   "Theme: Wetlands / Swamps / Bogs / Fens / Marshland"
+  ]
+ },
+ "170416": {
+  "mechanics": [
+   "Action Points",
+   "Dice Rolling",
+   "Grid Movement",
+   "Hand Management",
+   "Line of Sight",
+   "Modular Board",
+   "Pick-up and Deliver",
+   "Pieces as Map",
+   "Role Playing",
+   "Secret Unit Deployment",
+   "Take That",
+   "Tile Placement",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Components: Standees",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Tabletopia",
+   "Game: Vast",
+   "Players: Games with Solitaire Rules",
+   "Theme: Villainy"
+  ]
+ },
+ "244521": {
+  "mechanics": [
+   "Catch the Leader",
+   "Deck, Bag, and Pool Building",
+   "Delayed Purchase",
+   "Dice Rolling",
+   "Die Icon Resolution",
+   "Events",
+   "Neighbor Scope",
+   "Push Your Luck",
+   "Score-and-Reset Game",
+   "Simultaneous Action Selection",
+   "Track Movement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Dice with Icons",
+   "Components: Draw Bag",
+   "Components: Gems/Crystals",
+   "Country: Germany",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Game: The Quacks of Quedlinburg",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with expansions that change player count",
+   "Theme: Witches"
+  ]
+ },
+ "328479": {
+  "mechanics": [
+   "Deck, Bag, and Pool Building",
+   "Push Your Luck",
+   "Race",
+   "Simultaneous Action Selection",
+   "Tile Placement"
+  ],
+  "families": [
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Game Park",
+   "Misc: Watch It Played How To Videos",
+   "Theme: Firefighting",
+   "Theme: Nature",
+   "Theme: Trees and Forests"
+  ]
+ },
+ "368058": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Grid Movement",
+   "Hexagon Grid",
+   "Modular Board",
+   "Take That",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Wolves",
+   "Category: Combinatorial",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Organizations: Game Designers of North Carolina",
+   "Theme: Biology",
+   "Theme: Nature"
+  ]
+ },
+ "370591": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Cooperative Game",
+   "Hexagon Grid",
+   "Map Addition",
+   "Modular Board",
+   "Scenario / Mission / Campaign Game",
+   "Tile Placement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Hexagonal Tiles",
+   "Game: Dorfromantik",
+   "Mechanism: Campaign Games",
+   "Misc: DIZED Tutorial",
+   "Misc: LongPack Games"
+  ]
+ },
+ "342942": {
+  "mechanics": [
+   "Auction: Dutch",
+   "Contracts",
+   "End Game Bonuses",
+   "Events",
+   "Expiring Actions",
+   "Grid Coverage",
+   "Hand Management",
+   "Hexagon Grid",
+   "Income",
+   "Increase Value of Unchosen Resources",
+   "Open Drafting",
+   "Race",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Tile Placement",
+   "Track Movement",
+   "Variable Player Powers",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Okapi",
+   "Components: Hexagonal Tiles",
+   "Continents: Africa",
+   "Continents: Asia",
+   "Continents: Europe",
+   "Continents: North America",
+   "Continents: South America",
+   "Country: Australia",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam"
+  ]
+ },
+ "251247": {
+  "mechanics": [
+   "Contracts",
+   "End Game Bonuses",
+   "Income",
+   "Network and Route Building",
+   "Ownership",
+   "Solo / Solitaire Game",
+   "Turn Order: Stat-Based",
+   "Variable Player Powers",
+   "Variable Set-up",
+   "Worker Placement"
+  ],
+  "families": [
+   "Components: Control Boards",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Game: Barrage",
+   "Occupation: Architect",
+   "Players: Games with expansions that change player count",
+   "Players: Games with Solitaire Rules",
+   "Theme: Art style – Art Deco",
+   "Theme: Dieselpunk",
+   "Theme: Electricity Generation"
+  ]
+ },
+ "319910": {
+  "mechanics": [
+   "Action Points",
+   "Area Majority / Influence",
+   "Deck Construction",
+   "Deduction",
+   "Hand Management",
+   "Turn Order: Claim Action",
+   "Variable Player Powers",
+   "Worker Placement"
+  ],
+  "families": [
+   "Contests: Fastaval Design Competition",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Game: Pagan Fate of Roanoke",
+   "Misc: LongPack Games",
+   "Players: Two-Player Only Games",
+   "Theme: Witches"
+  ]
+ },
+ "360692": {
+  "mechanics": [
+   "Hand Management",
+   "Simultaneous Action Selection",
+   "Variable Player Powers",
+   "Worker Placement, Different Worker Types"
+  ],
+  "families": [
+   "Components: Game Trayz Inside",
+   "Components: Gems/Crystals",
+   "Components: Meeples (Animal) / Animeeples",
+   "Components: Official Music Soundtrack",
+   "Components: Wooden pieces & boards",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Misc: LongPack Games",
+   "Theme: Witches"
+  ]
+ },
+ "266192": {
+  "mechanics": [
+   "Action Queue",
+   "Dice Rolling",
+   "End Game Bonuses",
+   "Hand Management",
+   "Open Drafting",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Turn Order: Progressive"
+  ],
+  "families": [
+   "Animals: Birds",
+   "Animals: Crows / Ravens / Magpies",
+   "Animals: Ducks",
+   "Animals: Eagles",
+   "Animals: Geese",
+   "Animals: Owls",
+   "Animals: Turkeys",
+   "Components: Control Boards",
+   "Components: Dice with Icons",
+   "Components: Drop Tower",
+   "Components: Game Trayz Inside",
+   "Digital Implementations: Apple App Store"
+  ]
+ },
+ "266304": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Modular Board",
+   "Real-Time",
+   "Set Collection",
+   "Stacking and Balancing",
+   "Tile Placement"
+  ],
+  "families": [
+   "Components: Rulers",
+   "Country: Australia",
+   "Misc: LongPack Games",
+   "Region: Oceania"
+  ]
+ },
+ "264055": {
+  "mechanics": [
+   "Closed Drafting",
+   "Dice Rolling",
+   "Die Icon Resolution",
+   "Set Collection",
+   "Simultaneous Action Selection"
+  ],
+  "families": [
+   "Animals: Dinosaurs",
+   "Components: Dice with Icons",
+   "Components: Meeples (Dinosaur) / Dinomeeples",
+   "Digital Implementations: Board Game Arena",
+   "Organizations: Forgenext",
+   "Theme: Zoos, Aquaria, Safari Parks"
+  ]
+ },
+ "246784": {
+  "mechanics": [
+   "Deduction",
+   "Hexagon Grid",
+   "Induction",
+   "Modular Board",
+   "Pattern Recognition",
+   "Race"
+  ],
+  "families": [
+   "Creatures: Monsters",
+   "Misc: LongPack Games",
+   "Theme: Cryptids"
+  ]
+ },
+ "247763": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hand Management",
+   "Income",
+   "Network and Route Building",
+   "Solo / Solitaire Game",
+   "Turn Order: Claim Action",
+   "Turn Order: Stat-Based",
+   "Worker Placement"
+  ],
+  "families": [
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Yucata",
+   "Mechanism: Tableau Building",
+   "Players: Games with Solitaire Rules",
+   "Theme: Under the Sea"
+  ]
+ },
+ "295947": {
+  "mechanics": [
+   "Chaining",
+   "End Game Bonuses",
+   "Hexagon Grid",
+   "Line of Sight",
+   "Open Drafting",
+   "Pattern Building",
+   "Solo / Solitaire Game",
+   "Tile Placement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Bears",
+   "Animals: Eagles",
+   "Animals: Fish / Fishes",
+   "Animals: Foxes",
+   "Animals: Moose / Elk",
+   "Components: Hexagonal Tiles",
+   "Components: Scoring pad",
+   "Components: Wooden pieces & boards",
+   "Continents: North America",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Dire Wolf Game Room"
+  ]
+ },
+ "38713": {
+  "mechanics": [
+   "Acting",
+   "Communication Limits",
+   "Memory",
+   "Team-Based Game"
+  ],
+  "families": [
+   "Components: Sand Timers",
+   "Game: Time's Up!",
+   "Traditional Games: Charades"
+  ]
+ },
+ "135779": {
+  "mechanics": [
+   "Drawing",
+   "Hidden Roles",
+   "Targeted Clues"
+  ],
+  "families": [
+   "Cities: New York (New York, USA)",
+   "Country: USA",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Steam",
+   "Mechanism: Drawing",
+   "Theme: Art"
+  ]
+ },
+ "32441": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Simultaneous Action Selection"
+  ],
+  "families": [
+   "Game: Bezzerwizzer"
+  ]
+ },
+ "171233": {
+  "mechanics": [
+   "Cooperative Game",
+   "Deck, Bag, and Pool Building",
+   "Hand Management",
+   "Player Elimination",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Theme: Books / Libraries",
+   "Theme: Boss Battle"
+  ]
+ },
+ "206915": {
+  "mechanics": [
+   "Hidden Roles",
+   "Team-Based Game",
+   "Traitor Game"
+  ],
+  "families": [
+   "Series: TimeBomb",
+   "Theme: Archaeology / Paleontology",
+   "Theme: Temple"
+  ]
+ },
+ "246761": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Open Drafting"
+  ],
+  "families": [
+   "Digital Implementations: Google Play",
+   "Traditional Card Games: Eights"
+  ]
+ },
+ "15818": {
+  "mechanics": [
+   "Dice Rolling",
+   "Push Your Luck",
+   "Re-rolling and Locking",
+   "Take That"
+  ],
+  "families": [
+   "Animals: Chickens / Roosters",
+   "Animals: Worms",
+   "Digital Implementations: Board Game Arena",
+   "Game: Farkle",
+   "Misc: LongPack Games",
+   "Series: Heckmeck",
+   "Series: The Chicken Family of Zoch",
+   "Versions & Editions: Travel Versions of Non-Travel Games"
+  ]
+ },
+ "225167": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Hidden Roles",
+   "Take That",
+   "Team-Based Game",
+   "Traitor Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Crowdfunding: Kickstarter",
+   "Game: Werewolf / Mafia",
+   "Theme: Cyberpunk"
+  ]
+ },
+ "284083": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Deduction",
+   "Scenario / Mission / Campaign Game",
+   "Trick-taking"
+  ],
+  "families": [
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: BrettspielWelt",
+   "Digital Implementations: Tabletopia",
+   "Game: The Crew",
+   "Mechanism: Artificial Player",
+   "Misc: LongPack Games",
+   "Space: Earth's Solar System"
+  ]
+ },
+ "324856": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Deduction",
+   "Scenario / Mission / Campaign Game",
+   "Trick-taking"
+  ],
+  "families": [
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Tabletopia",
+   "Game: The Crew",
+   "Mechanism: Artificial Player",
+   "Misc: LongPack Games",
+   "Theme: Under the Sea"
+  ]
+ },
+ "133835": {
+  "mechanics": [
+   "Hand Management",
+   "Simultaneous Action Selection",
+   "Traitor Game"
+  ],
+  "families": [
+   "Crowdfunding: Startnext",
+   "Theme: Steampunk"
+  ]
+ },
+ "41114": {
+  "mechanics": [
+   "Hidden Roles",
+   "Memory",
+   "Roles with Asymmetric Information",
+   "Simultaneous Action Selection",
+   "Team-Based Game",
+   "Traitor Game",
+   "Voting"
+  ],
+  "families": [
+   "Game: The Resistance",
+   "Game: Werewolf / Mafia",
+   "Misc: Dice Tower Hall of Fame",
+   "Series: Postcard Box Games (Indie Boards and Cards)",
+   "Setting: Dystopian Universe (Indie Boards & Cards)"
+  ]
+ },
+ "358690": {
+  "mechanics": [
+   "Hand Management",
+   "Push Your Luck",
+   "Set Collection",
+   "Take That"
+  ],
+  "families": [
+   "Animals: Lobsters",
+   "Animals: Mantids / Mantises / Phasmids",
+   "Misc: LongPack Games"
+  ]
+ },
+ "11971": {
+  "mechanics": [
+   "Hand Management",
+   "Set Collection",
+   "Single Loser Game"
+  ],
+  "families": [
+   "Animals: Bats",
+   "Animals: Cockroaches",
+   "Animals: Frogs / Toads",
+   "Animals: Insects",
+   "Animals: Rats",
+   "Animals: Spiders",
+   "Series: Ugly Animals (Drei Magier)"
+  ]
+ },
+ "105593": {
+  "mechanics": [
+   "Hand Management"
+  ],
+  "families": [
+   "Series: Ugly Animals (Drei Magier)"
+  ]
+ },
+ "131357": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Hidden Roles",
+   "Memory",
+   "Player Elimination",
+   "Take That",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Players: Games with expansions that change player count",
+   "Series: Postcard Box Games (Indie Boards and Cards)",
+   "Setting: Dystopian Universe (Indie Boards & Cards)"
+  ]
+ },
+ "223040": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hand Management",
+   "Open Drafting",
+   "Set Collection",
+   "Tags"
+  ],
+  "families": [
+   "Card Games: Draw and Discard",
+   "Components: Scoring pad",
+   "Creatures: Dragons",
+   "Misc: LongPack Games"
+  ]
+ },
+ "274960": {
+  "mechanics": [
+   "Contracts",
+   "End Game Bonuses",
+   "Open Drafting",
+   "Set Collection"
+  ],
+  "families": [
+   "Components: Multi-Use Cards",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Sovranti",
+   "Digital Implementations: Steam",
+   "Digital Implementations: Tabletopia",
+   "Food & Drink: Vegetables",
+   "Misc: LongPack Games",
+   "Misc: Self-Referential Games",
+   "Series: Point … (Flatout Games)"
+  ]
+ },
+ "235902": {
+  "mechanics": [
+   "Deck, Bag, and Pool Building",
+   "Open Drafting"
+  ],
+  "families": [
+   "Digital Implementations: Tabletopia",
+   "Theme: Native Americans / First Peoples"
+  ]
+ },
+ "385761": {
+  "mechanics": [
+   "Constrained Bidding",
+   "End Game Bonuses",
+   "Hand Management",
+   "Open Drafting",
+   "Selection Order Bid",
+   "Set Collection",
+   "Simultaneous Action Selection",
+   "Tags"
+  ],
+  "families": [
+   "Components: Scoring pad",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Game Park",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Game: Faraway",
+   "Mechanism: Card Line",
+   "Players: Games with expansions that change player count"
+  ]
+ },
+ "257": {
+  "mechanics": [
+   "Hand Management",
+   "Line of Sight",
+   "Open Drafting",
+   "Point to Point Movement"
+  ],
+  "families": [
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Game: Doctor Lucky",
+   "Misc: Dice Tower Hall of Fame",
+   "Theme: Mystery / Crime"
+  ]
+ },
+ "120": {
+  "mechanics": [
+   "Rock-Paper-Scissors",
+   "Set Collection",
+   "Simultaneous Action Selection"
+  ],
+  "families": [
+   "Admin: Better Description Needed!",
+   "Series: Alea Big Box"
+  ]
+ },
+ "238094": {
+  "mechanics": [
+   "Command Cards",
+   "Cooperative Game",
+   "Paper-and-Pencil",
+   "Real-Time",
+   "Storytelling"
+  ],
+  "families": []
+ },
+ "136991": {
+  "mechanics": [
+   "Layering",
+   "Line Drawing",
+   "Multiple Maps"
+  ],
+  "families": [
+   "Components: Dry Erase Markers / Dry Erase Surfaces",
+   "Components: Sand Timers",
+   "Game: Loony Quest"
+  ]
+ },
+ "209778": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Elapsed Real Time Ending",
+   "Grid Movement",
+   "Map Addition",
+   "Modular Board",
+   "Real-Time",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Sand Timers",
+   "Contests: Fastaval Design Competition",
+   "Game: Magic Maze",
+   "Misc: LongPack Games",
+   "Players: Games with Solitaire Rules",
+   "Theme: Burglary and Heists",
+   "Theme: Mystery / Crime"
+  ]
+ },
+ "217861": {
+  "mechanics": [
+   "Closed Drafting",
+   "End Game Bonuses",
+   "Hand Management",
+   "Secret Unit Deployment",
+   "Simultaneous Action Selection"
+  ],
+  "families": [
+   "Creatures: Demons",
+   "Creatures: Dragons",
+   "Creatures: Monsters",
+   "Digital Implementations: Game Park",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Tableau Building",
+   "Players: Games with expansions that add solo play",
+   "Players: Games with expansions that change player count"
+  ]
+ },
+ "71021": {
+  "mechanics": [
+   "Dice Rolling",
+   "Hand Management",
+   "Melding and Splaying",
+   "Take That"
+  ],
+  "families": [
+   "Components: Multi-Use Cards",
+   "Digital Implementations: Tabletopia",
+   "Series: Evolution (Rightgames)",
+   "Theme: Biology",
+   "Theme: Evolution",
+   "Theme: Nature"
+  ]
+ },
+ "166384": {
+  "mechanics": [
+   "Acting",
+   "Communication Limits",
+   "Memory",
+   "Role Playing",
+   "Roles with Asymmetric Information",
+   "Targeted Clues",
+   "Traitor Game",
+   "Voting"
+  ],
+  "families": [
+   "Digital Implementations: Tabletopia",
+   "Game: Spyfall",
+   "Misc: No Table Needed",
+   "Players: One versus Many"
+  ]
+ },
+ "155362": {
+  "mechanics": [
+   "Open Drafting",
+   "Player Elimination",
+   "Simultaneous Action Selection",
+   "Take That",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Toy Guns / Pistols",
+   "Game: Ca$h 'n Gun$",
+   "Theme: Burglary and Heists"
+  ]
+ },
+ "178900": {
+  "mechanics": [
+   "Communication Limits",
+   "Deduction",
+   "Memory",
+   "Race",
+   "Team-Based Game"
+  ],
+  "families": [
+   "Components: 5 x 5 Grids",
+   "Components: Oversized Editions",
+   "Components: Sand Timers",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: VASSAL",
+   "Game: Codenames",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Misc: Watch It Played How To Videos",
+   "Versions & Editions: Bigger Versions of Regular-Size Games",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "224037": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Memory"
+  ],
+  "families": [
+   "Components: 5 x 5 Grids",
+   "Game: Codenames",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Players: Two-Player Only Games",
+   "Versions & Editions: Bigger Versions of Regular-Size Games",
+   "Versions & Editions: Two-Player Versions of More-Player Games",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "313262": {
+  "mechanics": [
+   "Deduction",
+   "Hand Management",
+   "Hidden Roles",
+   "Team-Based Game",
+   "Track Movement",
+   "Trick-taking"
+  ],
+  "families": [
+   "Admin: Better Description Needed!",
+   "Crowdfunding: Spieleschmiede",
+   "Theme: Druids",
+   "Theme: Native Americans / First Peoples"
+  ]
+ },
+ "320718": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Deduction",
+   "Hand Management",
+   "Hidden Roles",
+   "Open Drafting",
+   "Secret Unit Deployment",
+   "Tags",
+   "Take That",
+   "Track Movement",
+   "Tug of War"
+  ],
+  "families": [
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Game: Hidden Leaders"
+  ]
+ },
+ "156878": {
+  "mechanics": [
+   "Dice Rolling",
+   "Stacking and Balancing"
+  ],
+  "families": []
+ },
+ "415036": {
+  "mechanics": [
+   "Cooperative Game",
+   "Deduction",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game"
+  ],
+  "families": [
+   "Cities: New York (New York, USA)",
+   "Medical: Hospitals / Clinics",
+   "Misc: Limited Replayability",
+   "Occupation: Medic / Doctor / Nurses"
+  ]
+ },
+ "419293": {
+  "mechanics": [
+   "Cooperative Game",
+   "Deduction",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game"
+  ],
+  "families": [
+   "Cities: Miami (Florida, USA)",
+   "Components: Digital Hybrid – App/Website Required",
+   "Medical: Hospitals / Clinics",
+   "Misc: Limited Replayability",
+   "Occupation: Medic / Doctor / Nurses"
+  ]
+ },
+ "299169": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Hand Management"
+  ],
+  "families": [
+   "Animals: Cats",
+   "Digital Implementations: Tabletopia",
+   "Misc: LongPack Games",
+   "Series: Mini Games (IELLO)",
+   "Series: Radiant Culture Series (HeidelBÄR)",
+   "Theme: Food / Cooking"
+  ]
+ },
+ "402283": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Set Collection",
+   "Take That"
+  ],
+  "families": [
+   "Components: Cloth Boards",
+   "Digital Implementations: Board Game Arena",
+   "Mechanism: Tableau Building"
+  ]
+ },
+ "271519": {
+  "mechanics": [
+   "Closed Drafting",
+   "Pattern Building",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tile Placement"
+  ],
+  "families": [
+   "Animals: Bears",
+   "Animals: Bees",
+   "Animals: Birds",
+   "Animals: Deer / Antelope",
+   "Animals: Eagles",
+   "Animals: Fish / Fishes",
+   "Animals: Foxes",
+   "Animals: Insects",
+   "Animals: Rabbits / Hares",
+   "Animals: Wolves",
+   "Components: 4 x 5 Grids",
+   "Series: Science Games (Genius Games)"
+  ]
+ },
+ "277458": {
+  "mechanics": [
+   "Area Majority / Influence"
+  ],
+  "families": [
+   "Components: Magnets",
+   "Components: String",
+   "Misc: LongPack Games",
+   "Series: Kluster"
+  ]
+ },
+ "234260": {
+  "mechanics": [
+   "Player Elimination",
+   "Score-and-Reset Game",
+   "Simultaneous Action Selection"
+  ],
+  "families": [
+   "Animals: Bears",
+   "Animals: Lynx",
+   "Animals: Mice",
+   "Animals: Owls",
+   "Animals: Wolves",
+   "Series: Good Little (Good Little Games)"
+  ]
+ },
+ "416851": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Open Drafting",
+   "Set Collection",
+   "Tags",
+   "Tile Placement"
+  ],
+  "families": [
+   "Components: 3 x 3 Grids",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Game Park",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Tableau Building"
+  ]
+ },
+ "196326": {
+  "mechanics": [
+   "Hand Management",
+   "Player Elimination"
+  ],
+  "families": [
+   "Game: Love Letter",
+   "Misc: LongPack Games",
+   "Series: Big in Japan (AEG)",
+   "Setting: Tempest Shared World",
+   "Theme: Love / Romance"
+  ]
+ },
+ "437": {
+  "mechanics": [
+   "Map Deformation",
+   "Modular Board",
+   "Point to Point Movement"
+  ],
+  "families": [
+   "Components: 7 x 7 Grids",
+   "Game: Labyrinth (Ravensburger)",
+   "Misc: Mensa Select",
+   "Theme: Wizards"
+  ]
+ },
+ "181": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Area Movement",
+   "Dice Rolling",
+   "Hand Management",
+   "Income",
+   "Player Elimination",
+   "Point to Point Movement",
+   "Set Collection",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Components: Map (Global Scale)",
+   "Components: Miniatures",
+   "Game: Risk (Official)",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: National Toy Hall of Fame",
+   "Misc: Watch It Played How To Videos",
+   "Region: The World",
+   "Series: Nostalgia (Hasbro)",
+   "War Battlespace: Land Warfare"
+  ]
+ },
+ "17226": {
+  "mechanics": [
+   "Dice Rolling",
+   "Grid Movement",
+   "Modular Board",
+   "Role Playing",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Category: Dungeon Crawler",
+   "Game: Descent – Journeys in the Dark",
+   "Players: One versus Many",
+   "Series: Fantasy Flight Big Box",
+   "Setting: The Realms of Terrinoth"
+  ]
+ },
+ "320": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Hand Management",
+   "Spelling",
+   "Square Grid",
+   "Tile Placement"
+  ],
+  "families": [
+   "Category: Crossword Games",
+   "Components: 15 x 15 Grids",
+   "Components: Draw Bag",
+   "Components: Inflatable",
+   "Components: Turntable Gameboards",
+   "Containers: Book-like",
+   "Digital Implementations: igGameCenter",
+   "Game: Scrabble",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: LongPack Games",
+   "Misc: National Toy Hall of Fame",
+   "Promotional: Board Games"
+  ]
+ },
+ "1406": {
+  "mechanics": [
+   "Auction / Bidding",
+   "Auction: English",
+   "Dice Rolling",
+   "Events",
+   "Income",
+   "Loans",
+   "Lose a Turn",
+   "Ownership",
+   "Player Elimination",
+   "Roll / Spin and Move",
+   "Set Collection",
+   "Track Movement",
+   "Trading"
+  ],
+  "families": [
+   "Brands: Groceries",
+   "Cities: Atlantic City (New Jersey, USA)",
+   "Cities: Reykjavík (Iceland)",
+   "Components: 11 x 11 Grids",
+   "Components: Scoring pad",
+   "Containers: Book-like",
+   "Containers: Tin/Metal Box",
+   "Country: Poland",
+   "Country: Spain",
+   "Country: Sweden",
+   "Country: Switzerland",
+   "Digital Implementations: Google Play"
+  ]
+ },
+ "1111": {
+  "mechanics": [
+   "Communication Limits",
+   "Team-Based Game"
+  ],
+  "families": [
+   "Comic Books: Asterix",
+   "Components: Sand Timers",
+   "Game: Taboo",
+   "Mechanism: Give a Clue / Get a Clue",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: Mensa Select",
+   "Series: World's Smallest (Super Impulse)",
+   "Word Games: Guess the Word"
+  ]
+ },
+ "177524": {
+  "mechanics": [
+   "Area Movement",
+   "Flicking",
+   "Take That"
+  ],
+  "families": [
+   "Animals: Penguins",
+   "Components: 3-Dimensional (3D)",
+   "Components: Game Box Used In Play",
+   "Continents: Antarctica",
+   "Mechanism: Finger Flicking Games",
+   "Misc: DIZED Tutorial",
+   "Players: One versus Many",
+   "Theme: Anthropomorphic Animals",
+   "Theme: Food / Cooking"
+  ]
+ },
+ "244513": {
+  "mechanics": [
+   "Area Movement",
+   "Flicking",
+   "Take That"
+  ],
+  "families": [
+   "Animals: Penguins",
+   "Components: Game Box Used In Play",
+   "Mechanism: Finger Flicking Games"
+  ]
+ },
+ "260407": {
+  "mechanics": [
+   "Cooperative Game",
+   "Hand Management",
+   "Push Your Luck"
+  ],
+  "families": [
+   "Category: Color",
+   "Components: Digital Hybrid – App/Website Required",
+   "Country: Russia",
+   "Country: Soviet Union",
+   "Mechanism: Campaign Games",
+   "Theme: Food / Cooking"
+  ]
+ },
+ "199792": {
+  "mechanics": [
+   "Contracts",
+   "End Game Bonuses",
+   "Hand Management",
+   "Income",
+   "Open Drafting",
+   "Ownership",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Variable Set-up",
+   "Worker Placement"
+  ],
+  "families": [
+   "Animals: Badgers",
+   "Animals: Bats",
+   "Animals: Birds",
+   "Animals: Foxes",
+   "Animals: Hedgehogs / Porcupines",
+   "Animals: Lizards",
+   "Animals: Mice",
+   "Animals: Moles",
+   "Animals: Owls",
+   "Animals: Skunks",
+   "Animals: Squirrels / Chipmunks",
+   "Animals: Turtles"
+  ]
+ },
+ "329500": {
+  "mechanics": [
+   "Contracts",
+   "End Game Bonuses",
+   "Layering",
+   "Melding and Splaying",
+   "Open Drafting",
+   "Programmed Movement",
+   "Rondel",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tags",
+   "Variable Set-up",
+   "Worker Placement"
+  ],
+  "families": [
+   "Cities: Vienna (Austria)",
+   "Components: Transparent Elements",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Game: Unconscious Mind",
+   "Mechanism: Tableau Building",
+   "Misc: Made by Panda",
+   "Theme: Dreams / Nightmares",
+   "Theme: Psychology"
+  ]
+ },
+ "366013": {
+  "mechanics": [
+   "Catch the Leader",
+   "Deck, Bag, and Pool Building",
+   "Hand Management",
+   "Programmed Movement",
+   "Push Your Luck",
+   "Race",
+   "Simulation",
+   "Simultaneous Action Selection",
+   "Solo / Solitaire Game",
+   "Track Movement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Game: Heat – Pedal to the Metal",
+   "Digital Implementations: Board Game Arena",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with Solitaire Rules",
+   "Sports: Auto Racing",
+   "Sports: Formula 1",
+   "Theme: Retro"
+  ]
+ },
+ "281549": {
+  "mechanics": [
+   "Action Drafting",
+   "Closed Drafting",
+   "Hand Management",
+   "Hidden Movement",
+   "Multi-Use Cards",
+   "Point to Point Movement",
+   "Secret Unit Deployment",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Animals: Frogs / Toads",
+   "Components: Standees",
+   "Contests: Fastaval Design Competition",
+   "Crowdfunding: Kickstarter",
+   "Crowdfunding: Spieleschmiede",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Players: Games with expansions that change player count",
+   "Players: One versus Many"
+  ]
+ },
+ "367966": {
+  "mechanics": [
+   "Action Points",
+   "Action Retrieval",
+   "Chaining",
+   "Cooperative Game",
+   "End Game Bonuses",
+   "Grid Movement",
+   "Map Addition",
+   "Modular Board",
+   "Scenario / Mission / Campaign Game",
+   "Solo / Solitaire Game",
+   "Tech Trees / Tech Tracks",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Coral / Jellyfish / Anemones",
+   "Animals: Dolphins",
+   "Animals: Sharks",
+   "Animals: Turtles",
+   "Animals: Whales",
+   "Components: Scoring pad",
+   "Crowdfunding: Gamefound",
+   "Crowdfunding: Kickstarter",
+   "Game: Endeavor",
+   "Game: Endeavor Deep Sea",
+   "Occupation: Engineer",
+   "Occupation: Researcher / Scientist"
+  ]
+ },
+ "397931": {
+  "mechanics": [
+   "Dice Rolling",
+   "Market",
+   "Push Your Luck",
+   "Re-rolling and Locking",
+   "Set Collection",
+   "Solo / Solitaire Game"
+  ],
+  "families": [
+   "Components: Polyhedral (not D6) dice",
+   "Crowdfunding: Kickstarter",
+   "Crowdfunding: Wspieram",
+   "Digital Implementations: Tabletopia",
+   "Game: Deep Regrets",
+   "Players: Games with Solitaire Rules",
+   "Theme: Fishing / Angling"
+  ]
+ },
+ "400495": {
+  "mechanics": [
+   "Paper-and-Pencil",
+   "Pattern Building"
+  ],
+  "families": []
+ },
+ "291453": {
+  "mechanics": [
+   "Hand Management",
+   "Ladder Climbing",
+   "Score-and-Reset Game"
+  ],
+  "families": [
+   "Card Games: Beating",
+   "Card Games: Climbing",
+   "Card Games: Shedding / Stops",
+   "Digital Implementations: Apple App Store",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Theme: Circus"
+  ]
+ },
+ "171": {
+  "mechanics": [
+   "Grid Movement",
+   "Once-Per-Game Abilities",
+   "Pattern Movement",
+   "Square Grid",
+   "Static Capture",
+   "Sudden Death Ending"
+  ],
+  "families": [
+   "Category: Combinatorial",
+   "Traditional Games: Chess",
+   "Animals: Dogs",
+   "Animals: Ducks",
+   "Animals: Mice",
+   "Animals: Pigs",
+   "Authors: J.R.R. Tolkien",
+   "Books: Harry Potter",
+   "Brands: Coca-Cola",
+   "Brands: Disney",
+   "Characters: Mickey Mouse",
+   "Cities: Chicago (Illinois, USA)"
+  ]
+ },
+ "1115": {
+  "mechanics": [
+   "Auction: Turn Order Until Pass",
+   "Betting and Bluffing",
+   "Player Elimination",
+   "Set Collection"
+  ],
+  "families": [
+   "Traditional Card Games: Poker",
+   "Components: Traditional Playing Cards",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Tabletopia",
+   "History: American Old West (Wild West)",
+   "Promotional: Board Games",
+   "Series: Games for Dummies"
+  ]
+ },
+ "258779": {
+  "mechanics": [
+   "End Game Bonuses",
+   "Events",
+   "Grid Coverage",
+   "Grid Movement",
+   "Hidden Victory Points",
+   "Map Addition",
+   "Neighbor Scope",
+   "Network and Route Building",
+   "Open Drafting",
+   "Pattern Building",
+   "Rondel",
+   "Simultaneous Action Selection",
+   "Solo / Solitaire Game",
+   "Square Grid",
+   "Sudden Death Ending",
+   "Tags",
+   "Tech Trees / Tech Tracks",
+   "Tile Placement",
+   "Turn Order: Progressive",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Components: Game Trayz Inside",
+   "Components: Polyominoes",
+   "Components: Turntable Gameboards",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Board Game Arena",
+   "Digital Implementations: Sovranti",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Space: Colonization / Extraterrestrial Colonisation"
+  ]
+ },
+ "417197": {
+  "mechanics": [
+   "Area Majority / Influence",
+   "Contracts",
+   "End Game Bonuses",
+   "Hexagon Grid",
+   "Tile Placement"
+  ],
+  "families": [
+   "Components: Map (Continental / National scale)",
+   "Components: RE-Wood",
+   "Country: Ireland",
+   "Country: Scotland",
+   "Crowdfunding: Kickstarter",
+   "Crowdfunding: Xinwuji",
+   "Misc: Watch It Played How To Videos",
+   "Theme: Environmental Protection / Degradation / Pollution",
+   "Theme: Nature"
+  ]
+ },
+ "413246": {
+  "mechanics": [
+   "Communication Limits",
+   "Cooperative Game",
+   "Deduction",
+   "Memory",
+   "Once-Per-Game Abilities",
+   "Real-Time",
+   "Scenario / Mission / Campaign Game",
+   "Sudden Death Ending"
+  ],
+  "families": [
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Mechanism: Deduction – Blind Man's Buff"
+  ]
+ },
+ "232414": {
+  "mechanics": [
+   "Hand Management",
+   "Hidden Victory Points",
+   "Multi-Use Cards",
+   "Open Drafting",
+   "Take That",
+   "Victory Points as a Resource"
+  ],
+  "families": [
+   "Animals: Coral / Jellyfish / Anemones",
+   "Animals: Crabs",
+   "Animals: Fish / Fishes",
+   "Crowdfunding: Kickstarter",
+   "Digital Implementations: Google Play",
+   "Digital Implementations: Steam",
+   "Digital Implementations: Tabletopia",
+   "Mechanism: Tableau Building",
+   "Misc: Watch It Played How To Videos",
+   "Players: Games with expansions that add solo play",
+   "Series: Evolution (North Star Games)",
+   "Theme: Evolution"
+  ]
+ },
+ "380607": {
+  "mechanics": [
+   "Deck, Bag, and Pool Building",
+   "Hand Management",
+   "Market",
+   "Ownership",
+   "Rondel",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Track Movement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Sheep",
+   "Components: Control Boards",
+   "Country: New Zealand",
+   "Game: Great Western Trail",
+   "Occupation: Farmer",
+   "Players: Games with Solitaire Rules",
+   "Theme: Colonial"
+  ]
+ },
+ "420805": {
+  "mechanics": [
+   "Automatic Resource Growth",
+   "End Game Bonuses",
+   "Once-Per-Game Abilities",
+   "Set Collection",
+   "Solo / Solitaire Game",
+   "Tile Placement",
+   "Variable Set-up",
+   "Worker Placement"
+  ],
+  "families": [
+   "Country: Germany",
+   "Game: Glass Road",
+   "Mountains: Black Forest (Baden-Württemberg, Germany)",
+   "Region: Baden-Württemberg (Germany)",
+   "Theme: Trees and Forests"
+  ]
+ },
+ "153938": {
+  "mechanics": [
+   "Betting and Bluffing",
+   "Dice Rolling",
+   "End Game Bonuses",
+   "Roll / Spin and Move",
+   "Track Movement",
+   "Variable Set-up"
+  ],
+  "families": [
+   "Animals: Camels",
+   "Components: 3-Dimensional (3D)",
+   "Components: Drop Tower",
+   "Components: Meeples (Animal) / Animeeples",
+   "Country: Egypt",
+   "Game: Camel Up",
+   "Misc: LongPack Games",
+   "Players: Games with expansions that change player count",
+   "Theme: Deserts"
+  ]
+ },
+ "62219": {
+  "mechanics": [
+   "Action Drafting",
+   "Action Queue",
+   "Area Majority / Influence",
+   "End Game Bonuses",
+   "Grid Movement",
+   "Hexagon Grid",
+   "Map Addition",
+   "Take That",
+   "Tile Placement",
+   "Turn Order: Claim Action",
+   "Variable Player Powers",
+   "Worker Placement"
+  ],
+  "families": [
+   "Animals: Prehistoric Non-Dinosaurs",
+   "Components: Draw Bag",
+   "Components: Map (Continental / National scale)",
+   "Digital Implementations: TableTop Simulator Mod (TTS)",
+   "Digital Implementations: Tabletopia",
+   "Digital Implementations: VASSAL",
+   "Game: Dominant Species",
+   "Mechanism: 4X",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: LongPack Games",
+   "Misc: Made by Panda",
+   "Theme: Biology"
+  ]
+ },
+ "30933": {
+  "mechanics": [
+   "Hand Management",
+   "Hidden Roles",
+   "Player Elimination",
+   "Take That",
+   "Team-Based Game",
+   "Variable Player Powers"
+  ],
+  "families": [
+   "Containers: Tin/Metal Box",
+   "Containers: Tubes",
+   "Containers: Unique Shape",
+   "Game: BANG!",
+   "Misc: LongPack Games"
+  ]
+ },
+ "2452": {
+  "mechanics": [
+   "Physical Removal",
+   "Single Loser Game",
+   "Stacking and Balancing"
+  ],
+  "families": [
+   "Game: Jenga (Official)",
+   "Mechanism: Tower Stacking",
+   "Animals: Dogs",
+   "Characters: Tarzan",
+   "Comic Books: One Piece",
+   "Components: 3-Dimensional (3D)",
+   "Components: Wooden pieces & boards",
+   "Containers: Tubes",
+   "Holidays: Christmas",
+   "Holidays: Halloween",
+   "Misc: Dice Tower Hall of Fame",
+   "Misc: National Toy Hall of Fame"
+  ]
+ }
+}
