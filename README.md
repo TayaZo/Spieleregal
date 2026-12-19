@@ -15,7 +15,7 @@ Verkaufte Spiele, die du auf BGG entfernst, verschwinden ebenfalls. Erweiterunge
 - **Beschreibung:** Neue Spiele bekommen zunächst die gekürzte englische BGG-Beschreibung.
 - **Sofort statt nachts:** Reiter *Actions* → *BGG-Abgleich* → *Run workflow*.
 
-**Von Hand:** In `data/games.json` lassen sich Titel, Beschreibung (`desc`, dazu `"descLang": "de"`),
+**Von Hand:** In `data/games.json` lassen sich Titel, Beschreibung (`desc`, dazu `"descLang": "de"`), Mechanik-Satz (`mechText`),
 Ausgabe (`edition`) und Tags direkt auf github.com bearbeiten (Stift-Symbol). Diese Änderungen überschreibt der Abgleich nie.
 
 ## Einmalige Einrichtung

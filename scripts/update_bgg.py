@@ -12,6 +12,9 @@ BGG-Bewertung und Komplexität; neue Spiele werden ergänzt, verkaufte entfernt.
 import datetime, html, io, json, os, re, sys, time, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mechanics_de import MECH_DE, SKIP as MECH_SKIP
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "games.json")
 COVERS = os.path.join(ROOT, "covers")
@@ -131,6 +134,8 @@ def new_game(oid, it, coll, today):
         "time": [val(it, "minplaytime", int), val(it, "maxplaytime", int)], "age": val(it, "minage", int),
         "rating": round(val(it, "statistics/ratings/average"), 2), "weight": round(val(it, "statistics/ratings/averageweight"), 2),
         "best": best_players(it), "coop": "Cooperative Game" in mechs, "tags": tags,
+        "mechanics": list(dict.fromkeys(MECH_DE.get(m, m) for m in mechs if m not in MECH_SKIP and m != "Cooperative Game")),
+        "mechText": "",
         "desc": short_desc(it.findtext("description")), "descLang": "en", "edition": ed,
         "expansions": [], "image": (it.findtext("image") or "").strip(), "added": today,
     }

@@ -38,7 +38,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/RAaKHdR-UqEN2Xd-j4NhNw__itemrep@2x/img/m9BrLLLc36j322vTbsmRcbkUXsw=/fit-in/492x600/filters:strip_icc()/pic4332309.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Handmanagement",
+    "Modularer Spielplan",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Aktionspunkten und Würfelkämpfen: Jede Figur hat eigene Fähigkeiten, Handkarten helfen gegen Monster und gegen den steigenden Wahnsinn."
   },
   {
    "id": 96848,
@@ -68,7 +76,22 @@
    "edition": "Deutsch (Pegasus) - Originalausgabe (nicht Ultimate Edition)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/DUO2hz9AlLOH8p9ED-lCWg__itemrep@2x/img/7g83Rv4Vy0NBrsgJ_0tuBDd0i50=/fit-in/492x600/filters:strip_icc()/pic1083380.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kampf per Karten",
+    "Deck-/Beutelbau",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Handmanagement",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Deckbau-Abenteuer mit Kartenkämpfen: Mehrzweckkarten liefern Bewegung, Angriff oder Einfluss, die Karte wächst durch neue Kacheln."
   },
   {
    "id": 10547,
@@ -98,7 +121,19 @@
    "edition": "Englisch (Avalon Hill) - 2. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/lqmt2Oti_qJS65XqHcB8AA__itemrep@2x/img/oDA3jWhBMIHKr1tEVkmmzTMXwi8=/fit-in/492x600/filters:strip_icc()/pic5146864.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Ausscheiden",
+    "Rollenspiel-Elemente",
+    "Erzählen",
+    "Teams",
+    "Verräter",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Erkundungsspiel mit wachsendem Spielplan: Räume werden gezogen und angelegt, Würfelproben entscheiden Ereignisse, ab dem Spuk spielen Verräter und Helden in Teams gegeneinander."
   },
   {
    "id": 161936,
@@ -127,7 +162,19 @@
    "edition": "Deutsch (Z-Man) - blaue Schachtel",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/-Qer2BBPG7qGGDu6KcVDIw__itemrep@2x/img/MjhzWks7Vu-ZhEOtwQYrzSfmoYk=/fit-in/492x600/filters:strip_icc()/pic2452831.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Handmanagement",
+    "Legacy",
+    "Mehrzweckkarten",
+    "Bewegung von Ort zu Ort",
+    "Szenarien/Kampagne",
+    "Sets sammeln",
+    "Handeln",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperatives Legacy-Spiel mit Aktionspunkten: Ihr reist, tauscht Karten und sammelt Sets, und die Kampagne verändert das Spiel dauerhaft."
   },
   {
    "id": 221107,
@@ -157,7 +204,19 @@
    "edition": "Deutsch (Z-Man) - gelbe Schachtel",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Qtkb-UTvHa0-kxt_MK1nKw__itemrep@2x/img/_jhQRs10WE5Tj6BpDtjljv_X9cg=/fit-in/492x600/filters:strip_icc()/pic3763549.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Handmanagement",
+    "Legacy",
+    "Aufnehmen & Ausliefern",
+    "Bewegung von Ort zu Ort",
+    "Szenarien/Kampagne",
+    "Sets sammeln",
+    "Handeln",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperatives Legacy-Spiel mit Aktionspunkten: Ihr liefert Vorräte aus, baut Versorgungslinien und schaltet Teile der Karte frei."
   },
   {
    "id": 146021,
@@ -204,7 +263,18 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/oxdsZKIX5_3ovDo38EIaeg__itemrep@2x/img/mv3vvwTJJUIsOED7m2vofHyzT1g=/fit-in/492x600/filters:strip_icc()/pic1872452.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Aufnehmen & Ausliefern",
+    "Bewegung von Ort zu Ort",
+    "Bewegung kostet Ressourcen",
+    "Rollenspiel-Elemente",
+    "Proben",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Aktionspunkten: Ihr reist von Ort zu Ort, besteht Proben mit Würfeln und jede Figur hat eigene Stärken."
   },
   {
    "id": 39953,
@@ -234,7 +304,14 @@
    "edition": "Deutsch (Heidelberger) - 1. Edition (LCG)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/UYVMaIHPZRLqnUAhftKxRA__itemrep@2x/img/A_faZFm9M2WCl1lRDt1C9F6Mg80=/fit-in/492x600/filters:strip_icc()/pic1195948.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Offener Draft",
+    "Gleichzeitige Aktionswahl",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit vorgefertigten Decks: Ihr spielt Charaktere und Orte aus der Hand, wählt gleichzeitig Plot-Karten und nutzt die Stärken eures Hauses."
   },
   {
    "id": 6472,
@@ -273,7 +350,18 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/Gr3qfzoK-428kv1M9WUG1Q__itemrep@2x/img/YJaO_v5BCOr69sNpAqoYme2XZNI=/fit-in/492x600/filters:strip_icc()/pic1222116.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Versteigern",
+    "Handmanagement",
+    "Gedächtnis",
+    "Befehlsmarker",
+    "Ausscheiden",
+    "Gleichzeitige Aktionswahl",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Spiel mit gleichzeitig gelegten, verdeckten Befehlsmarkern: Ihr bewegt Truppen zwischen Gebieten, bietet um Einflussleisten und setzt Hauskarten im Kampf ein."
   },
   {
    "id": 274566,
@@ -303,7 +391,15 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/yvTRNKalYQjPpqcS49grSg__itemrep@2x/img/kzAhIbNC_EYaQDoZDoSO23u_qTE=/fit-in/492x600/filters:strip_icc()/pic4737531.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Deck-/Beutelbau",
+    "Modularer Spielplan",
+    "Verräter",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Szenarien mit Gebietsbewegung und Verrätermechanik: Ihr verbessert nach und nach euren Vorrat an Karten, und wer dem Fluch erliegt, wird zum Monster."
   },
   {
    "id": 124708,
@@ -338,7 +434,17 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/pZFrbWXBzrkxqOotg05D9Q__itemrep@2x/img/4XycBhjUgIEpGMv0eTzN_LRFBzI=/fit-in/492x600/filters:strip_icc()/pic1312072.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Würfeln",
+    "Mehrere Spielpläne",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Erzählen",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperative Kampagne mit Würfelkämpfen und Gebietsbewegung: Jedes Kapitel wird vorgelesen, und jede Maus hat eigene Fähigkeiten."
   },
   {
    "id": 170216,
@@ -368,7 +474,21 @@
    "edition": "Deutsch (CMON)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/HkZSJfQnZ3EpS214xtuplg__itemrep@2x/img/0UtNZAn18np4NC4jpHgt54OIiNs=/fit-in/492x600/filters:strip_icc()/pic2439223.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Mehrheiten (Area Control)",
+    "Gebietsbewegung",
+    "Kampf per Karten",
+    "Karten-Draft",
+    "Aufträge",
+    "Handmanagement",
+    "Schrumpfender Spielplan",
+    "Gedächtnis",
+    "Gleichzeitige Aktionswahl",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Mechanisch eine Mischung aus Karten-Draft und Area Control: Die gedrafteten Karten bestimmen Fähigkeiten, Aufträge und Kampfwerte, mit denen ihr Mehrheiten in Provinzen erringt."
   },
   {
    "id": 269207,
@@ -398,7 +518,15 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/H-AU-nhjCbaxWlWj_O-eFw__itemrep@2x/img/8LH8v96SQye_kDFtH5j68a0ikhQ=/fit-in/492x600/filters:strip_icc()/pic4873141.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Würfeln",
+    "Offener Draft",
+    "Worker Placement",
+    "Würfel als Arbeiter"
+   ],
+   "mechText": "Ein Mix aus Deckbau und Würfel-Worker-Placement: Eure Würfel sind die Arbeiter, mit denen ihr Karten kauft, die euer Deck verbessern."
   },
   {
    "id": 317511,
@@ -428,7 +556,20 @@
    "edition": "Deutsch (Taverna Ludica Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/-CQ71h-bnEjfueVpyi2Qng__itemrep@2x/img/d5VISLUwYfVrVPwQ3neIcXymXg4=/fit-in/492x600/filters:strip_icc()/pic6886798.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Bewegung im Raster",
+    "Geheime Siegpunkte",
+    "Modularer Spielplan",
+    "Verhandeln",
+    "Szenarien/Kampagne",
+    "Semi-kooperativ",
+    "Plättchen legen",
+    "Verräter",
+    "Worker Placement"
+   ],
+   "mechText": "Semi-kooperativ mit unterschiedlichen Arbeitern: Ihr legt Plättchen, kämpft um Gebiete und müsst euch gemeinsam gegen Katastrophen stemmen."
   },
   {
    "id": 150376,
@@ -459,7 +600,23 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/g4mV4BH-ZrhMUVgil-yV1A__itemrep@2x/img/vXktIApLx5WuwrkU-kwHGFZ5WP0=/fit-in/492x600/filters:strip_icc()/pic3016500.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Gebietsbewegung",
+    "Würfeln",
+    "Handmanagement",
+    "Erzählentscheidungen",
+    "Push your Luck",
+    "Szenarien/Kampagne",
+    "Semi-kooperativ",
+    "Erzählen",
+    "Handeln",
+    "Verräter",
+    "Individuelle Fähigkeiten",
+    "Abstimmen"
+   ],
+   "mechText": "Semi-kooperativ mit Aktionspunkten und Würfeln: Krisen, Handel und Abstimmungen, dazu ein mögliches Verräterziel."
   },
   {
    "id": 104162,
@@ -489,7 +646,24 @@
    "edition": "Deutsch (Heidelberger) - 2. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/ZN2rpiJ19lg5DZk_iYMMkQ__itemrep@2x/img/HCP2njEOU6zJWisBg8DnzwyZw44=/fit-in/492x600/filters:strip_icc()/pic1180640.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Handmanagement",
+    "Sichtlinie",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Bewegungspunkte",
+    "Mehrere Spielpläne",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Proben",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Ein Spieler gegen alle in Teams: Ihr bewegt euch mit Bewegungspunkten über Kachelkarten, würfelt Angriffe mit Sichtlinie und baut eure Helden über die Kampagne aus."
   },
   {
    "id": 27162,
@@ -519,7 +693,13 @@
    "edition": "Deutsch - 1. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/pHFQxD8va6vOrrNfazVzsg__itemrep/img/WzjkX3JojYT4dCGx3fwrHkgwIJc=/fit-in/246x300/filters:strip_icc()/pic253057.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Technologieleisten",
+    "Würfel als Arbeiter"
+   ],
+   "mechText": "Würfel als Arbeiter: Mit der Augensumme setzt ihr eure Würfel bei Beratern ein und baut eine Gebäude-Technologieleiste aus."
   },
   {
    "id": 85394,
@@ -550,7 +730,15 @@
    "edition": "Deutsch (Heidelberger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/H73n_kDpFI_Os3V4AeqUFA__itemrep@2x/img/El_iNLqWhzdU4daHne_5NeOCf8A=/fit-in/492x600/filters:strip_icc()/pic2020055.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Darstellen",
+    "Rollenspiel-Elemente",
+    "Erzählen",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Rollenspiel mit versteckten Teams: Ihr müsst eure Rolle darstellen und erzählen, um Verbündete zu finden und die Verschwörer aufzudecken."
   },
   {
    "id": 30957,
@@ -579,7 +767,15 @@
    "edition": "Deutsch (Heidelberger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/4M-gGQVY5MOtrOkkV8P6fQ__itemrep@2x/img/UGPK5nJWghuAiaQ8nsfcM8R2s9w=/fit-in/492x600/filters:strip_icc()/pic413081.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Handmanagement",
+    "Offener Draft",
+    "Sets sammeln",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker Placement mit Versteigerung: Ihr sammelt Kartensets für Einfluss und Ämter."
   },
   {
    "id": 314491,
@@ -614,7 +810,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/9r3qdPijtgoIN24PxFU2gw__itemrep@2x/img/tlD6vB-taPIgGPvL3bhVt5WNjkg=/fit-in/492x600/filters:strip_icc()/pic5894745.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Übereinanderlegen",
+    "Offener Draft",
+    "Sets sammeln",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Karten-Tableau-Spiel mit unterschiedlichen Arbeitern: Pfadfinder nehmen Karten aus der Auslage, die ihr übereinander in eure Landschaft legt."
   },
   {
    "id": 300531,
@@ -644,7 +848,15 @@
    "edition": "Deutsch (Hans im Glück)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/85t1wkwgvh3d2mmjsRcDrw__itemrep@2x/img/qQ968jxrSME_x7OhQT-dCqsqars=/fit-in/492x600/filters:strip_icc()/pic6039256.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktion oder Ereignis",
+    "Deck-/Beutelbau",
+    "Gedächtnis",
+    "Szenarien/Kampagne",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Kooperativ mit gleichzeitiger Aktionswahl: Jeder hat einen eigenen Kartenstapel, aus dem Ereignisse gewählt werden, über mehrere Szenarien hinweg."
   },
   {
    "id": 104006,
@@ -674,7 +886,14 @@
    "edition": "Deutsch (eggertspiele/Pegasus) - neuere Auflage",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/5FBIAvZi3Sw8dvmfwwJTjg__itemrep@2x/img/7Ad4bC1rribAxF1n5otDRDhTH98=/fit-in/492x600/filters:strip_icc()/pic2760568.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Aufträge",
+    "Sets sammeln",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker Placement mit unterschiedlichen Arbeitern: Familienmitglieder werden eingesetzt, Aufträge erfüllt und Mehrheiten im Rat gesichert."
   },
   {
    "id": 188920,
@@ -704,7 +923,21 @@
    "edition": "Deutsch (Galakta)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/gQOQW7p1RWHzY54Lrs-_pA__itemrep@2x/img/70MOsaz7sJFP5xysRmx26E1xOYU=/fit-in/492x600/filters:strip_icc()/pic3315915.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Erzählentscheidungen",
+    "Push your Luck",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Simulation",
+    "Erzählen",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Kooperativ mit Erzählentscheidungen: Ihr verteilt Aktionen auf Bauen, Plündern und Wache, ein Buch erzählt die Folgen."
   },
   {
    "id": 424435,
@@ -734,7 +967,11 @@
    "edition": "Deutsch (Edition Spielwiese)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/9MtE63CvZwc0LpjDZXTA_A__itemrep@2x/img/FGgdct91ooG5ziLUn9C9gftg98U=/fit-in/492x600/filters:strip_icc()/pic8349101.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation"
+   ],
+   "mechText": "Ein kooperatives Kommunikationsspiel mit eingeschränkten Hinweisen: Jeder zeigt nur seinen Begriff, die Gruppe diskutiert die Einordnung auf dem Raster."
   },
   {
    "id": 261114,
@@ -762,7 +999,12 @@
    "edition": "Deutsch (Pretzel Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/nVogtdDzfxKdH82J-bh5_w__itemrep@2x/img/Cmxp510P57T-FzkNWrVhpcmfDh4=/fit-in/492x600/filters:strip_icc()/pic4318462.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Ausscheiden",
+    "Stapeln & Balancieren"
+   ],
+   "mechText": "Ein reines Stapel- und Balancierspiel: ruhige Hand und gute Platzierung entscheiden."
   },
   {
    "id": 223953,
@@ -790,7 +1032,14 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/tNhxjR4AzMPY9WxOPS-gZQ__itemrep@2x/img/Q_nGJZ7PISwvQ9GAnANrtgYivLU=/fit-in/492x600/filters:strip_icc()/pic3559531.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Sanduhr",
+    "Echtzeit",
+    "Simulation",
+    "Worker Placement"
+   ],
+   "mechText": "Kooperatives Worker Placement in Echtzeit: Eure Sanduhren sind die Arbeiter, und wenn sie abgelaufen sind, könnt ihr sie umsetzen."
   },
   {
    "id": 193214,
@@ -820,7 +1069,15 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/jmdwGVSEsYR9WQ8_Cjjlhg__itemrep/img/px99pqobCVFrw53wNF3hErKRDkc=/fit-in/246x300/filters:strip_icc()/pic3895016.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Offener Draft",
+    "Muster bilden",
+    "Push your Luck",
+    "Echtzeit",
+    "Stapeln & Balancieren"
+   ],
+   "mechText": "Mechanisch ein Stapelspiel in Echtzeit: Ihr baut Akrobatik-Figuren nach Vorlagen und dürft dabei mit Push your Luck für mehr Punkte weitermachen."
   },
   {
    "id": 148443,
@@ -850,7 +1107,15 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Fq7tVlpTU0n-pzt5_cyyWw__itemrep/img/mX3C6fqldqqUxRGD0eI7osvObq8=/fit-in/246x300/filters:strip_icc()/pic1794022.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Bewegung im Raster",
+    "Muster bilden",
+    "Ärgern (Take That)",
+    "Dreidimensional bauen"
+   ],
+   "mechText": "Ein Würfel- und Bauspiel: Ihr setzt Holzsteine dreidimensional, Würfel bestimmen die Optionen."
   },
   {
    "id": 121921,
@@ -880,7 +1145,21 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/zvHPgrNb9mgkHQk-BwVemA__itemrep@2x/img/x3GbiIJRt5FxDw9GWrqFD9i3cIY=/fit-in/492x600/filters:strip_icc()/pic6026697.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Programmierte Aktionen",
+    "Gebietsbewegung",
+    "Würfeln",
+    "Würfelsymbole",
+    "Wachsender Spielplan",
+    "Bewegungspunkte",
+    "Erzählentscheidungen",
+    "Szenarien/Kampagne",
+    "Plättchen legen",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Kooperatives Worker Placement mit Würfeln: Ihr verteilt Aktionen auf Bauen, Sammeln und Erkunden, und Ereignisse treiben das Szenario voran."
   },
   {
    "id": 36218,
@@ -918,7 +1197,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/j6iQpZ4XkemZP07HNCODBA__itemrep@2x/img/6pTUe8e0xuNPTFgNMYabr7zg4ks=/fit-in/492x600/filters:strip_icc()/pic394356.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Verzögerter Kauf",
+    "Handmanagement",
+    "Offener Draft",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Gekaufte Karten aus der offenen Auslage landen erst auf dem Ablagestapel und kommen beim nächsten Mischen ins Deck – Angriffskarten bringen dabei einen Ärgerfaktor."
   },
   {
    "id": 300905,
@@ -946,7 +1233,14 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/0LVOOyXtNNyFhyj7tFaKCQ__itemrep@2x/img/Sv9TAV7XQ_t-LHPT87ixUdLBuFA=/fit-in/492x600/filters:strip_icc()/pic5212719.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Ordnen",
+    "Ein Spieler bewertet",
+    "Hinweise geben"
+   ],
+   "mechText": "Kooperativ mit Hinweisen: Ein Kapitän ordnet die Antworten der anderen nach ihrem Wert."
   },
   {
    "id": 334137,
@@ -975,7 +1269,11 @@
    "edition": "Deutsch - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/eYMLFAmqqNwOb0i7iqTudQ__itemrep@2x/img/40A12-iU1msZHIZeBneGKaW_IAY=/fit-in/492x600/filters:strip_icc()/pic6053974.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Hinweise geben"
+   ],
+   "mechText": "Kooperativ mit Hinweisen: Ein Kapitän ordnet die Antworten der anderen nach ihrem Wert."
   },
   {
    "id": 263089,
@@ -1005,7 +1303,15 @@
    "edition": "Englisch (Haas Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/WIlnh0nKLKkMqxj5l6kV-A__itemrep@2x/img/yaiNmNHBAwUWIN9XVjnx5ZTuk6k=/fit-in/492x600/filters:strip_icc()/pic4898225.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Handmanagement",
+    "Simulation",
+    "Individuelle Fähigkeiten",
+    "Abstimmen"
+   ],
+   "mechText": "Mechanisch ein Verhandlungsspiel mit Mehrheiten und Abstimmungen: Asymmetrische Parteien kämpfen um Ämter und Gesetze."
   },
   {
    "id": 242,
@@ -1035,7 +1341,18 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/CJdl6aOlXL1FyXG7hfSJQg__itemrep@2x/img/wzyHivlibIZ8BpeJ1ncphkRk00E=/fit-in/492x600/filters:strip_icc()/pic2497596.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Bluffen & Wetten",
+    "Würfeln",
+    "Handmanagement",
+    "Gleichzeitige Aktionswahl",
+    "Handeln",
+    "Individuelle Fähigkeiten",
+    "Abstimmen"
+   ],
+   "mechText": "Mechanisch ein Verhandlungsspiel mit Abstimmungen: Der Präsident verteilt den Haushalt, ihr stimmt ab, handelt und setzt bei Putschen Würfel und Truppen ein."
   },
   {
    "id": 220308,
@@ -1065,7 +1382,16 @@
    "edition": "Deutsch (Feuerland)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/hGWFm3hbMlCDsfCsauOQ4g__itemrep@2x/img/2rAPBRZ9t70zieK9W9f04CVYbrI=/fit-in/492x600/filters:strip_icc()/pic5375625.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Einkommen",
+    "Modularer Spielplan",
+    "Netz- und Routenbau",
+    "Technologieleisten",
+    "Individuelle Fähigkeiten",
+    "Siegpunkte als Währung"
+   ],
+   "mechText": "Mechanisch ein Netzwerk- und Technologiespiel: Ihr verbindet Planeten zu Allianzen, entwickelt Forschungsleisten und spielt asymmetrische Völker, Siegpunkte können als Ressource eingesetzt werden."
   },
   {
    "id": 383179,
@@ -1095,7 +1421,17 @@
    "edition": "Deutsch (Feuerland)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/D1vrcFEptCEoD8Z6s_iRfw__itemrep@2x/img/hp3aw2I9vgAjr88P3ueeocZSSCI=/fit-in/492x600/filters:strip_icc()/pic7430993.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aufträge",
+    "Einkommen",
+    "Modularer Spielplan",
+    "Netz- und Routenbau",
+    "Technologieleisten",
+    "Individuelle Fähigkeiten",
+    "Siegpunkte als Währung"
+   ],
+   "mechText": "Mechanisch ein Netzwerk- und Technologiespiel: Ihr baut verbundene Siedlungen aus, entwickelt Fortschrittsleisten und nutzt asymmetrische Völkerfähigkeiten, Siegpunkte dienen teils als Währung."
   },
   {
    "id": 96613,
@@ -1125,7 +1461,18 @@
    "edition": "Deutsch (Heidelberger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/XLd0BYE82k7qn6KsBJuBpw__itemrep@2x/img/Iohg93EAPySDdLwhjWKIb5DW4uk=/fit-in/492x600/filters:strip_icc()/pic1345064.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Bewegung im Raster",
+    "Modularer Spielplan",
+    "Aufnehmen & Ausliefern",
+    "Semi-kooperativ",
+    "Sets sammeln",
+    "Handeln",
+    "Abstimmen"
+   ],
+   "mechText": "Semi-kooperativ mit Aktionspunkten: Ihr bewegt euch im Raster, sammelt Gegenstandssets, handelt untereinander und stimmt am Ende jeder Runde über den Sündenbock ab."
   },
   {
    "id": 39856,
@@ -1155,7 +1502,16 @@
    "edition": "Deutsch (Libellud)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/J0PlHArkZDJ57H-brXW2Fw__itemrep@2x/img/KLwExlTzRJJWirlhiyev9WV_pXQ=/fit-in/492x600/filters:strip_icc()/pic6738336.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Wettlauf",
+    "Gleichzeitige Aktionswahl",
+    "Singen",
+    "Erzählen",
+    "Hinweise geben",
+    "Abstimmen"
+   ],
+   "mechText": "Kern ist gleichzeitige Kartenwahl und Abstimmen: Alle legen verdeckt eine Karte zum Hinweis, dann wird auf die Karte des Erzählers getippt."
   },
   {
    "id": 198454,
@@ -1186,7 +1542,16 @@
    "edition": "Deutsch (Repos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/E7bmvTXE2dWskxFaMwXYrA__itemrep@2x/img/S_Q-u3J0wZVJBOEhDy36A2FR8KE=/fit-in/492x600/filters:strip_icc()/pic3747128.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Versteckte Rollen",
+    "Gedächtnis",
+    "Rollenspiel-Elemente",
+    "Erzählen",
+    "Teams"
+   ],
+   "mechText": "Ein Erzähl- und Rollenspiel mit Teams: Gute Feen, Kobolde und Sandmännchen geben ihre Hinweise mit gegensätzlichen Zielen."
   },
   {
    "id": 13,
@@ -1215,7 +1580,23 @@
    "edition": "Deutsch (Kosmos) - alte Ausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/0XODRpReiZBFUffEcqT5-Q__itemrep@2x/img/81lS9PRn2JwyE4br1l7Z5fgSyFo=/fit-in/492x600/filters:strip_icc()/pic9156909.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kettenreaktionen",
+    "Würfeln",
+    "Handmanagement",
+    "Geheime Siegpunkte",
+    "Einkommen",
+    "Markt",
+    "Modularer Spielplan",
+    "Verhandeln",
+    "Netz- und Routenbau",
+    "Wettlauf",
+    "Zufällige Erträge",
+    "Ärgern (Take That)",
+    "Handeln"
+   ],
+   "mechText": "Mechanisch ein Netzwerkbau mit zufälligen Erträgen: Der Würfel bestimmt, welche Felder liefern, Rohstoffe handelt ihr untereinander und beim Hafen."
   },
   {
    "id": 158899,
@@ -1245,7 +1626,16 @@
    "edition": "Deutsch (Ludonaute)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/2HKX0QANk_DY7CIVK5O5fQ__itemrep@2x/img/XeJfZ66mTVfFmljMASTidQWzgpE=/fit-in/492x600/filters:strip_icc()/pic2869710.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Programmierte Aktionen",
+    "Handmanagement",
+    "Gedächtnis",
+    "Programmierte Bewegung",
+    "Ärgern (Take That)",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Spiel mit programmierten Aktionen: Erst legt ihr reihum Aktionskarten auf einen gemeinsamen Stapel, dann werden sie in dieser Reihenfolge ausgeführt."
   },
   {
    "id": 29805,
@@ -1274,7 +1664,12 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/b83e8YY4kwg6YZ6nMYQqRA__itemrep/img/Igk6rdY6xlKiik7Otkw_kgma6lc=/fit-in/246x300/filters:strip_icc()/pic575745.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Darstellen",
+    "Erzählen"
+   ],
+   "mechText": "Ein Erzähl- und Darstellungsspiel: Jeder muss improvisieren und vorgegebene Wörter möglichst unauffällig in seine Geschichte einbauen."
   },
   {
    "id": 176494,
@@ -1303,7 +1698,15 @@
    "edition": "Deutsch (Lookout)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/GCxsnITFBO1pNXiBYkq_qA__itemrep@2x/img/MIFtfR80cTDQOmm6gF3tQ7tAqlE=/fit-in/492x600/filters:strip_icc()/pic2524838.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Spekulieren",
+    "Ich teile, du wählst",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch ein Plättchenlegespiel mit Preisfestlegung: Ihr bestimmt selbst, was eure Plättchen kosten, und andere können sie euch abkaufen."
   },
   {
    "id": 30549,
@@ -1341,7 +1744,20 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/S3ybV1LAp-8SnHIXLLjVqA__itemrep@2x/img/qnS9n-lo85ht2reXk7MsdbgeQfM=/fit-in/492x600/filters:strip_icc()/pic1534148.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Kettenreaktionen",
+    "Aufträge",
+    "Handmanagement",
+    "Mehrzweckkarten",
+    "Bewegung von Ort zu Ort",
+    "Sets sammeln",
+    "Simulation",
+    "Handeln",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Aktionspunkten: Ihr reist von Stadt zu Stadt, tauscht Karten und sammelt Farbsets für Heilmittel, jede Rolle hat eine Sonderfähigkeit."
   },
   {
    "id": 180263,
@@ -1371,7 +1787,18 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/OYne8uBCHv5oEgRfpOrV0A__itemrep@2x/img/jNuMwAyNHnQ4QlmGX4GPrCK29Sg=/fit-in/492x600/filters:strip_icc()/pic2648303.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Handmanagement",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Erzählentscheidungen",
+    "Szenarien/Kampagne",
+    "Erzählen",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperatives Erkundungsspiel: Ihr legt neue Karten an, trefft Erzählentscheidungen und verwaltet eure Handkarten als Lebensenergie."
   },
   {
    "id": 258308,
@@ -1399,7 +1826,14 @@
    "edition": "Deutsch (Feuerland)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/XBPqlJiKWc6cf0OjkKF2pA__itemrep@2x/img/UEMJMurH_b2TWYL2AIFDkj4Haxk=/fit-in/492x600/filters:strip_icc()/pic4264971.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Würfeln und eingeschränkter Kommunikation: Ihr würfelt verdeckt, plant gemeinsam Zielfelder im Raster und jede Figur hat eine Sonderfähigkeit."
   },
   {
    "id": 31624,
@@ -1427,7 +1861,12 @@
    "edition": "Deutsch (Heidelberger/CGE)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/a8syc3DFcDpa1zm_mfNYXw__itemrep@2x/img/9T3Ej5yQFQPvwToArs3Jkc8EN1U=/fit-in/492x600/filters:strip_icc()/pic273655.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Aufnehmen & Ausliefern"
+   ],
+   "mechText": "Mechanisch eine Versteigerung um Gunst und Privilegien, kombiniert mit dem Liefern von Waren zwischen den Städten."
   },
   {
    "id": 31481,
@@ -1457,7 +1896,20 @@
    "edition": "Englisch (CGE) - Originalausgabe 2007",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/gLFt1Kif5Cfag505_COYYw__itemrep@2x/img/7In0HG1dXOR2vnopTWjXnG-BqM4=/fit-in/492x600/filters:strip_icc()/pic3926631.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Flächen füllen",
+    "Offener Draft",
+    "Muster bilden",
+    "Push your Luck",
+    "Echtzeit",
+    "Relative Bewegung",
+    "Teams",
+    "Plättchen legen",
+    "Leisten"
+   ],
+   "mechText": "Kern ist Plättchenlegen in Echtzeit: Alle greifen gleichzeitig nach Bauteilen und bauen ein Raumschiff, danach entscheiden Ereignisse und Würfel über die Reise."
   },
   {
    "id": 385529,
@@ -1487,7 +1939,15 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/yWwckUmFXuGXxp41-vFaVQ__itemrep@2x/img/7VR27OwgARFwW6ealgj1EDWf9fE=/fit-in/492x600/filters:strip_icc()/pic7461472.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Wettlauf",
+    "Sets sammeln"
+   ],
+   "mechText": "Ein Karten-Draft mit Mehrzweckkarten: Ihr nehmt Monster aus der Auslage, die Ressourcen oder Fähigkeiten bringen."
   },
   {
    "id": 414317,
@@ -1517,7 +1977,16 @@
    "edition": "Deutsch (Libellud)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/A_XP2_VN3ugyqPhezowB_w__itemrep@2x/img/eRw-ai-NVnY8tRnRrM-IGbHgW4M=/fit-in/492x600/filters:strip_icc()/pic8026369.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kettenreaktionen",
+    "Offener Draft",
+    "Muster bilden",
+    "Sets sammeln",
+    "Plättchen legen",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kern ist offenes Drafting mit Mustern: Ihr nehmt Spielsteine aus der Auslage, baut Landschaften und erfüllt die Lebensraum-Muster eurer Tierkarten."
   },
   {
    "id": 237182,
@@ -1556,7 +2025,24 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/JUAUWaVUzeBgzirhZNmHHw__itemrep@2x/img/ws8Cu10dtH9Dk0bzuc4xHmIKDEc=/fit-in/492x600/filters:strip_icc()/pic4254509.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktion oder Ereignis",
+    "Aktionspunkte",
+    "Programmierte Aktionen",
+    "Aktionen zurückholen",
+    "Mehrheiten (Area Control)",
+    "Gebietsbewegung",
+    "Würfeln",
+    "Handmanagement",
+    "Mehrzweckkarten",
+    "Verhandeln",
+    "Bewegung von Ort zu Ort",
+    "Wettlauf",
+    "Ärgern (Take That)",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Asymmetrisch durch und durch: Jede Fraktion hat eigene Aktionen und Siegwege, gekämpft wird mit Würfeln um Mehrheiten."
   },
   {
    "id": 162886,
@@ -1599,7 +2085,18 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/kjCm4ZvPjIZxS-mYgSPy1g__itemrep@2x/img/-avAay86cuC29LAZVlTE84r5SSA=/fit-in/492x600/filters:strip_icc()/pic7013651.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionen zurückholen",
+    "Mehrheiten (Area Control)",
+    "Wachsende Ressourcen",
+    "Ereigniskarten",
+    "Deck-/Beutelbau",
+    "Handmanagement",
+    "Modularer Spielplan",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperatives Handmanagement mit Aktionsrückholung: Ihr spielt Kraftkarten, holt verbrauchte zurück und wachst automatisch an Präsenz."
   },
   {
    "id": 45315,
@@ -1629,7 +2126,15 @@
    "edition": "Deutsch (Heidelberger/CGE)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/7B3t9ZgAvTqaAMsrPsBjPg__itemrep@2x/img/Q8LPT9CFauvuMjTWsXCvMXBT9po=/fit-in/492x600/filters:strip_icc()/pic569340.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Programmierte Aktionen",
+    "Handmanagement",
+    "Gleichzeitige Aktionswahl",
+    "Plättchen legen",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker-Placement mit gleichzeitiger Aktionswahl: Alle planen verdeckt ihre Aktionen, die nacheinander ausgeführt werden, später legt ihr Gänge als Plättchen aus."
   },
   {
    "id": 205637,
@@ -1659,7 +2164,23 @@
    "edition": "Deutsch (Heidelberger) - ursprüngliche Grundbox 2016",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__itemrep@2x/img/bI4T-6lJDGNOkRW_gkyaUeDlmmo=/fit-in/492x600/filters:strip_icc()/pic3122349.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Gebietsbewegung",
+    "Eingeschränkte Kommunikation",
+    "Deck zusammenstellen",
+    "Handmanagement",
+    "Veränderlicher Spielplan",
+    "Modularer Spielplan",
+    "Ausscheiden",
+    "Push your Luck",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Proben",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Deckbau-Abenteuer: Vor der Kampagne stellt ihr euer Deck zusammen, im Spiel bewegt ihr euch mit Aktionspunkten, besteht Proben aus dem Chaosbeutel und tauscht euch nur eingeschränkt aus."
   },
   {
    "id": 207830,
@@ -1689,7 +2210,15 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/uR7RqGbua7h_Z74fmz_-ng__itemrep/img/RNSZNm6jje9ttQI59g6yzB5nBug=/fit-in/246x300/filters:strip_icc()/pic9630053.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kampf per Karten",
+    "Handmanagement",
+    "Durch den Stapel spielen",
+    "Echtzeit",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Echtzeit-Kartenspiel: Ihr spielt gleichzeitig passende Symbole aus der Hand und arbeitet euch so durch den Monsterstapel, jede Heldin mit eigener Sonderfähigkeit."
   },
   {
    "id": 230802,
@@ -1718,7 +2247,15 @@
    "edition": "Deutsch (Next Move)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__itemrep@2x/img/PH6uta5QGxUHg7aZ609yifJQrhY=/fit-in/492x600/filters:strip_icc()/pic6973671.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Flächen füllen",
+    "Offener Draft",
+    "Muster bilden",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Kern ist offenes Drafting aus gemeinsamen Auslagen: Ihr nehmt alle Fliesen einer Farbe, füllt Musterreihen und vervollständigt Reihen, Spalten und Farbsets auf eurer Wand."
   },
   {
    "id": 287954,
@@ -1747,7 +2284,14 @@
    "edition": "Deutsch (Next Move) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/843kZ6WR0HfyXWEybA6L7A__itemrep@2x/img/d_cBpt9g8C4iWTy_Cd_Z0mjZPLM=/fit-in/492x600/filters:strip_icc()/pic4930887.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Offener Draft",
+    "Muster bilden",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Wie Azul ein offenes Drafting mit Mustern: Hier setzt ihr Rauten zu Sternen zusammen, wobei eine wechselnde Jokerfarbe das Sammeln und Legen flexibler macht."
   },
   {
    "id": 346965,
@@ -1777,7 +2321,13 @@
    "edition": "Deutsch (Next Move) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/l-NBWJ1gIcfOCfrvAw8qvw__itemrep@2x/img/0V8B7psGv7tzvqSeAzJiuIMNx8c=/fit-in/492x600/filters:strip_icc()/pic6389125.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Muster bilden",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch ein Plättchenlegespiel mit Mustern und Sets: Gleiche Farben oder Motive in Gruppen bringen Punkte, Ornamente schalten Bonusplättchen frei."
   },
   {
    "id": 340466,
@@ -1808,7 +2358,16 @@
    "edition": "Deutsch (Fantasy Flight)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/_kZDRdv3tONk9vTcA_OwSA__itemrep@2x/img/B9kp2OMb57n4AnO7uC_tx7onhaI=/fit-in/492x600/filters:strip_icc()/pic8317346.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Handmanagement",
+    "Versteckte Rollen",
+    "Teams",
+    "Verräter",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Verräterspiel mit versteckten Rollen und Teams: Mit Handkarten löst ihr Krisen, bewegt euch über Gebietsfelder und jede Figur hat eigene Fähigkeiten."
   },
   {
    "id": 338960,
@@ -1838,7 +2397,16 @@
    "edition": "Deutsch (Contention Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/PQzVclEoOQ_wr4e1V86kxA__itemrep@2x/img/-46swiY5b8F2Gv6nplJvhSoWdmY=/fit-in/492x600/filters:strip_icc()/pic8157856.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Würfeln",
+    "Handmanagement",
+    "Szenarien/Kampagne",
+    "Gleichzeitige Aktionswahl",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativer Deckbau mit gleichzeitigen Zügen: Ihr spielt Karten gegen Gegner und baut eure Decks im Lauf der Kampagne aus."
   },
   {
    "id": 240980,
@@ -1869,7 +2437,21 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/HINb2nkFn5IiZxAlzQIs4g__itemrep@2x/img/f8s-g70BViz6Thkzu5_jYoGf8BA=/fit-in/492x600/filters:strip_icc()/pic7009391.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Deduktion",
+    "Versteckte Rollen",
+    "Verhandeln",
+    "Gefangenendilemma",
+    "Schere-Stein-Papier",
+    "Rollen mit ungleichem Wissen",
+    "Teams",
+    "Verräter",
+    "Individuelle Fähigkeiten",
+    "Abstimmen"
+   ],
+   "mechText": "Reines Social Deduction mit versteckten Rollen und ungleichem Wissen: Tagsüber wird verhandelt, gebluffed und abgestimmt, nachts setzen die Rollen ihre Fähigkeiten ein."
   },
   {
    "id": 68448,
@@ -1908,7 +2490,18 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/35h9Za_JvMMMtx_92kT0Jg__itemrep@2x/img/C1Q2lgN2URAqsAtanK5XI72phN8=/fit-in/492x600/filters:strip_icc()/pic7149798.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Karten-Draft",
+    "Handmanagement",
+    "Kombinationen auslegen",
+    "Mehrzweckkarten",
+    "Sets sammeln",
+    "Gleichzeitige Aktionswahl",
+    "Technologieleisten",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kern ist ein Karten-Draft: Alle wählen gleichzeitig eine Karte und geben den Rest weiter, dabei sammelt ihr Sets, baut Technologien aus und nutzt die Stärken eures Weltwunders."
   },
   {
    "id": 246192,
@@ -1937,7 +2530,14 @@
    "edition": "Deutsch (CMON)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/zin82Hg4MXck86t8fzbsdA__itemrep@2x/img/oBCrkKnP0CUu0OvYln-Rb-RYgyI=/fit-in/492x600/filters:strip_icc()/pic4169718.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Programmierte Aktionen",
+    "Aufträge",
+    "Offener Draft",
+    "Wettlauf"
+   ],
+   "mechText": "Ihr nehmt Maschinen aus einer offenen Auslage und erfüllt Bauaufträge; wichtig ist die Reihenfolge, in der sich die Effekte gegenseitig auslösen."
   },
   {
    "id": 396989,
@@ -1966,7 +2566,15 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/hEbikkJceop4K5OIVPOmSQ__itemrep@2x/img/WjMdIiVR_Hpj3KGfFTeMMLUtieM=/fit-in/492x600/filters:strip_icc()/pic7657810.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kettenreaktionen",
+    "Handmanagement",
+    "Mehrzweckkarten",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker Placement mit unterschiedlichen Arbeitern: Eure Hexen werden auf Orte geschickt, Mehrzweckkarten lösen Kettenreaktionen aus."
   },
   {
    "id": 224517,
@@ -1996,7 +2604,20 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/x3zxjr-Vw5iU4yDPg70Jgw__itemrep@2x/img/2FLfeGWkuKb1KEkjl1fO9MFsdHQ=/fit-in/492x600/filters:strip_icc()/pic3490053.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Kettenreaktionen",
+    "Handmanagement",
+    "Einkommen",
+    "Kredite",
+    "Markt",
+    "Mehrzweckkarten",
+    "Netz- und Routenbau",
+    "Technologieleisten",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch ein Netzwerk- und Wirtschaftsspiel: Ihr spielt Handkarten für Aktionen, baut Kanäle und Bahnen, verkauft über einen Markt und nehmt Kredite auf."
   },
   {
    "id": 83330,
@@ -2026,7 +2647,19 @@
    "edition": "Deutsch (Heidelberger) - 1. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/JtjGOgkaIxnLUeoV56cWFQ__itemrep@2x/img/I7HgSw9OBnejHOwHurTOF16MWzE=/fit-in/492x600/filters:strip_icc()/pic814011.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Würfeln",
+    "Handmanagement",
+    "Modularer Spielplan",
+    "Aufnehmen & Ausliefern",
+    "Rollenspiel-Elemente",
+    "Szenarien/Kampagne",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Szenarien mit Gebietsbewegung und Würfelkämpfen: Ein Spieler gegen alle, die Ermittler sammeln Gegenstände und Hinweise."
   },
   {
    "id": 113924,
@@ -2056,7 +2689,19 @@
    "edition": "Deutsch (CMON/Guillotine Games) - Season 1",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/ZqjfzvtaTIT5FYp1D2CfKw__itemrep/img/lXWYSxxNsi4RGF-SFjIm7iF89cw=/fit-in/246x300/filters:strip_icc()/pic1196191.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Handmanagement",
+    "Modularer Spielplan",
+    "Ausscheiden",
+    "Szenarien/Kampagne",
+    "Handeln",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Aktionspunkten im Raster: Würfel entscheiden Kämpfe, und Ausrüstung wird gehandelt."
   },
   {
    "id": 137988,
@@ -2086,7 +2731,15 @@
    "edition": "Deutsch (CMON/Guillotine Games) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/bV7_KecPk-fONtD80L-rLA__itemrep@2x/img/o6Nh2s8oJw4UE0yxyqHHpv59ZM0=/fit-in/492x600/filters:strip_icc()/pic1805937.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Handmanagement",
+    "Modularer Spielplan",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ mit Aktionspunkten im Raster: Würfel entscheiden Kämpfe, und Ausrüstung wird getauscht."
   },
   {
    "id": 220624,
@@ -2116,7 +2769,11 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/r3WzDkdSBchqeEo3fauDLA__itemrep@2x/img/zhl3MSs86vdJSs7Fje5RwPwYs64=/fit-in/492x600/filters:strip_icc()/pic3677653.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Modularer Spielplan"
+   ],
+   "mechText": "Ein reines Geschicklichkeitsspiel: Ihr werft die Dino-Figuren auf den Spielplan, Zielgenauigkeit entscheidet."
   },
   {
    "id": 251442,
@@ -2146,7 +2803,15 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/NGOPT4gedNfJz2YQwAQkxw__itemrep@2x/img/3dC8uo51xj7Q4-MBK-OHwMSAlm4=/fit-in/492x600/filters:strip_icc()/pic4526360.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Handmanagement",
+    "Verdeckte Bewegung",
+    "Ärgern (Take That)",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Duell mit verdeckter Basis: Die Dynastie schließt per Deduktion, die Rebellen spielen Karten, um sie abzulenken."
   },
   {
    "id": 98778,
@@ -2176,7 +2841,15 @@
    "edition": "Deutsch (Abacus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/JDVksMwfcqoem1k_xtZrOA__itemrep@2x/img/LyLpjMu9OT3JXpx6wSMp5hlG7yg=/fit-in/492x600/filters:strip_icc()/pic2007286.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Handmanagement",
+    "Gedächtnis",
+    "Ordnen",
+    "Sets sammeln"
+   ],
+   "mechText": "Kooperativ mit stark eingeschränkter Kommunikation: Ihr gebt Farb- oder Zahlhinweise und müsst euch merken, welche Karten ihr selbst haltet."
   },
   {
    "id": 249763,
@@ -2205,7 +2878,12 @@
    "edition": "Deutsch (Game Factory) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/lLKWqJzEFSlOU8Cs5G54dg__itemrep@2x/img/bWYamxtT2g6E8eCT-52RojmPwQU=/fit-in/492x600/filters:strip_icc()/pic4059108.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Ärgern (Take That)",
+    "Stichspiel"
+   ],
+   "mechText": "Ein reines Zweipersonen-Stichspiel, bei dem die Fraktionen Sonderregeln mitbringen und euch gegenseitig ärgern."
   },
   {
    "id": 233961,
@@ -2234,7 +2912,13 @@
    "edition": "Deutsch (Game Factory)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/XTnU0KdAC1l4WxxGr46F-g__itemrep@2x/img/bRKOimIY97DQV1yuFAyDHgLAsIU=/fit-in/492x600/filters:strip_icc()/pic3714302.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Versteigern",
+    "Stichspiel"
+   ],
+   "mechText": "Kern ist ein Stichspiel in zwei Phasen: In der ersten erspielt ihr Anhänger wie bei einer Versteigerung, in der zweiten kämpft ihr damit um Mehrheiten in den Fraktionen."
   },
   {
    "id": 375651,
@@ -2264,7 +2948,11 @@
    "edition": "Deutsch (Ravensburger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/y_8E6IhpFg5z-_9KHdQYYQ__itemrep@2x/img/sDT10WsHwFZ3IGO18_1LJSAtqNE=/fit-in/492x600/filters:strip_icc()/pic7386321.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gedächtnis"
+   ],
+   "mechText": "Ein Gedächtnis- und Bluffspiel: Ihr merkt euch eure verdeckten Geschenke und behauptet sie beim Weitergeben."
   },
   {
    "id": 1117,
@@ -2294,7 +2982,17 @@
    "edition": "Deutsch (Ravensburger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/j7k4vyu3nOY0vOlizLznZQ__itemrep@2x/img/cq5pzIJRFVwltGunNneHFsKJO3U=/fit-in/492x600/filters:strip_icc()/pic1068602.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Bluffen & Wetten",
+    "Handmanagement",
+    "Gedächtnis",
+    "Sets sammeln",
+    "Gleichzeitige Aktionswahl",
+    "Handeln"
+   ],
+   "mechText": "Mechanisch Versteigerung und Handel: Ihr bietet offen um Tiere und fordert euch gegenseitig zu verdeckten Kuhhandeln heraus."
   },
   {
    "id": 204135,
@@ -2323,7 +3021,12 @@
    "edition": "Deutsch (Magilano)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/NMNeoJY6aU6C2EJz67YEfA__itemrep@2x/img/20BOisNKi9A7FIAUrCO6NyIDJrc=/fit-in/492x600/filters:strip_icc()/pic4559127.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Muster bilden",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch ein Muster- und Ziehspiel: Ihr tauscht Karten in eurem Raster aus, drei Gleiche in einer Spalte fallen heraus."
   },
   {
    "id": 139030,
@@ -2353,7 +3056,13 @@
    "edition": "Deutsch (Repos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__itemrep@2x/img/WZ37aJm-R5zFH-_LbDKINxS6SWQ=/fit-in/492x600/filters:strip_icc()/pic1762410.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteckte Rollen",
+    "Gedächtnis",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch Bluff und Gedächtnis mit wechselnden Rollen: Ihr tauscht Karten verdeckt und behauptet dann Fähigkeiten."
   },
   {
    "id": 18723,
@@ -2383,7 +3092,13 @@
    "edition": "Deutsch - 2 Ausgaben vorhanden (rot und blau)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/rKOHJmJWSjKPMVGZlCr6vQ__itemrep@2x/img/GFu-2MhGidW5ZJoayMKEv2dNQzc=/fit-in/492x600/filters:strip_icc()/pic5335995.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Darstellen",
+    "Rollenspiel-Elemente",
+    "Erzählen"
+   ],
+   "mechText": "Ein reines Erzähl- und Improvisationsspiel: Mit Karten zwingt ihr Mitspieler in Ausreden oder schiebt die Schuld weiter."
   },
   {
    "id": 204466,
@@ -2413,7 +3128,16 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/vMemXSFmaRCkiacdaoJLYA__itemrep@2x/img/zXkZHxIXTFkZcVFVnH0Hr0Zmor0=/fit-in/492x600/filters:strip_icc()/pic3107145.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Bewegung im Raster",
+    "Verdeckte Bewegung",
+    "Gedächtnis",
+    "Verdeckte Planung",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Duell mit verdeckter Bewegung: Die Bestie schleicht unsichtbar, die Jägerin muss ihre Position aus Geräuschen und Gedächtnis erschließen."
   },
   {
    "id": 270269,
@@ -2442,7 +3166,13 @@
    "edition": "Deutsch (Spiel das!)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/jj1SVDp8hZjNFm2zfZPeBg__itemrep@2x/img/WV3o_EKBt22owulITSCOdtINZMk=/fit-in/492x600/filters:strip_icc()/pic4782718.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Schnippen",
+    "Stapeln & Balancieren"
+   ],
+   "mechText": "Mechanisch eine Sammlung von Geschicklichkeitsprüfungen: Schnippen, Stapeln und Bluffen in kurzen Duellen."
   },
   {
    "id": 269210,
@@ -2471,7 +3201,14 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__itemrep@2x/img/Ju3IEq0cinpRq5wmLsPKpxJkrkw=/fit-in/492x600/filters:strip_icc()/pic8014068.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Schwächste Wertung zählt",
+    "Ankreuzen/Schreiben",
+    "Neu würfeln & festlegen"
+   ],
+   "mechText": "Gewählte Würfel werden angekreuzt, Neu-würfeln-Aktionen helfen bei Pech, und am Ende zählt besonders euer schwächster Bereich."
   },
   {
    "id": 244522,
@@ -2500,7 +3237,14 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__itemrep@2x/img/bzdb5VmENNx4IspduKOAbrAQlZo=/fit-in/492x600/filters:strip_icc()/pic8014078.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Schwächste Wertung zählt",
+    "Ankreuzen/Schreiben",
+    "Neu würfeln & festlegen"
+   ],
+   "mechText": "Gewählte Würfel kreuzt ihr in Farbbereichen an, die Würfel unter eurem Wert gehen an die Mitspieler; gewertet wird am Ende besonders euer schwächster Bereich."
   },
   {
    "id": 329839,
@@ -2529,7 +3273,11 @@
    "edition": "Deutsch (Repos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/8oipK9-ivkn53h7L5U2Yfg__itemrep@2x/img/j2CdYjTUTcnPLZ8ApldgPz6vWR4=/fit-in/492x600/filters:strip_icc()/pic6588069.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation"
+   ],
+   "mechText": "Kooperativ mit eingeschränkter Kommunikation: Jeder schreibt still Hinweise, die anderen müssen die Karten zuordnen."
   },
   {
    "id": 257527,
@@ -2560,7 +3308,13 @@
    "edition": "Deutsch (CGE)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/aU1dLvPuTgGY0NsFajD9HQ__itemrep@2x/img/aDa-pvEj213zyP8mZ6YMXv17ftM=/fit-in/492x600/filters:strip_icc()/pic4327157.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Modularer Spielplan",
+    "Teams"
+   ],
+   "mechText": "Ein Teamratespiel mit eingeschränkter Kommunikation: Die Gegner bestimmen, welche Wörter verboten sind."
   },
   {
    "id": 231962,
@@ -2589,7 +3343,12 @@
    "edition": "Deutsch (Ravensburger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/MvqWTmPcCkyeZQdoc1hGLg__itemrep@2x/img/Nw5H-y-j6m9o3PEeEontmpxxlVQ=/fit-in/492x600/filters:strip_icc()/pic5663946.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gleichzeitige Aktionswahl",
+    "Wörter bilden"
+   ],
+   "mechText": "Mechanisch ein Wortbildungsspiel: Alle bilden gleichzeitig Fantasiewörter aus ihren Buchstaben, dann wird zugeordnet."
   },
   {
    "id": 254640,
@@ -2624,7 +3383,13 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/74haNunMBn85beBi-yIKwA__itemrep@2x/img/_YnnbMx98OBEUCz7tq4aKts3-rg=/fit-in/492x600/filters:strip_icc()/pic8669313.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Deduktion",
+    "Ankreuzen/Schreiben"
+   ],
+   "mechText": "Kooperativ mit eingeschränkter Kommunikation: Alle schreiben gleichzeitig einen Hinweis, doppelte fallen weg."
   },
   {
    "id": 173346,
@@ -2654,7 +3419,19 @@
    "edition": "Deutsch (Repos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/zdagMskTF7wJBPjX74XsRw__itemrep@2x/img/MfMm8FX7KX0xxieQowGXpPfJlh4=/fit-in/492x600/filters:strip_icc()/pic2576399.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Einkommen",
+    "Kombinationen auslegen",
+    "Modularer Spielplan",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Sets sammeln",
+    "Technologieleisten",
+    "Leisten",
+    "Tauziehen"
+   ],
+   "mechText": "Ihr nehmt Karten offen aus einer Pyramidenauslage (Open Drafting), sammelt Wissenschaftssymbole als Sets und schiebt einen Konfliktstein im Tauziehen über die Militärleiste."
   },
   {
    "id": 312484,
@@ -2689,7 +3466,20 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/6GqH14TJJhza86BX5HCLEQ__itemrep@2x/img/hX4PzEbU71mE4VPlo3l-mLFC2W0=/fit-in/492x600/filters:strip_icc()/pic5674958.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Aufträge",
+    "Deck-/Beutelbau",
+    "Verzögerter Kauf",
+    "Handmanagement",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Bewegung kostet Ressourcen",
+    "Leisten",
+    "Worker Placement"
+   ],
+   "mechText": "Eine Verbindung aus Deckbau und Worker Placement: Karten bringen Ressourcen und Bewegung, Arbeiter erkunden neue Orte, eine Forschungsleiste läuft nebenher."
   },
   {
    "id": 391163,
@@ -2732,7 +3522,16 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/08bC8NviSTNc4Zvur4pueA__itemrep@2x/img/bfBHWEE4iEFwIlKUQbkut4izu4M=/fit-in/492x600/filters:strip_icc()/pic7578350.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Übereinanderlegen",
+    "Kombinationen auslegen",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit Mehrzweckkarten: Jede Karte ist Baum oder Bewohner und wird an Bäumen angelegt, die Wertung lebt von Sets und Kombinationen."
   },
   {
    "id": 438402,
@@ -2762,7 +3561,15 @@
    "edition": "Deutsch (Lookout) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/OJoqz6Yzq1sUMxMQRyBPhA__itemrep@2x/img/AlR2KxyTJb3UgUsyIjFW_HL7ifQ=/fit-in/492x600/filters:strip_icc()/pic9821868.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Übereinanderlegen",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit Mehrzweckkarten: Jede Karte ist Baum oder Bewohner und wird an Bäumen angelegt, die Wertung lebt von Sets und Kombinationen."
   },
   {
    "id": 170416,
@@ -2792,7 +3599,23 @@
    "edition": "Deutsch (Leder Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/CeXtELC0X1xjwuend_7pTg__itemrep@2x/img/s_aDRQt37lGAdrQnLoMobzRRZ_c=/fit-in/492x600/filters:strip_icc()/pic2962290.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Würfeln",
+    "Bewegung im Raster",
+    "Handmanagement",
+    "Sichtlinie",
+    "Modularer Spielplan",
+    "Aufnehmen & Ausliefern",
+    "Figuren als Spielplan",
+    "Rollenspiel-Elemente",
+    "Verdeckte Planung",
+    "Ärgern (Take That)",
+    "Plättchen legen",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Asymmetrisch durch und durch: Jede Rolle verfolgt eigene Ziele, und die Höhle entsteht während des Spiels aus Plättchen."
   },
   {
    "id": 244521,
@@ -2820,7 +3643,17 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/B1bLRWzTASZ-xx9NoAE79A__itemrep@2x/img/c7pCgJKI_O0UOz1_lM49Z7N_rxw=/fit-in/492x600/filters:strip_icc()/pic8780293.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Verzögerter Kauf",
+    "Würfeln",
+    "Würfelsymbole",
+    "Push your Luck",
+    "Gleichzeitige Aktionswahl",
+    "Leisten"
+   ],
+   "mechText": "Alle ziehen gleichzeitig aus dem eigenen Beutel und entscheiden selbst, wann sie aufhören; zwischen den Runden kauft ihr bessere Zutaten nach."
   },
   {
    "id": 328479,
@@ -2850,7 +3683,15 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/fPhdfZX9UTLr4-SVgK0zoQ__itemrep@2x/img/kiV6QoOhk-ae2Nv28OTpWQywbUg=/fit-in/492x600/filters:strip_icc()/pic5899025.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Push your Luck",
+    "Wettlauf",
+    "Gleichzeitige Aktionswahl",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch ein Deckbau mit Push your Luck: Ihr deckt Tierkarten auf, bis drei Einsamkeitssymbole erscheinen oder ihr freiwillig aufhört, alle spielen dabei gleichzeitig."
   },
   {
    "id": 368058,
@@ -2879,7 +3720,14 @@
    "edition": "Deutsch (Skellig Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/6irYLjUf_o0rK7E_4qI-gw__itemrep@2x/img/VDYAHaQAAjgwL_Nrl9KMKVp0FcQ=/fit-in/492x600/filters:strip_icc()/pic6990829.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Bewegung im Raster",
+    "Modularer Spielplan",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Mechanisch ein Gebietskontrollspiel: Ihr bewegt Wölfe im Raster, indem ihr Geländeplättchen umdreht, und kämpft um Mehrheiten in den Regionen."
   },
   {
    "id": 370591,
@@ -2909,7 +3757,15 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Nqw3SzV4JDd64lcDgytPEg__itemrep@2x/img/5V-CQwWFOf9zQJODWdYxQ36qZHE=/fit-in/492x600/filters:strip_icc()/pic7227691.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Szenarien/Kampagne",
+    "Plättchen legen"
+   ],
+   "mechText": "Kooperatives Plättchenlegen mit wachsendem Spielplan: Ihr erfüllt gemeinsam Aufträge auf den Landschaftsplättchen und schaltet über eine Kampagne Neues frei."
   },
   {
    "id": 342942,
@@ -2943,7 +3799,23 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__itemrep@2x/img/Pr8zSaMINlALYjR0agud0_EFESs=/fit-in/492x600/filters:strip_icc()/pic6293412.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Aufträge",
+    "Verfallende Aktionen",
+    "Flächen füllen",
+    "Handmanagement",
+    "Einkommen",
+    "Liegengebliebenes wird wertvoller",
+    "Offener Draft",
+    "Wettlauf",
+    "Sets sammeln",
+    "Plättchen legen",
+    "Leisten",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Fünf Aktionskarten werden umso stärker, je länger ihr sie liegen lasst; damit füllt ihr euren Zoo-Plan mit Gehegeplättchen, spielt Karten aus einer offenen Auslage und erfüllt Aufträge."
   },
   {
    "id": 251247,
@@ -2973,7 +3845,15 @@
    "edition": "Deutsch (Feuerland)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/jEPmWvvYpqkWrKOzqIHFsg__itemrep@2x/img/aS773dDJTpgmO9UxQF-emlZpBeI=/fit-in/492x600/filters:strip_icc()/pic4336469.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aufträge",
+    "Einkommen",
+    "Netz- und Routenbau",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker Placement mit Aufträgen: Ihr baut Dämme und Leitungen und nutzt asymmetrische Firmenfähigkeiten."
   },
   {
    "id": 319910,
@@ -3003,7 +3883,17 @@
    "edition": "Deutsch (Wyrmgold)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/UReUHUg3rKE0JkB2InwMfg__itemrep@2x/img/KJNWk2oOCtLDUAC6MSEx3oXrAu8=/fit-in/492x600/filters:strip_icc()/pic8063277.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Mehrheiten (Area Control)",
+    "Deck zusammenstellen",
+    "Deduktion",
+    "Handmanagement",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Asymmetrische Deduktion mit Handkarten: Die Hexe setzt Aktionen über Worker Placement um, der Jäger schließt aus Indizien, wer sie ist."
   },
   {
    "id": 360692,
@@ -3032,7 +3922,14 @@
    "edition": "Deutsch - Deluxe-Ausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/TEx3V_COEF6Vik8y3Ax3hA__itemrep@2x/img/dpvCYV-gVNxdwNbbhFmi2AB7NhA=/fit-in/492x600/filters:strip_icc()/pic6810993.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Gleichzeitige Aktionswahl",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Worker Placement mit gleichzeitiger Aktionswahl: Alle wählen verdeckt, wohin ihre verschiedenen Hexen gehen."
   },
   {
    "id": 266192,
@@ -3071,7 +3968,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/yLZJCVLlIx4c7eJEWUNJ7w__itemrep@2x/img/veohwKEtFpERbDq7xGMggHqLKX8=/fit-in/492x600/filters:strip_icc()/pic4458123.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Programmierte Aktionen",
+    "Würfeln",
+    "Handmanagement",
+    "Offener Draft",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch spielt ihr Vögel aus der Hand in drei Lebensraumreihen; nutzt ihr eine Reihe, werden ihre Vögel nacheinander ausgelöst, Futter kommt aus dem Würfelturm, Sets und Zielwertungen bringen Punkte."
   },
   {
    "id": 266304,
@@ -3101,7 +4006,16 @@
    "edition": "Deutsch (Hub Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/cZCahfLC3nxVbFirEnrD5A__itemrep@2x/img/vX2BUV1iFocDl9Z0bap48r8ZYdo=/fit-in/492x600/filters:strip_icc()/pic4563288.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Modularer Spielplan",
+    "Echtzeit",
+    "Sets sammeln",
+    "Stapeln & Balancieren",
+    "Plättchen legen"
+   ],
+   "mechText": "Ein Stapelspiel in Echtzeit: Ihr baut nach Bauplänen und kämpft um Mehrheiten bei Gebäudetypen."
   },
   {
    "id": 264055,
@@ -3131,7 +4045,15 @@
    "edition": "Englisch (Ankama)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/JahbLRZ_jEe8P8gisXUtJw__itemrep@2x/img/t3mMf2gcz1j6PDIZzdqEUL6BQNs=/fit-in/492x600/filters:strip_icc()/pic4447676.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Karten-Draft",
+    "Würfeln",
+    "Würfelsymbole",
+    "Sets sammeln",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Kern ist ein Karten-Draft mit Figuren: Ihr wählt gleichzeitig einen Dino aus der Hand und gebt den Rest weiter, ein Würfel schränkt die Platzierung ein."
   },
   {
    "id": 246784,
@@ -3159,7 +4081,15 @@
    "edition": "Deutsch (Skellig Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/qrPLpAnhFgc470ZRuXlvbg__itemrep@2x/img/w2HYpSCAGm0fdyH5QXxe0L6EGdY=/fit-in/492x600/filters:strip_icc()/pic4037705.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Schlussfolgern",
+    "Modularer Spielplan",
+    "Muster erkennen",
+    "Wettlauf"
+   ],
+   "mechText": "Reine Deduktion: Aus Ja/Nein-Antworten der anderen schließt ihr auf ihre geheimen Hinweise und kommt so dem einzigen passenden Feld auf der Spur."
   },
   {
    "id": 247763,
@@ -3189,7 +4119,14 @@
    "edition": "Deutsch (Delicious Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/PwOwTVHovJAUQgghnGqCOg__itemrep/img/CHpbozXB266LtImU0nze5uXJ-HI=/fit-in/246x300/filters:strip_icc()/pic4837710.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Einkommen",
+    "Netz- und Routenbau",
+    "Worker Placement"
+   ],
+   "mechText": "Ein Worker Placement mit farbigen Karten: Nur passende Farben lösen Bonusaktionen aus, und ihr baut ein Netz aus Kuppeln und Tunneln."
   },
   {
    "id": 295947,
@@ -3223,7 +4160,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/MjeJZfulbsM1DSV3DrGJYA__itemrep@2x/img/jluk2bo_VuQ6kgX2bH9gFI9j0AM=/fit-in/492x600/filters:strip_icc()/pic5100691.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Kettenreaktionen",
+    "Sichtlinie",
+    "Offener Draft",
+    "Muster bilden",
+    "Plättchen legen"
+   ],
+   "mechText": "Kern ist offenes Drafting von Plättchen-Tier-Paaren: Ihr legt Landschaften an und ordnet die Tiere in Mustern an, die jede Tierart unterschiedlich wertet."
   },
   {
    "id": 38713,
@@ -3253,7 +4198,14 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/vGuFv3zZz486JWRBHpnwTw__itemrep@2x/img/6NjSYt_CmjBLrdbH7ucsNuHNDjU=/fit-in/492x600/filters:strip_icc()/pic393663.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Darstellen",
+    "Eingeschränkte Kommunikation",
+    "Gedächtnis",
+    "Teams"
+   ],
+   "mechText": "Ein Team- und Darstellungsspiel: Ihr erklärt, umschreibt mit einem Wort und stellt pantomimisch dar."
   },
   {
    "id": 135779,
@@ -3283,7 +4235,13 @@
    "edition": "Englisch (Oink Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/5Q5YHxJeVp6PAhfv5Ct0-g__itemrep@2x/img/lFzbHrftKVGhLZ6HH_WerdmYFzY=/fit-in/492x600/filters:strip_icc()/pic3678404.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Zeichnen",
+    "Versteckte Rollen",
+    "Hinweise geben"
+   ],
+   "mechText": "Ein Zeichen- und Bluffspiel mit versteckter Rolle: Jeder setzt nur einen Strich, und die Hinweise müssen genau genug für die Mitwisser, aber vage genug gegen den Fälscher sein."
   },
   {
    "id": 32441,
@@ -3312,7 +4270,12 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/YP3pi215dwdkNt10WX4RHA__itemrep@2x/img/2HCPi2_hq5q3rlEj0fLjZACVwKE=/fit-in/492x600/filters:strip_icc()/pic646758.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Neben dem Quiz gibt es einen taktischen Teil: Ihr verteilt eure Kategorien gleichzeitig auf Punktwerte und setzt Spielsteine ein, um fremde Fragen zu stehlen."
   },
   {
    "id": 171233,
@@ -3341,7 +4304,14 @@
    "edition": "Deutsch (Heidelberger/iello)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/-LL30JqMelQiFx51xjzIVg__itemrep@2x/img/NQiAerzbqlGxeDuqBdjZ4c405BI=/fit-in/492x600/filters:strip_icc()/pic2750172.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Handmanagement",
+    "Ausscheiden",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativer Deckbau mit individuellen Fähigkeiten: Ihr kauft Zauberkarten, spielt sie gemeinsam gegen Monster aus und müsst Wahnsinnskarten im Deck in Schach halten."
   },
   {
    "id": 206915,
@@ -3372,7 +4342,13 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/ClTSck2VjriYWdVDv4FKNQ__itemrep@2x/img/mxJCmFFV_cBmTUrTnEvbtkNxZ_8=/fit-in/492x600/filters:strip_icc()/pic3141267.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteckte Rollen",
+    "Teams",
+    "Verräter"
+   ],
+   "mechText": "Social Deduction mit versteckten Rollen in zwei Teams: Ihr öffnet Türen und rätselt, wer lügt."
   },
   {
    "id": 246761,
@@ -3400,7 +4376,12 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/HbDx3mCSSnO6XIRhwV3uLg__itemrep@2x/img/v-Dd42ZgCuFokzrOrVkqji0pAaw=/fit-in/492x600/filters:strip_icc()/pic3989425.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Offener Draft"
+   ],
+   "mechText": "Kooperativ mit eingeschränkter Kommunikation: Ihr legt Karten nach Farbe oder Zahl ab und erfüllt gemeinsame Aufträge."
   },
   {
    "id": 15818,
@@ -3429,7 +4410,14 @@
    "edition": "mehrsprachig (Zoch)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/gWIFE9exHsFPBwTlja41Yg__itemrep@2x/img/TkuLa9hDSNcVJIoiKNInZMWLK2k=/fit-in/492x600/filters:strip_icc()/pic2345051.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Push your Luck",
+    "Neu würfeln & festlegen",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Würfeln mit Push your Luck: Ihr legt Würfel nach Symbolen fest und würfelt weiter, bis ihr einen Wurm ergattert oder alles verliert."
   },
   {
    "id": 225167,
@@ -3460,7 +4448,16 @@
    "edition": "Englisch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/3vOdrN4dDxNP7gjZgoWGdQ__itemrep@2x/img/8_OWoOsZiStJ-FZ2y15t2Gh_H3w=/fit-in/492x600/filters:strip_icc()/pic3662950.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Versteckte Rollen",
+    "Ärgern (Take That)",
+    "Teams",
+    "Verräter",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Social Deduction mit Teams und versteckten Rollen: Ihr bluffed, überprüft andere und zieht Waffen, jede Rolle hat eigene Fähigkeiten."
   },
   {
    "id": 284083,
@@ -3490,7 +4487,14 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/98LnQShydr11OBKS46xY-Q__itemrep@2x/img/1ZTS88m5qgAXS-EN3F_4e07zwEc=/fit-in/492x600/filters:strip_icc()/pic5687013.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Deduktion",
+    "Szenarien/Kampagne",
+    "Stichspiel"
+   ],
+   "mechText": "Ein kooperatives Stichspiel mit eingeschränkter Kommunikation: Pro Mission muss jeder bestimmte Karten in Stichen holen, Absprachen sind kaum erlaubt."
   },
   {
    "id": 324856,
@@ -3520,7 +4524,14 @@
    "edition": "Deutsch (Kosmos) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/VuBqZ1sMaDAVVHF_OEJP4g__itemrep@2x/img/UWb0vhCXqH3MPIp3F7oHtcinDys=/fit-in/492x600/filters:strip_icc()/pic5988903.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Deduktion",
+    "Szenarien/Kampagne",
+    "Stichspiel"
+   ],
+   "mechText": "Ein kooperatives Stichspiel mit eingeschränkter Kommunikation: Ihr dürft nur je eine Karte zeigen und müsst daraus ableiten, wer welche Stiche gewinnt."
   },
   {
    "id": 133835,
@@ -3550,7 +4561,13 @@
    "edition": "Deutsch (Spielpunk)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/GU7iSPha5OebxV3eIPtSWA__itemrep@2x/img/QB6ykT7OB28L8AL4MXtmjH4x0_8=/fit-in/492x600/filters:strip_icc()/pic3235557.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Gleichzeitige Aktionswahl",
+    "Verräter"
+   ],
+   "mechText": "Mechanisch gleichzeitige Kartenwahl mit Verräterelement: Ihr arbeitet gemeinsam gegen den Kaiser, aber nur eine Fraktion gewinnt."
   },
   {
    "id": 41114,
@@ -3581,7 +4598,17 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__itemrep@2x/img/5qEOS48H-iQzqqK5NUv4Up90gvs=/fit-in/492x600/filters:strip_icc()/pic2576459.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteckte Rollen",
+    "Gedächtnis",
+    "Rollen mit ungleichem Wissen",
+    "Gleichzeitige Aktionswahl",
+    "Teams",
+    "Verräter",
+    "Abstimmen"
+   ],
+   "mechText": "Social Deduction mit Teams und versteckten Rollen: Ihr stimmt über Missionsteams ab, und die Spione spielen gleichzeitig und verdeckt Sabotagekarten."
   },
   {
    "id": 358690,
@@ -3609,7 +4636,14 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__itemrep@2x/img/NX4pYYd47fb1p3u_VwDSR7_8NWg=/fit-in/492x600/filters:strip_icc()/pic6811649.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Push your Luck",
+    "Sets sammeln",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Ein Kartenspiel mit Push your Luck und Ärgerfaktor: Die Kartenrückseite verrät mögliche Farben, ihr entscheidet zwischen Klauen und Punkten."
   },
   {
    "id": 11971,
@@ -3639,7 +4673,12 @@
    "edition": "Deutsch (Drei Magier)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/lHadyVLPUQfNz_qV6MMp_Q__itemrep@2x/img/mSYE6mW7amyka11XYBx-i5aGig8=/fit-in/492x600/filters:strip_icc()/pic3218988.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Sets sammeln"
+   ],
+   "mechText": "Reines Bluffen: Ihr gebt Karten verdeckt weiter und behauptet, was sie sind, wer vier gleiche hat, verliert."
   },
   {
    "id": 105593,
@@ -3668,7 +4707,11 @@
    "edition": "Deutsch (Drei Magier)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/7w7ht4bmAnu0j-_qgcYPiQ__itemrep/img/71EZtVqWgq4ANjnWMB43jhOTh9w=/fit-in/246x300/filters:strip_icc()/pic2220182.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement"
+   ],
+   "mechText": "Ein Handmanagement-Spiel mit Schummeln: Ihr spielt Karten passend aus und versucht nebenbei, unbemerkt Karten loszuwerden."
   },
   {
    "id": 131357,
@@ -3698,7 +4741,16 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/MWhSY_GOe2-bmlQ2rntSVg__itemrep/img/QRw3T5XGsrRs-QKCSpzwE7nFqOg=/fit-in/246x300/filters:strip_icc()/pic2016054.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Versteckte Rollen",
+    "Gedächtnis",
+    "Ausscheiden",
+    "Ärgern (Take That)",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Reines Bluffspiel mit versteckten Rollen: Jede Aktion darf angezweifelt werden, und ihr müsst euch merken, wer welche Rolle schon abgelegt hat."
   },
   {
    "id": 223040,
@@ -3727,7 +4779,13 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__itemrep@2x/img/LCV8H8WhWlVxu6YmZiPGLgaeL2c=/fit-in/492x600/filters:strip_icc()/pic6177962.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Offener Draft",
+    "Sets sammeln"
+   ],
+   "mechText": "Reines Handmanagement mit Sets: Ihr zieht aus Stapel oder Ablage und behaltet die sieben Karten, die sich am besten verstärken."
   },
   {
    "id": 274960,
@@ -3755,7 +4813,13 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Xy0W9NtEpX0EVjwgxO3IEA__itemrep@2x/img/51lebiJMRLmlkof17nSVgDjA_q8=/fit-in/492x600/filters:strip_icc()/pic4621571.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aufträge",
+    "Offener Draft",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch Set Collection aus einer offenen Auslage: Jede Karte ist Gemüse oder Wertungsauftrag, beide Seiten konkurrieren."
   },
   {
    "id": 235902,
@@ -3784,7 +4848,12 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/-h3cZuyXOYWYZOXB16YgQQ__itemrep@2x/img/G4cUd1pB5PqNQKjEKpgEVdpRzmg=/fit-in/492x600/filters:strip_icc()/pic3870918.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Offener Draft"
+   ],
+   "mechText": "Mechanisch offenes Drafting: Ihr nehmt Karten aus der Prärie in eure Auslage und baut so euren Stamm auf."
   },
   {
    "id": 385761,
@@ -3814,7 +4883,16 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/u1cwi9BWSKsPxSkVO0BzbA__itemrep@2x/img/VV2_TwOzKj4Cy0v_y7TH6PwzDPs=/fit-in/492x600/filters:strip_icc()/pic7570101.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bieten mit Einschränkung",
+    "Handmanagement",
+    "Offener Draft",
+    "Bieten um Zugreihenfolge",
+    "Sets sammeln",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Gleichzeitige Kartenwahl mit Zugreihenfolge per Kartenwert: Wer die niedrigere Zahl spielt, wählt zuerst aus der offenen Auslage."
   },
   {
    "id": 257,
@@ -3843,7 +4921,14 @@
    "edition": "Deutsch (Truant) - Deluxe-Jubiläumsausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/HzSvdAtAiktVmdTfDEIayA__itemrep@2x/img/-pprf3PSBVIs0zDAiqRW8BtPCkg=/fit-in/492x600/filters:strip_icc()/pic2923257.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Sichtlinie",
+    "Offener Draft",
+    "Bewegung von Ort zu Ort"
+   ],
+   "mechText": "Mechanisch ein Bewegungsspiel mit Sichtlinien: Ihr bewegt euch von Raum zu Raum und dürft nur zuschlagen, wenn euch niemand sieht."
   },
   {
    "id": 120,
@@ -3871,7 +4956,13 @@
    "edition": "Deutsch (FX Schmid)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/hOby2j2vNp7CJSySwmczyA__itemrep@2x/img/SW7m5k9-cs7KYFYxwFicJssf9tM=/fit-in/492x600/filters:strip_icc()/pic38466.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Schere-Stein-Papier",
+    "Sets sammeln",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Kern ist gleichzeitige Aktionswahl nach dem Schere-Stein-Papier-Prinzip: Alle wählen verdeckt einen Ort, und wer die Absichten der anderen errät, sammelt seine Sets."
   },
   {
    "id": 238094,
@@ -3900,7 +4991,14 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/qHb8IOtYgYzV59dlEB7RAA__itemrep@2x/img/jddVRyKW5nIa8d4hk7LyzQgvXro=/fit-in/492x600/filters:strip_icc()/pic8648824.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Befehlskarten",
+    "Ankreuzen/Schreiben",
+    "Echtzeit",
+    "Erzählen"
+   ],
+   "mechText": "Ein kooperatives Zeichen- und Schreibspiel in Echtzeit: Ihr wechselt zwischen Schreiben und Zeichnen und gebt die Blöcke weiter."
   },
   {
    "id": 136991,
@@ -3935,7 +5033,13 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/iIIGoA267xJDn3RuOfXBeQ__itemrep@2x/img/A9m4OoXdLTrvgAgTKbKynOIciiQ=/fit-in/492x600/filters:strip_icc()/pic3043308.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Übereinanderlegen",
+    "Linien zeichnen",
+    "Mehrere Spielpläne"
+   ],
+   "mechText": "Ihr zeichnet Linien auf Folien, die erst danach über den Spielplan gelegt werden, gezielte Schätzung entscheidet."
   },
   {
    "id": 209778,
@@ -3965,7 +5069,17 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/NVsxRYyE_vIBzObK72maCQ__itemrep@2x/img/BhWG4pIaDlR005yeXUjxNUnsU9k=/fit-in/492x600/filters:strip_icc()/pic9402780.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Bewegung im Raster",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Echtzeit",
+    "Szenarien/Kampagne",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Kooperativ in Echtzeit mit eingeschränkter Kommunikation: Jeder darf die Figuren nur in eine bestimmte Richtung bewegen, und ihr müsst ohne Sprechen zusammenarbeiten."
   },
   {
    "id": 217861,
@@ -3999,7 +5113,14 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/V62ulI0ifY0LIGocVuKCIQ__itemrep@2x/img/MyyXf1r0XY_4iSD7PRcRpmyhv4Y=/fit-in/492x600/filters:strip_icc()/pic4043983.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Karten-Draft",
+    "Handmanagement",
+    "Verdeckte Planung",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Mechanisch ein Karten-Draft mit verdeckter Planung: Alle wählen gleichzeitig Einheiten aus den weitergereichten Karten und legen sie geheim aus."
   },
   {
    "id": 71021,
@@ -4028,7 +5149,14 @@
    "edition": "Deutsch (Schmidt)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/uTx4IxFHBHWHd5E7UU3cww__itemrep@2x/img/1B8bOgksoW_jYBgS4MMW-5u94mU=/fit-in/492x600/filters:strip_icc()/pic1048340.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Handmanagement",
+    "Kombinationen auslegen",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit Mehrzweckkarten: Jede Karte ist entweder eine neue Art oder eine Eigenschaft, mit denen ihr euch gegenseitig angreift und schützt."
   },
   {
    "id": 166384,
@@ -4058,7 +5186,18 @@
    "edition": "Deutsch (Piatnik)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Ehx72XRdSeQHISVXcZVnHg__itemrep@2x/img/HlnXRv8NnxohDUCpKAT26avDMCg=/fit-in/492x600/filters:strip_icc()/pic2453926.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Darstellen",
+    "Eingeschränkte Kommunikation",
+    "Gedächtnis",
+    "Rollenspiel-Elemente",
+    "Rollen mit ungleichem Wissen",
+    "Hinweise geben",
+    "Verräter",
+    "Abstimmen"
+   ],
+   "mechText": "Mechanisch Social Deduction mit ungleichem Wissen: Durch gezielte Fragen und Antworten versucht ihr den Spion zu entlarven, am Ende wird abgestimmt."
   },
   {
    "id": 155362,
@@ -4093,7 +5232,15 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/b4qSA5fvVJe9QQOKPCMoNA__itemrep@2x/img/XxyPICM2Nc56B9775dmm2LiWy1Y=/fit-in/492x600/filters:strip_icc()/pic2907864.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Offener Draft",
+    "Ausscheiden",
+    "Gleichzeitige Aktionswahl",
+    "Ärgern (Take That)",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Gleichzeitige Aktionswahl mit Bluff: Alle laden verdeckt Patrone oder Fehlschuss, zielen gleichzeitig und dürfen dann noch kneifen, danach wird offen gedraftet."
   },
   {
    "id": 178900,
@@ -4124,7 +5271,15 @@
    "edition": "Deutsch (CGE/Heidelberger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/nC6ifPCDnAItwoKSKXVrnw__itemrep@2x/img/aunQPNKfQbrb3ok4ayEhC4osqkc=/fit-in/492x600/filters:strip_icc()/pic8907965.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Deduktion",
+    "Gedächtnis",
+    "Wettlauf",
+    "Teams"
+   ],
+   "mechText": "Mechanisch ein Teamratespiel mit eingeschränkter Kommunikation: Ein Ein-Wort-Hinweis plus Zahl, die anderen erschließen daraus die richtigen Begriffe."
   },
   {
    "id": 224037,
@@ -4154,7 +5309,12 @@
    "edition": "Deutsch (CGE)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/VG31TvBpKngZ8ztV-N4Dcg__itemrep@2x/img/gH053_0BOdX8ts2eOc9gtczzEJo=/fit-in/492x600/filters:strip_icc()/pic8911183.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Gedächtnis"
+   ],
+   "mechText": "Kooperative Deduktion mit eingeschränkter Kommunikation: Beide sehen unterschiedliche Lösungskarten und müssen sich mit Ein-Wort-Hinweisen gegenseitig lotsen."
   },
   {
    "id": 313262,
@@ -4185,7 +5345,16 @@
    "edition": "Englisch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/BNmYPPip0PZBPx9qJCEUxA__itemrep@2x/img/iVJhA0RgVqTIZkOuOmEi0b4Egv4=/fit-in/492x600/filters:strip_icc()/pic6021323.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Handmanagement",
+    "Versteckte Rollen",
+    "Teams",
+    "Leisten",
+    "Stichspiel"
+   ],
+   "mechText": "Ein Stichspiel mit versteckten Teams: Wer welche Seite vertritt, muss per Deduktion aus den gespielten Karten erschlossen werden."
   },
   {
    "id": 320718,
@@ -4215,7 +5384,19 @@
    "edition": "Deutsch (Board Game Circus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/vDu0Zb4ooGEOF29ZaRQ3EQ__itemrep@2x/img/_o1zxSLtTblEt9r1IOeECyM-i4I=/fit-in/492x600/filters:strip_icc()/pic5845169.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Deduktion",
+    "Handmanagement",
+    "Versteckte Rollen",
+    "Offener Draft",
+    "Verdeckte Planung",
+    "Ärgern (Take That)",
+    "Leisten",
+    "Tauziehen"
+   ],
+   "mechText": "Bluff und Handkarten: Ihr spielt Karten, die zwei Leisten verschieben, und euer verdeckter Anführer bestimmt, welches Ergebnis euch gewinnen lässt."
   },
   {
    "id": 156878,
@@ -4244,7 +5425,12 @@
    "edition": "sprachneutral (Game Factory)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/fuynmsKos_9rfemM7ydCxA__itemrep@2x/img/zkbCkeFg4KHtJIIXCadFKMoOx_U=/fit-in/492x600/filters:strip_icc()/pic4061388.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Stapeln & Balancieren"
+   ],
+   "mechText": "Ein Stapelspiel mit Würfel: Der Würfel bestimmt, was ihr setzt, Geschick entscheidet."
   },
   {
    "id": 415036,
@@ -4274,7 +5460,12 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/TkTyTkM7vVMia8Igfdhdjg__itemrep@2x/img/Yj6yK2WXihmp31SLg-p1ix4cVIw=/fit-in/492x600/filters:strip_icc()/pic8043539.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Szenarien/Kampagne"
+   ],
+   "mechText": "Kooperative Deduktion in Fallszenarien: Ihr befragt Patienten, wählt Untersuchungen und schließt daraus auf die Diagnose."
   },
   {
    "id": 419293,
@@ -4304,7 +5495,12 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/IJ8Q9KXOGxhHaiHR9Kyhtw__itemrep@2x/img/MjtllChSrcAV0GCaSG76O8ljn4c=/fit-in/492x600/filters:strip_icc()/pic8313887.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deduktion",
+    "Szenarien/Kampagne"
+   ],
+   "mechText": "Kooperative Deduktion in Fallszenarien: Ihr befragt Patienten, wählt Untersuchungen und schließt daraus auf die Diagnose."
   },
   {
    "id": 299169,
@@ -4334,7 +5530,12 @@
    "edition": "mehrsprachig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/eLJJ7f5I106enEFkSfxmnQ__itemrep@2x/img/EBnzsdV1PpaxbVOzKYuzM-kmuBw=/fit-in/492x600/filters:strip_icc()/pic5181748.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Handmanagement"
+   ],
+   "mechText": "Reines Bluffen mit Handkarten: Ihr behauptet Gewürz und Wert, und andere können anzweifeln."
   },
   {
    "id": 402283,
@@ -4363,7 +5564,12 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/JK1HbIGtiVfsIbnw3Q543w__itemrep@2x/img/0pYzUMNB_aZ0CvwKecyxfzg7Lq8=/fit-in/492x600/filters:strip_icc()/pic8004908.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Sets sammeln",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Mechanisch ein Set-Collection-Spiel mit Ärgerfaktor: Jede Runde spielt ihr eine Karte an den Königinnentisch, eine zu euch und eine zu einem Mitspieler."
   },
   {
    "id": 271519,
@@ -4393,7 +5599,14 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/JuVtJCgUUf-wTjzUUXcAOw__itemrep@2x/img/qwn40rWlEaGs6k2_GeURaHIIFH4=/fit-in/492x600/filters:strip_icc()/pic4944962.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Karten-Draft",
+    "Muster bilden",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Ein Karten-Draft mit Plättchen: Ihr wählt Karten und gebt den Rest weiter, um euer Ökosystem-Raster zu bauen."
   },
   {
    "id": 277458,
@@ -4423,7 +5636,11 @@
    "edition": "sprachneutral - französische Ausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/emWxjnD9LSb6NSkX2h2p0w__itemrep@2x/img/4QOW-vzCjaWViE7tpH5GjsaB04o=/fit-in/492x600/filters:strip_icc()/pic9151948.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)"
+   ],
+   "mechText": "Ein Geschicklichkeitsspiel: Ihr legt Magnetsteine so, dass sie sich gegenseitig nicht anziehen."
   },
   {
    "id": 234260,
@@ -4453,7 +5670,12 @@
    "edition": "Deutsch (Edition Spielwiese/Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/pfEw73TNwLWHNKwssoI4mg__itemrep@2x/img/BFzzRx0frn-UG49XshOsIbD0pBg=/fit-in/492x600/filters:strip_icc()/pic7615075.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Ausscheiden",
+    "Gleichzeitige Aktionswahl"
+   ],
+   "mechText": "Gleichzeitige verdeckte Aktionswahl: Alle setzen zugleich ein Tier ein, dann wird aufgedeckt und ausgewertet."
   },
   {
    "id": 416851,
@@ -4482,7 +5704,13 @@
    "edition": "Deutsch (Kosmos)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/rGomBfj0FGrZM-w3h5HFWQ__itemrep@2x/img/jjp97z9cm3bbV1oaBcl65QJ8pTw=/fit-in/492x600/filters:strip_icc()/pic8250341.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Offener Draft",
+    "Sets sammeln",
+    "Plättchen legen"
+   ],
+   "mechText": "Offenes Drafting mit Münzen: Ihr kauft Karten aus zwei Auslagen in euer 3×3-Raster, und jede Karte wertet Sets und Nachbarschaften anders."
   },
   {
    "id": 196326,
@@ -4511,7 +5739,12 @@
    "edition": "Deutsch (Pegasus) - Big Box",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/40eKIHpHIDO6VBsZtHAXpA__itemrep/img/IcznG5pagi-Irx8K14A6hnFi3ug=/fit-in/246x300/filters:strip_icc()/pic3124998.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Ausscheiden"
+   ],
+   "mechText": "Ein Handmanagement-Spiel: Ihr habt nur eine Karte, zieht eine dazu und spielt eine davon aus, ihr Effekt gilt sofort."
   },
   {
    "id": 437,
@@ -4541,7 +5774,13 @@
    "edition": "Deutsch (Ravensburger)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/aO1Yr8UG_2EsWh3s2WoF4g__itemrep@2x/img/5HJuJ4doE5TUQzAv4Ux2gZt96cY=/fit-in/492x600/filters:strip_icc()/pic2888783.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Veränderlicher Spielplan",
+    "Modularer Spielplan",
+    "Bewegung von Ort zu Ort"
+   ],
+   "mechText": "Mechanisch ein Labyrinthspiel mit veränderlichem Spielplan: Ihr verschiebt Gänge, bevor ihr euch von Feld zu Feld bewegt."
   },
   {
    "id": 181,
@@ -4570,7 +5809,18 @@
    "edition": "Deutsch (Parker) - alte Ausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/Oem1TTtSgxOghRFCoyWRPw__itemrep@2x/img/ukgjDD8MPf6qub_hYYp4z3PTHlw=/fit-in/492x600/filters:strip_icc()/pic4916782.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Gebietsbewegung",
+    "Würfeln",
+    "Handmanagement",
+    "Einkommen",
+    "Ausscheiden",
+    "Bewegung von Ort zu Ort",
+    "Sets sammeln"
+   ],
+   "mechText": "Mechanisch ein Kriegsspiel mit Würfelkämpfen und Gebietsbewegung: Territorien und Kontinente bringen Verstärkung, Kartensets bringen Bonus-Truppen."
   },
   {
    "id": 17226,
@@ -4601,7 +5851,16 @@
    "edition": "Deutsch (Heidelberger) - 1. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/915Abv-1k4_f_-__SkXybg__itemrep@2x/img/4fuXsrLES3Qxs434bNgCMSW6Rtg=/fit-in/492x600/filters:strip_icc()/pic249300.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Bewegung im Raster",
+    "Modularer Spielplan",
+    "Rollenspiel-Elemente",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Ein Spieler gegen alle in Teams: Die Helden bewegen sich im Raster und würfeln im Kampf, der Overlord spielt Fallen- und Monsterkarten."
   },
   {
    "id": 320,
@@ -4629,7 +5888,13 @@
    "edition": "Deutsch (Spear) - Ausgabe 1988",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/mVmmntn2oQd0PfFrWBvwIQ__itemrep@2x/img/vcGsi6l6XMyjIGctlmK9TVd6pQQ=/fit-in/492x600/filters:strip_icc()/pic404651.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Wörter bilden",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch Wörter bilden mit Handsteinen auf einem Prämienraster."
   },
   {
    "id": 1406,
@@ -4657,7 +5922,19 @@
    "edition": "Deutsch - alte Ausgabe",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/9nGoBZ0MRbi6rdH47sj2Qg__itemrep@2x/img/Zz16xaNMWZagI4qS2JrJmCTVsow=/fit-in/492x600/filters:strip_icc()/pic5786795.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Würfeln",
+    "Einkommen",
+    "Kredite",
+    "Ausscheiden",
+    "Würfeln und ziehen",
+    "Sets sammeln",
+    "Leisten",
+    "Handeln"
+   ],
+   "mechText": "Würfeln und Ziehen mit Versteigerungen und Handel: Ihr kauft Straßen, sammelt Farbsets und nehmt notfalls Hypotheken auf."
   },
   {
    "id": 1111,
@@ -4688,7 +5965,12 @@
    "edition": "Deutsch - 3. Edition",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/TdOB9V-wTf0LenXk8QWo-A__itemrep@2x/img/HL-fbB54tu6F8zTzPeirD-MsGyg=/fit-in/492x600/filters:strip_icc()/pic8377520.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Teams"
+   ],
+   "mechText": "Ein Teamratespiel mit eingeschränkter Kommunikation: Verbotene Wörter machen das Erklären knifflig."
   },
   {
    "id": 177524,
@@ -4718,7 +6000,13 @@
    "edition": "Deutsch (Amigo)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/xVx8ex1fjO9C7W8rRvWdVQ__itemrep@2x/img/XkWCaOMb5VYyYk5Mo1eZPPM53Ps=/fit-in/492x600/filters:strip_icc()/pic3320017.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Schnippen",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Ein Schnippspiel: Ihr schnippt die Wackelpinguine durch Türen und um Kurven, Geschick entscheidet."
   },
   {
    "id": 244513,
@@ -4748,7 +6036,13 @@
    "edition": "Deutsch (Amigo)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/IgZB5TaWWO1QLHH5T00MYQ__itemrep/img/-Pf8G8HLAHgfdUkKefu3Lw0jmCY=/fit-in/246x300/filters:strip_icc()/pic3950733.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Gebietsbewegung",
+    "Schnippen",
+    "Ärgern (Take That)"
+   ],
+   "mechText": "Ein Schnippspiel: Ihr schnippt die Wackelpinguine durch Türen und um Kurven, Geschick entscheidet."
   },
   {
    "id": 260407,
@@ -4777,7 +6071,12 @@
    "edition": "Deutsch/Englisch (HYBR) - Kartenspiel mit App",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/PZt1wHdi7SE7izj9pNPErg__itemrep@2x/img/0940hnxu9OC9HBVRk2FygUk4akE=/fit-in/492x600/filters:strip_icc()/pic4790735.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Push your Luck"
+   ],
+   "mechText": "Kooperativ mit Push your Luck: Wie viele Zutaten ihr in den Topf werft, entscheidet über das Ergebnis."
   },
   {
    "id": 199792,
@@ -4816,7 +6115,16 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/fjE7V5LNq31yVEW_yuqI-Q__itemrep@2x/img/rCk5yWDLA7IBpIqBw8Sc0OOh7aE=/fit-in/492x600/filters:strip_icc()/pic3918905.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aufträge",
+    "Handmanagement",
+    "Einkommen",
+    "Offener Draft",
+    "Sets sammeln",
+    "Worker Placement"
+   ],
+   "mechText": "Kern ist Worker Placement plus Karten-Engine: Arbeiter holen Rohstoffe, mit denen ihr Karten aus Hand und offener Auslage in eure Stadt spielt."
   },
   {
    "id": 329500,
@@ -4850,7 +6158,18 @@
     }
    ],
    "image": "https://cf.geekdo-images.com/ufkAbhulnKJ7uDpi09TXOQ__itemrep@2x/img/eejJUi01WT-JZiV-B8XSr6j0BAE=/fit-in/492x600/filters:strip_icc()/pic7127448.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aufträge",
+    "Übereinanderlegen",
+    "Kombinationen auslegen",
+    "Offener Draft",
+    "Programmierte Bewegung",
+    "Rondell",
+    "Sets sammeln",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker-Placement-Spiel mit Rondell: Ihr deutet Träume, indem ihr Karten übereinanderlegt, erfüllt Aufträge von Patienten und plant Bewegungen im Voraus."
   },
   {
    "id": 366013,
@@ -4879,7 +6198,18 @@
    "edition": "Deutsch (Days of Wonder)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/-vOrd4bOspibyohYExLqWg__itemrep@2x/img/S1Vm6B8-yVTbjq6pOf091HNeKMg=/fit-in/492x600/filters:strip_icc()/pic6940449.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Handmanagement",
+    "Programmierte Bewegung",
+    "Push your Luck",
+    "Wettlauf",
+    "Simulation",
+    "Gleichzeitige Aktionswahl",
+    "Leisten"
+   ],
+   "mechText": "Mechanisch Deckbau und Push your Luck: Ihr wählt gleichzeitig einen Gang und spielt Karten, Überhitzung verstopft euer Deck."
   },
   {
    "id": 281549,
@@ -4909,7 +6239,19 @@
    "edition": "Deutsch (Studio Midhall)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/xBmc3a72EF_SnrvQzJNW9g__itemrep@2x/img/f4iBxaEhNNqZ2P1mlq1JuvGJ3Mk=/fit-in/492x600/filters:strip_icc()/pic9407649.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionen wählen",
+    "Karten-Draft",
+    "Handmanagement",
+    "Verdeckte Bewegung",
+    "Mehrzweckkarten",
+    "Bewegung von Ort zu Ort",
+    "Verdeckte Planung",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Asymmetrisch mit verdeckter Bewegung: Die Bestie plant geheim, die Jäger koordinieren sich per Karten-Draft und Mehrzweckkarten, um ihre Spur zu verfolgen."
   },
   {
    "id": 367966,
@@ -4928,18 +6270,29 @@
    "rating": 8.2,
    "weight": 2.94,
    "best": "3",
-   "coop": false,
+   "coop": true,
    "tags": [
     "Natur & Umwelt",
     "Erkundung",
     "Seefahrt"
    ],
-   "desc": "Ihr leitet Forschungsinstitute, erkundet die Weltmeere, gründet Stützpunkte und schützt Meeresregionen. Neben dem Wettstreit um Punkte müsst ihr gemeinsam dafür sorgen, dass der Ozean gesund bleibt – sonst verlieren alle.",
+   "desc": "Ihr leitet Forschungsinstitute, erkundet die Weltmeere, gründet Stützpunkte und schützt Meeresregionen. Gespielt wird wahlweise gegeneinander um Punkte oder kooperativ gegen gemeinsame Ziele – Kennerspiel des Jahres 2025.",
    "descLang": "de",
    "edition": "Deutsch (Frosted Games/Board Game Circus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/wIbevITv9W79ELP8rEZoKA__itemrep@2x/img/P37UZGkdxUihbzkwUh4ZoZbUxlA=/fit-in/492x600/filters:strip_icc()/pic6996584.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionspunkte",
+    "Aktionen zurückholen",
+    "Kettenreaktionen",
+    "Bewegung im Raster",
+    "Wachsender Spielplan",
+    "Modularer Spielplan",
+    "Szenarien/Kampagne",
+    "Technologieleisten"
+   ],
+   "mechText": "Mechanisch ein Aktionspunkte-Spiel mit Entwicklungsleisten: Spezialisten verbessern eure Aktionen, der Ozean wächst mit neuen Kacheln, und ihr spielt wahlweise gegeneinander oder kooperativ."
   },
   {
    "id": 397931,
@@ -4969,7 +6322,15 @@
    "edition": "Deutsch (Board Game Circus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/WUvpRzsNSZgq1gyvjiQcWw__itemrep@2x/img/QR0Qt7F8_nz0DokogydNkGQTLzE=/fit-in/492x600/filters:strip_icc()/pic8156363.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Würfeln",
+    "Markt",
+    "Push your Luck",
+    "Neu würfeln & festlegen",
+    "Sets sammeln"
+   ],
+   "mechText": "Kern ist Push your Luck mit Würfeln: Ihr würfelt, behaltet oder wiederholt Würfe, um Fische zu fangen, sammelt Sets und verkauft am Fischmarkt."
   },
   {
    "id": 400495,
@@ -4999,7 +6360,12 @@
    "edition": "Deutsch (Game Factory)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/oSfPNoH9s5wKpjBCRW3jPg__itemrep@2x/img/c_hZ6qlCYghecfPS_8fouYth-zo=/fit-in/492x600/filters:strip_icc()/pic9902268.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Ankreuzen/Schreiben",
+    "Muster bilden"
+   ],
+   "mechText": "Mechanisch ein Schreibspiel: Alle notieren gleichzeitig Begriffe, gewertet wird, wie viele Übereinstimmungen sich ergeben."
   },
   {
    "id": 291453,
@@ -5027,7 +6393,12 @@
    "edition": "mehrsprachig (Oink Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/cf0xxkevbwTGF3VUZymKjg__itemrep@2x/img/JomVCns_IU5hlP6teQ-J5JkxSYQ=/fit-in/492x600/filters:strip_icc()/pic6398727.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Höher spielen (Ladder Climbing)"
+   ],
+   "mechText": "Ein Ladder-Climbing-Kartenspiel: Ihr müsst die aktuelle Kombination überbieten oder eine Karte daraus in die Hand nehmen."
   },
   {
    "id": 171,
@@ -5055,7 +6426,13 @@
    "edition": "– - Holzkiste",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/0_RWFMNapgr5yCrdhvGi_Q__itemrep@2x/img/dF65ixtsL8DCBab1acUS71fBauo=/fit-in/492x600/filters:strip_icc()/pic8785991.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bewegung im Raster",
+    "Zugmuster",
+    "Schlagen"
+   ],
+   "mechText": "Rein abstrakt: Jede Figur hat ihr festes Zugmuster, geschlagen wird durch Besetzen des Feldes."
   },
   {
    "id": 1115,
@@ -5084,7 +6461,14 @@
    "edition": "– - Pokerset im Alukoffer",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/QhsvR9GY0LbTpj27fairWA__itemrep/img/IIsS7i2vl6oxHijl8GrGzIc7SHM=/fit-in/246x300/filters:strip_icc()/pic186610.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Versteigern",
+    "Bluffen & Wetten",
+    "Ausscheiden",
+    "Sets sammeln"
+   ],
+   "mechText": "Reines Bluffen und Wetten um den Einsatz, mit Kombinationen als Set Collection."
   },
   {
    "id": 258779,
@@ -5114,7 +6498,22 @@
    "edition": "Deutsch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/3HkjDovk8Yr2wMumcSUGog__itemrep@2x/img/b88bm2yO6lpzyMBed3xyOdTJQFA=/fit-in/492x600/filters:strip_icc()/pic4843622.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Flächen füllen",
+    "Bewegung im Raster",
+    "Geheime Siegpunkte",
+    "Wachsender Spielplan",
+    "Netz- und Routenbau",
+    "Offener Draft",
+    "Muster bilden",
+    "Rondell",
+    "Gleichzeitige Aktionswahl",
+    "Technologieleisten",
+    "Plättchen legen",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Ein Plättchenlegespiel mit gleichzeitigem Zug: Polyominos werden von einer drehbaren Scheibe gewählt, Ressourcenleisten bringen Fortschritt."
   },
   {
    "id": 417197,
@@ -5144,7 +6543,13 @@
    "edition": "Deutsch (Frosted Games)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/tyv6lPMlyU7YIUztlILQYQ__itemrep@2x/img/lQMHypGthw9PcbLsx2hiBK2n4V4=/fit-in/492x600/filters:strip_icc()/pic8587890.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Mehrheiten (Area Control)",
+    "Aufträge",
+    "Plättchen legen"
+   ],
+   "mechText": "Mechanisch ein Plättchenlegespiel mit Mehrheiten: Ihr legt Landschaftsplättchen und erfüllt Aufträge für Burgen und Siedlungen."
   },
   {
    "id": 413246,
@@ -5172,7 +6577,15 @@
    "edition": "Deutsch (Pegasus)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__itemrep@2x/img/A8_IHx1vZ0zRJVoFoKVorxp9IW0=/fit-in/492x600/filters:strip_icc()/pic8303080.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Eingeschränkte Kommunikation",
+    "Deduktion",
+    "Gedächtnis",
+    "Echtzeit",
+    "Szenarien/Kampagne"
+   ],
+   "mechText": "Kooperative Deduktion mit eingeschränkter Kommunikation: Aus den Hinweisen der anderen erschließt ihr, wo passende Drähte liegen, eine Mission nach der anderen."
   },
   {
    "id": 232414,
@@ -5202,7 +6615,16 @@
    "edition": "Deutsch (Schwerkraft)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/1J7_qmdohyypZNyvu8B45A__itemrep@2x/img/gLf1ixuYTBz_PNth5dm7u7UAxBk=/fit-in/492x600/filters:strip_icc()/pic4382323.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Geheime Siegpunkte",
+    "Mehrzweckkarten",
+    "Offener Draft",
+    "Ärgern (Take That)",
+    "Siegpunkte als Währung"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit Mehrzweckkarten: Arten werden aus der Hand gespielt und mit Eigenschaften ausgestattet, die Ozean-Auslage wird geteilt."
   },
   {
    "id": 380607,
@@ -5232,7 +6654,16 @@
    "edition": "Deutsch (Lookout) - eigenständig",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/X4KaD6ADLW1ohOznNay7xg__itemrep@2x/img/dgiABft6NzoSlzub4FVYh3HrAg8=/fit-in/492x600/filters:strip_icc()/pic7350809.png",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Deck-/Beutelbau",
+    "Handmanagement",
+    "Markt",
+    "Rondell",
+    "Sets sammeln",
+    "Leisten"
+   ],
+   "mechText": "Mechanisch eine Kombination aus Deckbau und Routenplanung: Auf dem Weg zum Hafen löst ihr Gebäudeaktionen aus und verbessert über einen Markt euer Deck."
   },
   {
    "id": 420805,
@@ -5262,7 +6693,14 @@
    "edition": "Deutsch (Feuerland)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/zyc92pV4Mn2G6HCegMGPWQ__itemrep@2x/img/Ar70XZC6WPxMmTUaEX6gVQEsmDI=/fit-in/492x600/filters:strip_icc()/pic8194217.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Wachsende Ressourcen",
+    "Sets sammeln",
+    "Plättchen legen",
+    "Worker Placement"
+   ],
+   "mechText": "Kern ist Worker Placement in wechselnden Dörfern: Spezialisten liefern Rohstoffe, die teils von selbst nachwachsen, und mit Landschaftsplättchen erweitert ihr eure Domäne."
   },
   {
    "id": 153938,
@@ -5292,7 +6730,14 @@
    "edition": "Deutsch/Englisch (eggertspiele/Pegasus) - 1. Edition (2014)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/jVr1bGBQpshqVPcwvZ7CPg__itemrep@2x/img/w27drRCmkwmd7HwgY0_NUXqubuQ=/fit-in/492x600/filters:strip_icc()/pic1918028.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Bluffen & Wetten",
+    "Würfeln",
+    "Würfeln und ziehen",
+    "Leisten"
+   ],
+   "mechText": "Mechanisch ein Wettspiel: Ihr setzt auf Etappen- und Gesamtsieger, während die Würfelpyramide die Kamele zufällig über die Rennleiste zieht."
   },
   {
    "id": 62219,
@@ -5322,7 +6767,19 @@
    "edition": "Deutsch (UGG)",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__itemrep@2x/img/lpzkMw-XRXgQVrWOcAq2C5LoKiw=/fit-in/492x600/filters:strip_icc()/pic784193.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Aktionen wählen",
+    "Programmierte Aktionen",
+    "Mehrheiten (Area Control)",
+    "Bewegung im Raster",
+    "Wachsender Spielplan",
+    "Ärgern (Take That)",
+    "Plättchen legen",
+    "Individuelle Fähigkeiten",
+    "Worker Placement"
+   ],
+   "mechText": "Mechanisch ein Worker-Placement-Spiel mit Aktionswahl: Die Reihenfolge eurer Aktionssteine bestimmt Anpassungen, Ausbreitung und Kämpfe um Mehrheiten auf dem wachsenden Plan."
   },
   {
    "id": 30933,
@@ -5353,7 +6810,16 @@
    "edition": "Englisch",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/omqNXDxHuFcizPoSm79ADA__itemrep@2x/img/5HC8Tp40XLVQ1b9dD1l-tmvbovU=/fit-in/492x600/filters:strip_icc()/pic3835714.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Handmanagement",
+    "Versteckte Rollen",
+    "Ausscheiden",
+    "Ärgern (Take That)",
+    "Teams",
+    "Individuelle Fähigkeiten"
+   ],
+   "mechText": "Mechanisch ein Kartenspiel mit versteckten Rollen: Mit Handkarten schießt ihr, weicht aus oder ärgert andere, jeder Charakter hat eigene Fähigkeiten."
   },
   {
    "id": 2452,
@@ -5382,7 +6848,12 @@
    "edition": "sprachneutral - Jenga-ähnlich",
    "expansions": [],
    "image": "https://cf.geekdo-images.com/YH5C06snaoJtDqKjwMROPw__itemrep@2x/img/6y3KNeQQ2P1IO6aUuNbq5PJCC2g=/fit-in/492x600/filters:strip_icc()/pic5140451.jpg",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "mechanics": [
+    "Herausziehen",
+    "Stapeln & Balancieren"
+   ],
+   "mechText": "Ein reines Geschicklichkeitsspiel: Ziehen und Stapeln, ruhige Hand entscheidet."
   }
  ]
 }

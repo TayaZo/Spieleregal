@@ -68,6 +68,10 @@ main{max-width:1600px;margin:0 auto;padding:18px 24px 70px}
 .tag{font-size:12px;padding:3px 9px;border-radius:12px;background:rgba(255,255,255,.1);color:#dfe4e8}
 .tag.coop{background:rgba(76,175,125,.28);color:#b9f0d3}
 .desc{font-size:15.5px;line-height:1.58;color:#dde2e6;margin:0}
+.desc.mech{margin-top:10px;color:#c3cad0}
+.mtags{display:flex;flex-wrap:wrap;gap:6px}
+.mtags .tag{cursor:pointer;background:rgba(229,160,13,.14);color:#f3d48c}
+.mtags .tag:hover{background:rgba(229,160,13,.3)}
 .desc .en{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
 .stat{background:var(--bg2);padding:16px 20px}
@@ -188,7 +192,7 @@ function fitsPlayers(g,n,best){
   const[a,b]=g.players;return n>=8?b>=8:(n>=a&&n<=b);
 }
 function matches(g){
-  if(state.q){const q=norm(state.q);if(!(norm(g.title).includes(q)||norm(g.bgg).includes(q)||g.expansions.some(e=>norm(e.title).includes(q))||(g.tags||[]).some(t=>norm(t)===q)))return false;}
+  if(state.q){const q=norm(state.q);if(!(norm(g.title).includes(q)||norm(g.bgg).includes(q)||g.expansions.some(e=>norm(e.title).includes(q))||(g.tags||[]).some(t=>norm(t)===q)||(g.mechanics||[]).some(m=>norm(m).includes(q))))return false;}
   if(state.players&&!fitsPlayers(g,state.players,state.bestOnly))return false;
   if(state.time){const t=maxTime(g);if(!t||t>state.time)return false;}
   if(state.coop&&!g.coop)return false;
@@ -245,6 +249,7 @@ function cardEl(g){
   c.innerHTML=`${posterHTML(g,true)}<div class="ct">${esc(g.title)}</div><div class="cs">${playersText(g.players)} Pers. · ${timeText(g.time)}</div>`;
   c.onclick=()=>openDetail(g);return c;
 }
+function searchFor(t){closeOv("ov");closeOv("nv");state.q=t;$("#q").value=t;render();window.scrollTo(0,0);}
 function baseUrl(){return location.origin+location.pathname;}
 async function shareLink(hash,title){
   const url=baseUrl()+(hash||"");
@@ -267,6 +272,7 @@ function openDetail(g,noHash){
       <button class="btn" style="margin-bottom:14px" onclick="shareLink('#spiel-${g.id}','${esc(g.title).replace(/'/g,"&#39;")} – aus Hendriks Spieleregal')">🔗 Dieses Spiel teilen</button>
       <div class="tags">${g.coop?'<span class="tag coop">kooperativ</span>':""}${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
       <p class="desc">${esc(g.desc)}${g.descLang==="en"?'<span class="en">Originalbeschreibung von BGG (englisch) – deutsche Fassung folgt.</span>':""}</p>
+      ${g.mechText?`<p class="desc mech">${esc(g.mechText)}</p>`:""}
     </div>
   </div>
   <div class="stats">
@@ -277,6 +283,7 @@ function openDetail(g,noHash){
     <div class="stat"><div class="k">BGG-Bewertung</div><div class="v">${g.rating?g.rating.toFixed(1):"–"} <small>/ 10</small></div></div>
     <div class="stat"><div class="k">Alter</div><div class="v">${g.age?g.age+"+":"–"}</div></div>
   </div>
+  ${(g.mechanics||[]).length?`<div class="sect"><h3>Mechanismen laut BGG</h3><div class="mtags">${g.mechanics.map(m=>`<span class="tag" title="Alle Spiele mit dieser Mechanik zeigen" onclick="searchFor('${esc(m).replace(/'/g,"&#39;")}')">${esc(m)}</span>`).join("")}</div></div>`:""}
   ${g.expansions.length?`<div class="sect"><h3>Erweiterungen im Regal</h3><ul>${g.expansions.map(e=>`<li>${esc(e.title)}</li>`).join("")}</ul></div>`:""}
   ${g.edition?`<div class="sect"><h3>Meine Ausgabe</h3><div>${esc(g.edition)}</div></div>`:""}`;
   openOv("ov");
