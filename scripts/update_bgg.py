@@ -21,6 +21,7 @@ COVERS = os.path.join(ROOT, "covers")
 USER = os.environ.get("BGG_USER", "HendrikWilhelm")
 TOKEN = os.environ.get("BGG_TOKEN", "").strip()
 API = "https://boardgamegeek.com/xmlapi2/"
+REMOVE_AFTER = 3  # so viele Abgleiche in Folge muss ein Spiel fehlen, bevor es entfernt wird
 
 CAT = {"Abstract Strategy":"Abstrakt","Action / Dexterity":"Geschicklichkeit","Adventure":"Abenteuer","Age of Reason":"Aufklärung",
  "American West":"Wilder Westen","Ancient":"Antike","Animals":"Tiere","Arabian":"Orient","Bluffing":"Bluff","Card Game":"Kartenspiel",
@@ -62,7 +63,7 @@ def collection(subtype):
         q += "&excludesubtype=boardgameexpansion"
     root = ET.fromstring(get(API + q))
     if root.tag != "items":
-        raise RuntimeError("Unerwartete Antwort von BGG: " + ET.tostring(root)[:300].decode())
+        raise RuntimeError("Unerwartete Antwort von BGG: " + ET.tostring(root)[:300].decode("utf-8", "replace"))
     out = {}
     for it in root.findall("item"):
         oid = int(it.get("objectid"))
@@ -151,10 +152,18 @@ def sync(data):
         raise SystemExit(f"Nur {len(base)} Spiele von BGG erhalten (bisher {len(games)}) – breche zur Sicherheit ab.")
 
     changed = False
-    removed = [g["title"] for gid, g in games.items() if gid not in base]
+    # Nicht mehr in der Sammlung: erst nach mehreren Abgleichen in Folge löschen,
+    # damit eine unvollständige BGG-Antwort keine Spiele (samt Beschreibungen) entfernt.
+    removed = []
     for gid in list(games):
-        if gid not in base:
-            del games[gid]; changed = True
+        g = games[gid]
+        if gid in base:
+            if g.pop("missing", None) is not None:
+                changed = True
+            continue
+        g["missing"] = g.get("missing", 0) + 1; changed = True
+        if g["missing"] >= REMOVE_AFTER:
+            removed.append(g["title"]); del games[gid]
 
     new_ids = [i for i in base if i not in games]
     # Bewertungen der bestehenden Spiele auffrischen + neue Spiele holen
@@ -172,23 +181,26 @@ def sync(data):
         if w and abs(w - g.get("weight", 0)) >= 0.05:
             g["weight"] = w; changed = True
 
-    # Erweiterungen dem Grundspiel zuordnen
+    # Erweiterungen dem Grundspiel zuordnen – nur neue, bestehende Zuordnungen bleiben unangetastet
+    known = {x["id"] for g in games.values() for x in g.get("expansions", [])}
     for eid, e in exps.items():
+        if eid in known:
+            continue
         it = info.get(eid)
         parents = [int(l.get("id")) for l in it.findall("link[@type='boardgameexpansion'][@inbound='true']")] if it is not None else []
         parent = next((p for p in parents if p in games), None)
         if parent is None:
             continue
-        lst = games[parent].setdefault("expansions", [])
-        if not any(x["id"] == eid for x in lst):
-            lst.append({"id": eid, "title": e["name"]}); changed = True
-    for g in games.values():
-        before = len(g.get("expansions", []))
-        g["expansions"] = [x for x in g.get("expansions", []) if x["id"] in exps]
-        changed |= len(g["expansions"]) != before
+        games[parent].setdefault("expansions", []).append({"id": eid, "title": e["name"]})
+        known.add(eid); changed = True
+    if exps:  # leere Antwort nicht als „alle verkauft“ werten
+        for g in games.values():
+            before = len(g.get("expansions", []))
+            g["expansions"] = [x for x in g.get("expansions", []) if x["id"] in exps]
+            changed |= len(g["expansions"]) != before
 
     data["games"] = list(games.values())
-    print(f"Neu: {len(new_ids)}  Entfernt: {len(removed)} {removed}")
+    print(f"Neu: {len(new_ids)}  Entfernt: {len(removed)} {removed}  Vorgemerkt: {[g['title'] for g in games.values() if g.get('missing')]}")
     return changed
 
 

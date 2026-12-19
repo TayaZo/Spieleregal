@@ -1,6 +1,6 @@
 // Spieleregal – Offline-Speicher
-const VERSION = "v3";
-const SHELL = "shell-" + VERSION, COVERS = "covers-v1";
+const VERSION = "v4";
+const SHELL = "shell-" + VERSION, COVERS = "covers-v2";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "data/games.json", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {
@@ -26,11 +26,18 @@ self.addEventListener("fetch", e => {
       .catch(() => caches.match(e.request, {ignoreSearch: true}).then(r => r || caches.match("index.html"))));
     return;
   }
-  // Cover und Icons: erst Offline-Speicher, sonst Netz
+  // Cover: sofort aus dem Offline-Speicher, im Hintergrund aktualisieren (ausgetauschte Cover kommen so nach)
+  if (url.origin === location.origin && url.pathname.includes("/covers/")) {
+    e.respondWith(caches.open(COVERS).then(async c => {
+      const cached = await c.match(e.request);
+      const net = fetch(e.request, {cache: "no-cache"}).then(resp => { if (resp.ok) c.put(e.request, resp.clone()); return resp; }).catch(() => cached);
+      if (cached) { e.waitUntil(net); return cached; }
+      return net;
+    }));
+    return;
+  }
+  // übrige eigene Dateien (Icons usw.): erst Offline-Speicher, sonst Netz
   if (url.origin === location.origin) {
-    e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(resp => {
-      if (resp.ok && url.pathname.includes("/covers/")) { const cp = resp.clone(); caches.open(COVERS).then(c => c.put(e.request, cp)); }
-      return resp;
-    })));
+    e.respondWith(caches.match(e.request).then(r => r || fetch(e.request)));
   }
 });

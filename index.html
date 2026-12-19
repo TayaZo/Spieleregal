@@ -269,7 +269,7 @@ function openDetail(g,noHash){
     <div>
       <h2>${esc(g.title)}</h2>
       <div class="sub">${g.bgg&&norm(g.bgg)!==norm(g.title)?esc(g.bgg)+" · ":""}${g.year||""}</div>
-      <button class="btn" style="margin-bottom:14px" onclick="shareLink('#spiel-${g.id}','${esc(g.title).replace(/'/g,"&#39;")} – aus Hendriks Spieleregal')">🔗 Dieses Spiel teilen</button>
+      <button class="btn" style="margin-bottom:14px" id="shareGame">🔗 Dieses Spiel teilen</button>
       <div class="tags">${g.coop?'<span class="tag coop">kooperativ</span>':""}${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
       <p class="desc">${esc(g.desc)}${g.descLang==="en"?'<span class="en">Originalbeschreibung von BGG (englisch) – deutsche Fassung folgt.</span>':""}</p>
       ${g.mechText?`<p class="desc mech">${esc(g.mechText)}</p>`:""}
@@ -283,9 +283,11 @@ function openDetail(g,noHash){
     <div class="stat"><div class="k">BGG-Bewertung</div><div class="v">${g.rating?g.rating.toFixed(1):"–"} <small>/ 10</small></div></div>
     <div class="stat"><div class="k">Alter</div><div class="v">${g.age?g.age+"+":"–"}</div></div>
   </div>
-  ${(g.mechanics||[]).length?`<div class="sect"><h3>Mechanismen laut BGG</h3><div class="mtags">${g.mechanics.map(m=>`<span class="tag" title="Alle Spiele mit dieser Mechanik zeigen" onclick="searchFor('${esc(m).replace(/'/g,"&#39;")}')">${esc(m)}</span>`).join("")}</div></div>`:""}
+  ${(g.mechanics||[]).length?`<div class="sect"><h3>Mechanismen laut BGG</h3><div class="mtags">${g.mechanics.map(m=>`<span class="tag" title="Alle Spiele mit dieser Mechanik zeigen" data-mech="${esc(m)}">${esc(m)}</span>`).join("")}</div></div>`:""}
   ${g.expansions.length?`<div class="sect"><h3>Erweiterungen im Regal</h3><ul>${g.expansions.map(e=>`<li>${esc(e.title)}</li>`).join("")}</ul></div>`:""}
   ${g.edition?`<div class="sect"><h3>Meine Ausgabe</h3><div>${esc(g.edition)}</div></div>`:""}`;
+  $("#shareGame").onclick=()=>shareLink("#spiel-"+g.id,g.title+" – aus Hendriks Spieleregal");
+  $("#detail").querySelectorAll("[data-mech]").forEach(t=>t.onclick=()=>searchFor(t.dataset.mech));
   openOv("ov");
   if(!noHash)history.replaceState(null,"","#spiel-"+g.id);
 }
@@ -333,10 +335,12 @@ function renderNight(){
 }
 
 /* ---------- Start ---------- */
+function openFromHash(){const m=location.hash.match(/^#spiel-(\d+)/);if(m){const g=GAMES.find(x=>x.id===+m[1]);if(g)openDetail(g,true);}else if($("#ov").classList.contains("open"))closeOv("ov");}
+window.addEventListener("hashchange",openFromHash);
 buildFilters();
 fetch("data/games.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
   GAMES=d.games;UPDATED=d.updated;GAMES.forEach(g=>{g.expansions=g.expansions||[];});render();
-  const m=location.hash.match(/^#spiel-(\d+)/);if(m){const g=GAMES.find(x=>x.id===+m[1]);if(g)openDetail(g,true);}
+  openFromHash();
 }).catch(()=>{$("#main").innerHTML='<div class="empty">Die Sammlung konnte nicht geladen werden.</div>';});
 if("serviceWorker" in navigator&&location.protocol==="https:"){
   navigator.serviceWorker.register("sw.js");
