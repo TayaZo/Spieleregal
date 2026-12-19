@@ -1,5 +1,5 @@
 // Spieleregal – Offline-Speicher
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL = "shell-" + VERSION, COVERS = "covers-v1";
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "data/games.json", "icons/icon-192.png", "icons/icon-512.png"];
 

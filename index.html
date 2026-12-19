@@ -100,6 +100,7 @@ main{max-width:1600px;margin:0 auto;padding:18px 24px 70px}
   .logo{font-size:18px;flex:1}
   .search{order:3;flex:1 1 100%;max-width:none}
   .count{display:none}
+  #shareBtn .lbl{display:none}
   #filterBtn{display:inline-flex}
   .btn{padding:7px 11px;font-size:13.5px}
   .filters{display:none;padding:2px 12px 14px;gap:12px;max-height:65vh;overflow-y:auto}
@@ -131,6 +132,7 @@ main{max-width:1600px;margin:0 auto;padding:18px 24px 70px}
     <div class="actions">
       <span class="count" id="count"></span>
       <button class="btn" id="filterBtn" aria-expanded="false">Filter <span class="n" id="fcount" hidden></span></button>
+      <button class="btn" id="shareBtn" title="Link zur Sammlung teilen" aria-label="Teilen">🔗 <span class="lbl">Teilen</span></button>
       <button class="btn primary" id="nightBtn">🎲 Spieleabend</button>
     </div>
   </div>
@@ -209,6 +211,7 @@ function buildFilters(){
   $("#reset").onclick=()=>{Object.assign(state,{q:"",players:null,bestOnly:false,time:null,coop:false,weight:null});$("#q").value="";render();};
   $("#filterBtn").onclick=()=>{const o=$("#filters").classList.toggle("open");$("#filterBtn").setAttribute("aria-expanded",o);};
   $("#nightBtn").onclick=openNight;
+  $("#shareBtn").onclick=()=>shareLink("","Hendriks Spieleregal");
 }
 
 function render(){
@@ -242,6 +245,14 @@ function cardEl(g){
   c.innerHTML=`${posterHTML(g,true)}<div class="ct">${esc(g.title)}</div><div class="cs">${playersText(g.players)} Pers. · ${timeText(g.time)}</div>`;
   c.onclick=()=>openDetail(g);return c;
 }
+function baseUrl(){return location.origin+location.pathname;}
+async function shareLink(hash,title){
+  const url=baseUrl()+(hash||"");
+  if(navigator.share){try{await navigator.share({title:title||"Hendriks Spieleregal",url});return;}catch(e){if(e.name==="AbortError")return;}}
+  try{await navigator.clipboard.writeText(url);toast("Link kopiert – jetzt einfach einfügen und verschicken.");}
+  catch(_){prompt("Link zum Kopieren:",url);}
+}
+function toast(msg){let t=document.getElementById("toast");if(!t){t=document.createElement("div");t.id="toast";t.style.cssText="position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#2a2f33;color:#fff;padding:10px 16px;border-radius:20px;z-index:99;box-shadow:0 6px 20px rgba(0,0,0,.5);font-size:14px";document.body.appendChild(t);}t.textContent=msg;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",2600);}
 function fmtDate(s){if(!s)return"–";const[y,m,d]=s.split("-");return `${+d}.${+m}.${y}`;}
 
 function openDetail(g,noHash){
@@ -253,6 +264,7 @@ function openDetail(g,noHash){
     <div>
       <h2>${esc(g.title)}</h2>
       <div class="sub">${g.bgg&&norm(g.bgg)!==norm(g.title)?esc(g.bgg)+" · ":""}${g.year||""}</div>
+      <button class="btn" style="margin-bottom:14px" onclick="shareLink('#spiel-${g.id}','${esc(g.title).replace(/'/g,"&#39;")} – aus Hendriks Spieleregal')">🔗 Dieses Spiel teilen</button>
       <div class="tags">${g.coop?'<span class="tag coop">kooperativ</span>':""}${(g.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
       <p class="desc">${esc(g.desc)}${g.descLang==="en"?'<span class="en">Originalbeschreibung von BGG (englisch) – deutsche Fassung folgt.</span>':""}</p>
     </div>
